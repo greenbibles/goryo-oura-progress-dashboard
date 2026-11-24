@@ -453,3 +453,9 @@ footer { display: flex; justify-content: space-between; gap: 18px; max-width: 11
   overflow-wrap:anywhere;
 }
 .site-map-links a:hover { background:#edf5f2; }
+
+.material-category { overflow-wrap: anywhere; }
+@media (max-width: 390px) {
+  .material-card summary { grid-template-columns: minmax(0, 1fr); gap: .6rem; }
+  .material-state { justify-self: start; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+}

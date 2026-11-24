@@ -6,13 +6,13 @@ window.PROGRESS_DATA = {
     "contractEnd": "2027-02-26",
     "plannedStart": null,
     "recordStart": null,
-    "asOf": "2026-11-20",
+    "asOf": "2026-11-24",
     "lastActivity": null,
-    "updatedAt": "2026-11-20T09:14:34Z",
+    "updatedAt": "2026-11-24T11:41:46Z",
     "status": "契約締結済み",
     "currentPhase": "現地工事は未着工",
     "currentMilestone": "12月3日（木）10時 御領港から",
-    "sourceFiles": 8,
+    "sourceFiles": 4,
     "overallProgress": null,
     "publicationReady": true,
     "weatherUrl": null,
@@ -344,7 +344,44 @@ window.PROGRESS_DATA = {
     }
   ],
   "recent": [],
-  "materials": [],
+  "materials": [
+    {
+      "id": "pre-eurox-gc",
+      "siteId": "common",
+      "name": "太平洋プレユーロックスGC",
+      "category": "無収縮グラウト材",
+      "purpose": "コンクリート構造物の欠損部・増厚部や、接合部・間隙部の充填に用いるセメント系無収縮グラウトコンクリート。",
+      "usageSummary": "カタログの下地処理、練混ぜ、打設・養生の流れを確認。現場の適用条件は承諾内容で確認してください。",
+      "keyChecks": [
+        "打設箇所の拘束条件・充填間隙を確認。",
+        "使用水量・練混ぜ方法・練上り温度はカタログに従って確認。",
+        "養生・保管・保護具と最新SDSを使用前に確認。"
+      ],
+      "sourceTitle": "太平洋プレユーロックスGC カタログ",
+      "sourceVersion": "2024年6月版",
+      "catalogPath": "https://www.taiheiyo-m.co.jp/pdf_catalog/downLoad.php?cataNum=119&mode=catalog",
+      "reviewStatus": "reviewed",
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "bond-e200",
+      "siteId": "common",
+      "name": "ボンド E200",
+      "category": "エポキシ樹脂系接着剤",
+      "purpose": "コンクリート・モルタルの打継ぎ・塗り継ぎや、アンカー固定などに用いるエポキシ樹脂系接着剤。",
+      "usageSummary": "カタログの下地処理、主剤・硬化剤の混合、塗布・充填、養生の流れを確認。採用工法と施工条件は承諾内容で確認してください。",
+      "keyChecks": [
+        "下地の汚れ・付着物を除去し、施工条件を確認。",
+        "主剤・硬化剤の計量、可使時間・打継ぎ可能時間を確認。",
+        "低温時の硬化、養生、換気・保護具と最新SDSを確認。"
+      ],
+      "sourceTitle": "ボンド E200 製品ガイド・技術資料",
+      "sourceVersion": "2024年11月版",
+      "catalogPath": "https://www.bond.co.jp/bond/catalog/search/pdf/download/133",
+      "reviewStatus": "reviewed",
+      "updatedAt": "2026-11-24"
+    }
+  ],
   "gallery": [],
   "upcoming": [
     {
@@ -566,7 +603,25 @@ window.PROGRESS_DATA = {
       "検査結果確認後の目安": "Estimate after results review",
       "11月18日付の修正工程表による予定期間。検査結果を確認してから作業開始を見込み、日程は調整します。": "Planned window in the revised schedule dated November 18. Site work is expected after the inspection results have been reviewed; dates remain subject to adjustment.",
       "日程・対象確認待ち": "Dates and scope to confirm",
-      "修正工程表の予定期間。検査結果を確認後に日程を調整します。大浦港の機器撤去範囲も確認待ちです。": "Planned window in the revised schedule. Dates will be reviewed after the inspection results; the equipment removal scope at Oura also needs confirmation."
+      "修正工程表の予定期間。検査結果を確認後に日程を調整します。大浦港の機器撤去範囲も確認待ちです。": "Planned window in the revised schedule. Dates will be reviewed after the inspection results; the equipment removal scope at Oura also needs confirmation.",
+      "太平洋プレユーロックスGC": "Taiheiyo PRE U-LOX GC",
+      "無収縮グラウト材": "Non-shrink grout",
+      "コンクリート構造物の欠損部・増厚部や、接合部・間隙部の充填に用いるセメント系無収縮グラウトコンクリート。": "Cement-based non-shrink grout concrete for filling concrete defects, thickened sections, joints and gaps.",
+      "カタログの下地処理、練混ぜ、打設・養生の流れを確認。現場の適用条件は承諾内容で確認してください。": "Review the catalog's substrate preparation, mixing, placement and curing sequence. Confirm site application conditions against the approved requirements.",
+      "打設箇所の拘束条件・充填間隙を確認。": "Check restraint conditions and the gap to be filled.",
+      "使用水量・練混ぜ方法・練上り温度はカタログに従って確認。": "Check water quantity, mixing method and mix temperature against the catalog.",
+      "養生・保管・保護具と最新SDSを使用前に確認。": "Check curing, storage, protective equipment and the current SDS before use.",
+      "太平洋プレユーロックスGC カタログ": "Taiheiyo PRE U-LOX GC catalog",
+      "2024年6月版": "June 2024 edition",
+      "ボンド E200": "BOND E200",
+      "エポキシ樹脂系接着剤": "Epoxy resin adhesive",
+      "コンクリート・モルタルの打継ぎ・塗り継ぎや、アンカー固定などに用いるエポキシ樹脂系接着剤。": "Epoxy resin adhesive for concrete and mortar joints, overlays and anchor fixing.",
+      "カタログの下地処理、主剤・硬化剤の混合、塗布・充填、養生の流れを確認。採用工法と施工条件は承諾内容で確認してください。": "Review the catalog's substrate preparation, resin and hardener mixing, application or filling, and curing sequence. Confirm the chosen method and site conditions against the approved requirements.",
+      "下地の汚れ・付着物を除去し、施工条件を確認。": "Remove dirt and deposits from the substrate and check application conditions.",
+      "主剤・硬化剤の計量、可使時間・打継ぎ可能時間を確認。": "Check resin and hardener measurement, pot life and joint-placement time.",
+      "低温時の硬化、養生、換気・保護具と最新SDSを確認。": "Check curing in cold conditions, protection, ventilation, protective equipment and the current SDS.",
+      "ボンド E200 製品ガイド・技術資料": "BOND E200 product guide and technical data",
+      "2024年11月版": "November 2024 edition"
     }
   }
 };
