@@ -6,20 +6,20 @@ window.PROGRESS_DATA = {
     "contractEnd": "2027-02-26",
     "plannedStart": null,
     "recordStart": null,
-    "asOf": "2026-11-24",
-    "lastActivity": null,
-    "updatedAt": "2026-11-24T11:41:46Z",
+    "asOf": "2026-12-04",
+    "lastActivity": "2026-12-03",
+    "updatedAt": "2026-12-04T04:55:45Z",
     "status": "契約締結済み",
-    "currentPhase": "現地工事は未着工",
-    "currentMilestone": "12月3日（木）10時 御領港から",
-    "sourceFiles": 4,
+    "currentPhase": "アスベスト調査実施済み・分析結果待ち",
+    "currentMilestone": "分析結果の確認",
+    "sourceFiles": 7,
     "overallProgress": null,
     "publicationReady": true,
     "weatherUrl": null,
-    "statusCopy": "12月3日に御領港・大浦港のアスベスト検査を予定しています。結果を確認してから作業開始を見込んでおり、現地工事の着工日は未確定です。",
+    "statusCopy": "12月3日に御領港・大浦港のアスベスト調査を実施しました。分析結果は確認待ちです。撤去・補修の着工日はまだ確認できていません。",
     "timelineStart": "2026-11-01",
     "timelineEnd": "2027-02-26",
-    "milestoneNote": "御領港の検査後、大浦港へ"
+    "milestoneNote": "結果確認後に施工日程を調整"
   },
   "sites": [
     {
@@ -46,7 +46,7 @@ window.PROGRESS_DATA = {
     },
     {
       "siteId": "common",
-      "text": "鍵の受け取りは12月2日の予定です。受取時刻と大浦港の検査開始時刻は確認待ちです。"
+      "text": "12月3日の調査実施を確認済み。分析結果と、その後の施工日程は確認待ちです。"
     },
     {
       "siteId": "oura",
@@ -76,9 +76,9 @@ window.PROGRESS_DATA = {
       "name": "熊本への移動",
       "start": "2026-12-01",
       "end": "2026-12-01",
-      "status": "planned",
-      "label": "週報の予定",
-      "summary": "12月1日に熊本へ移動予定。12月2日に鍵の受け取り・関係先訪問を予定。",
+      "status": "completed",
+      "label": "実施済み・準備",
+      "summary": "12月1日の熊本への移動を確認。撤去・補修の着工記録とは別に扱います。",
       "segments": [
         {
           "start": "2026-12-01",
@@ -89,7 +89,7 @@ window.PROGRESS_DATA = {
     {
       "id": "common-key-collection",
       "siteId": "common",
-      "name": "鍵の受け取り・関係先訪問",
+      "name": "鍵の受け取り",
       "start": "2026-12-02",
       "end": "2026-12-02",
       "segments": [
@@ -98,9 +98,9 @@ window.PROGRESS_DATA = {
           "end": "2026-12-02"
         }
       ],
-      "status": "planned",
-      "label": "週報の予定",
-      "summary": "12月2日に熊本海上保安本部で鍵の受け取り、天草漁港の五和支所を訪問予定。時刻は確認待ち。"
+      "status": "completed",
+      "label": "実施済み・準備",
+      "summary": "12月2日の鍵の受け取りを確認。撤去・補修の着工記録とは別に扱います。"
     },
     {
       "id": "common-reserve",
@@ -124,9 +124,9 @@ window.PROGRESS_DATA = {
       "name": "アスベスト検査",
       "start": "2026-12-03",
       "end": "2026-12-03",
-      "status": "planned",
-      "label": "予定・10時開始",
-      "summary": "10時から御領港で検査予定。その後に大浦港へ移動。実施結果は確認待ち。",
+      "status": "completed",
+      "label": "調査実施済み・結果待ち",
+      "summary": "12月3日に御領港のアスベスト調査を実施。分析結果は確認待ちです。",
       "segments": [
         {
           "start": "2026-12-03",
@@ -236,9 +236,9 @@ window.PROGRESS_DATA = {
       "name": "アスベスト検査",
       "start": "2026-12-03",
       "end": "2026-12-03",
-      "status": "planned",
-      "label": "予定・御領港終了後",
-      "summary": "御領港の検査終了後、大浦港で検査予定。大浦港の開始時刻は未共有。",
+      "status": "completed",
+      "label": "調査実施済み・結果待ち",
+      "summary": "12月3日に大浦港のアスベスト調査を実施。分析結果は確認待ちです。",
       "segments": [
         {
           "start": "2026-12-03",
@@ -343,7 +343,36 @@ window.PROGRESS_DATA = {
       ]
     }
   ],
-  "recent": [],
+  "recent": [
+    {
+      "siteId": "goryo",
+      "date": "2026-12-03",
+      "actual": "アスベスト調査を実施（分析結果待ち）",
+      "planned": "アスベスト調査",
+      "status": "completed"
+    },
+    {
+      "siteId": "oura",
+      "date": "2026-12-03",
+      "actual": "アスベスト調査を実施（分析結果待ち）",
+      "planned": "アスベスト調査",
+      "status": "completed"
+    },
+    {
+      "siteId": "common",
+      "date": "2026-12-02",
+      "actual": "鍵の受け取りを確認",
+      "planned": "鍵の受け取り",
+      "status": "completed"
+    },
+    {
+      "siteId": "common",
+      "date": "2026-12-01",
+      "actual": "熊本への移動を確認",
+      "planned": "熊本への移動",
+      "status": "completed"
+    }
+  ],
   "materials": [
     {
       "id": "pre-eurox-gc",
@@ -353,6 +382,7 @@ window.PROGRESS_DATA = {
       "purpose": "コンクリート構造物の欠損部・増厚部や、接合部・間隙部の充填に用いるセメント系無収縮グラウトコンクリート。",
       "usageSummary": "カタログの下地処理、練混ぜ、打設・養生の流れを確認。現場の適用条件は承諾内容で確認してください。",
       "keyChecks": [
+        "11月25日付の材料承諾を確認済み。現場での使用実績は未確認。",
         "打設箇所の拘束条件・充填間隙を確認。",
         "使用水量・練混ぜ方法・練上り温度はカタログに従って確認。",
         "養生・保管・保護具と最新SDSを使用前に確認。"
@@ -361,7 +391,7 @@ window.PROGRESS_DATA = {
       "sourceVersion": "2024年6月版",
       "catalogPath": "https://www.taiheiyo-m.co.jp/pdf_catalog/downLoad.php?cataNum=119&mode=catalog",
       "reviewStatus": "reviewed",
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-12-04"
     },
     {
       "id": "bond-e200",
@@ -371,6 +401,7 @@ window.PROGRESS_DATA = {
       "purpose": "コンクリート・モルタルの打継ぎ・塗り継ぎや、アンカー固定などに用いるエポキシ樹脂系接着剤。",
       "usageSummary": "カタログの下地処理、主剤・硬化剤の混合、塗布・充填、養生の流れを確認。採用工法と施工条件は承諾内容で確認してください。",
       "keyChecks": [
+        "11月25日付の材料承諾を確認済み。現場での使用実績は未確認。",
         "下地の汚れ・付着物を除去し、施工条件を確認。",
         "主剤・硬化剤の計量、可使時間・打継ぎ可能時間を確認。",
         "低温時の硬化、養生、換気・保護具と最新SDSを確認。"
@@ -379,34 +410,22 @@ window.PROGRESS_DATA = {
       "sourceVersion": "2024年11月版",
       "catalogPath": "https://www.bond.co.jp/bond/catalog/search/pdf/download/133",
       "reviewStatus": "reviewed",
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-12-04"
     }
   ],
   "gallery": [],
   "upcoming": [
     {
-      "siteId": "common",
-      "date": "2026-12-01",
-      "work": "熊本への移動",
-      "note": "12月1日に熊本へ移動予定。12月2日に鍵の受け取り・関係先訪問を予定。"
-    },
-    {
-      "siteId": "common",
-      "date": "2026-12-02",
-      "work": "鍵の受け取り・関係先訪問",
-      "note": "12月2日に熊本海上保安本部で鍵の受け取り、天草漁港の五和支所を訪問予定。時刻は確認待ち。"
-    },
-    {
       "siteId": "goryo",
-      "date": "2026-12-03",
-      "work": "アスベスト検査（10時開始）",
-      "note": "10時から御領港で検査予定。その後に大浦港へ移動。実施結果は確認待ち。"
+      "date": "2026-12-10",
+      "work": "仮設足場（検査結果確認後の目安）",
+      "note": "修正工程表では12月10〜11日。分析結果を確認して施工日程を調整します。"
     },
     {
       "siteId": "oura",
-      "date": "2026-12-03",
-      "work": "アスベスト検査（御領港終了後）",
-      "note": "御領港の検査終了後、大浦港で検査予定。大浦港の開始時刻は未共有。"
+      "date": "2027-01-01",
+      "work": "仮設工事（検査結果確認後の目安）",
+      "note": "修正工程表では1月1〜2日。分析結果を確認して施工日程を調整します。"
     }
   ],
   "calendarRanges": [
@@ -419,36 +438,12 @@ window.PROGRESS_DATA = {
       "labelStatus": "修正計画・現地施工前"
     },
     {
-      "start": "2026-12-01",
-      "end": "2026-12-01",
-      "siteId": "common",
-      "label": "熊本への移動",
-      "status": "planned",
-      "labelStatus": "週報の予定"
-    },
-    {
-      "start": "2026-12-02",
-      "end": "2026-12-02",
-      "siteId": "common",
-      "label": "鍵の受け取り・関係先訪問",
-      "status": "planned",
-      "labelStatus": "週報の予定"
-    },
-    {
       "start": "2027-02-06",
       "end": "2027-02-26",
       "siteId": "common",
       "label": "予備日",
       "status": "planned",
       "labelStatus": "修正計画"
-    },
-    {
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "siteId": "goryo",
-      "label": "アスベスト検査（10時開始）",
-      "status": "planned",
-      "labelStatus": "予定・10時開始"
     },
     {
       "start": "2026-12-10",
@@ -497,14 +492,6 @@ window.PROGRESS_DATA = {
       "label": "コンクリート打設",
       "status": "planned",
       "labelStatus": "検査結果確認後の目安"
-    },
-    {
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "siteId": "oura",
-      "label": "アスベスト検査（御領港終了後）",
-      "status": "planned",
-      "labelStatus": "予定・御領港終了後"
     },
     {
       "start": "2027-01-01",
@@ -577,29 +564,14 @@ window.PROGRESS_DATA = {
       "足場解体・片付け": "Scaffold dismantling and cleanup",
       "灯": "L",
       "大浦港の機器撤去は対象を確認中。": "Equipment removal at Oura remains subject to scope confirmation.",
-      "12月3日（木）10時 御領港から": "Dec 3 (Thu), 10:00 — Goryo first",
-      "御領港の検査後、大浦港へ": "Oura follows the Goryo inspection",
       "熊本への移動": "Travel to Kumamoto",
-      "アスベスト検査（10時開始）": "Asbestos inspection (10:00 start)",
-      "10時から御領港で検査予定。その後に大浦港へ移動。実施結果は確認待ち。": "Inspection is planned from 10:00 at Goryo, followed by travel to Oura. Results are awaiting confirmation.",
-      "アスベスト検査（御領港終了後）": "Asbestos inspection (after Goryo)",
-      "御領港の検査終了後、大浦港で検査予定。大浦港の開始時刻は未共有。": "The Oura inspection is planned after Goryo. Oura's start time has not been shared.",
       "アスベスト検査": "Asbestos inspection",
-      "予定・10時開始": "Planned · 10:00 start",
-      "予定・御領港終了後": "Planned · after Goryo",
-      "現地工事は未着工": "Site work has not started",
-      "12月3日に御領港・大浦港のアスベスト検査を予定しています。結果を確認してから作業開始を見込んでおり、現地工事の着工日は未確定です。": "Asbestos inspections at Goryo and Oura are planned for December 3. Site work is expected to begin after the results have been reviewed; the start date is not yet set.",
       "施工期間は11月18日付の修正工程表に基づく目安です。休工日を含む予定期間で、実際の作業日・工程は検査結果を確認して調整します。": "Construction windows are estimates from the revised schedule dated November 18. They include rest days; work dates and sequencing will be reviewed after the inspection results.",
-      "鍵の受け取りは12月2日の予定です。受取時刻と大浦港の検査開始時刻は確認待ちです。": "Key collection is planned for December 2. The collection time and the Oura inspection start time are awaiting confirmation.",
       "準備工": "Preparatory work",
       "修正計画・現地施工前": "Revised plan; before site work",
       "11月18日付の修正工程表に記載された準備期間。現地施工の実績を示しません。": "Preparation period in the revised schedule dated November 18. This does not indicate completed site work.",
       "修正計画": "Revised plan",
       "修正工程表の予備期間。検査結果に応じて工程を調整します。": "Reserve period in the revised schedule. The schedule will be reviewed after the inspection results.",
-      "週報の予定": "Planned in weekly report",
-      "12月1日に熊本へ移動予定。12月2日に鍵の受け取り・関係先訪問を予定。": "Travel to Kumamoto is planned for December 1, followed by key collection and related visits on December 2.",
-      "鍵の受け取り・関係先訪問": "Key collection and related visits",
-      "12月2日に熊本海上保安本部で鍵の受け取り、天草漁港の五和支所を訪問予定。時刻は確認待ち。": "Key collection at the Kumamoto Coast Guard office and a visit to the Itsuwa branch are planned for December 2. Times are awaiting confirmation.",
       "検査結果確認後の目安": "Estimate after results review",
       "11月18日付の修正工程表による予定期間。検査結果を確認してから作業開始を見込み、日程は調整します。": "Planned window in the revised schedule dated November 18. Site work is expected after the inspection results have been reviewed; dates remain subject to adjustment.",
       "日程・対象確認待ち": "Dates and scope to confirm",
@@ -621,7 +593,30 @@ window.PROGRESS_DATA = {
       "主剤・硬化剤の計量、可使時間・打継ぎ可能時間を確認。": "Check resin and hardener measurement, pot life and joint-placement time.",
       "低温時の硬化、養生、換気・保護具と最新SDSを確認。": "Check curing in cold conditions, protection, ventilation, protective equipment and the current SDS.",
       "ボンド E200 製品ガイド・技術資料": "BOND E200 product guide and technical data",
-      "2024年11月版": "November 2024 edition"
+      "2024年11月版": "November 2024 edition",
+      "アスベスト調査実施済み・分析結果待ち": "Asbestos survey completed; analysis results pending",
+      "分析結果の確認": "Review analysis results",
+      "結果確認後に施工日程を調整": "Review construction dates after the results",
+      "12月3日に御領港・大浦港のアスベスト調査を実施しました。分析結果は確認待ちです。撤去・補修の着工日はまだ確認できていません。": "Asbestos surveys at Goryo and Oura were carried out on December 3. Analysis results are pending. The start of removal and repair work has not yet been confirmed.",
+      "12月3日の調査実施を確認済み。分析結果と、その後の施工日程は確認待ちです。": "The December 3 survey is confirmed. Analysis results and subsequent construction dates are awaiting confirmation.",
+      "鍵の受け取り": "Key collection",
+      "実施済み・準備": "Completed preparation",
+      "調査実施済み・結果待ち": "Survey completed; results pending",
+      "アスベスト調査": "Asbestos survey",
+      "アスベスト調査を実施（分析結果待ち）": "Asbestos survey carried out (analysis pending)",
+      "鍵の受け取りを確認": "Key collection confirmed",
+      "熊本への移動を確認": "Travel to Kumamoto confirmed",
+      "仮設足場（検査結果確認後の目安）": "Temporary scaffolding (estimate after results review)",
+      "仮設工事（検査結果確認後の目安）": "Temporary works (estimate after results review)",
+      "修正工程表では12月10〜11日。分析結果を確認して施工日程を調整します。": "The revised schedule shows December 10–11. Construction dates will be reviewed after the analysis results.",
+      "修正工程表では1月1〜2日。分析結果を確認して施工日程を調整します。": "The revised schedule shows January 1–2. Construction dates will be reviewed after the analysis results.",
+      "11月25日付の材料承諾を確認済み。現場での使用実績は未確認。": "Material approval dated November 25 has been confirmed. Use on site is not yet verified.",
+      "12月1日の熊本への移動を確認。撤去・補修の着工記録とは別に扱います。": "Travel to Kumamoto on December 1 is confirmed. This is separate from the start of removal and repair work.",
+      "12月2日の鍵の受け取りを確認。撤去・補修の着工記録とは別に扱います。": "Key collection on December 2 is confirmed. This is separate from the start of removal and repair work.",
+      "12月3日に御領港のアスベスト調査を実施。分析結果は確認待ちです。": "The asbestos survey at Goryo was carried out on December 3. Analysis results are pending.",
+      "12月3日に大浦港のアスベスト調査を実施。分析結果は確認待ちです。": "The asbestos survey at Oura was carried out on December 3. Analysis results are pending.",
+      "共通": "Common",
+      "共": "C"
     }
   }
 };

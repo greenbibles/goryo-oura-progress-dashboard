@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex,nofollow">
   <link rel="icon" href="data:,">
   <title>工事進捗ダッシュボード</title>
-  <link rel="stylesheet" href="style.css?v=20261124-64c87acd3b">
+  <link rel="stylesheet" href="style.css?v=20261204-6ff39428e3">
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipToContent">本文へ移動</a>
@@ -43,7 +43,7 @@
     <section class="summary-grid" aria-label="Project summary" data-i18n-aria-label="projectSummaryLabel">
       <article class="summary"><span data-i18n="contractPeriod">Contract period</span><strong id="contract-period"></strong><small data-i18n="contractPeriodNote">Period verified from source documents</small></article>
       <article class="summary"><span data-i18n="plannedStart">現地工事の着工予定</span><strong id="planned-start"></strong><small data-i18n="plannedStartNote">検査結果確認後に調整</small></article>
-      <article class="summary"><span data-i18n="latestActual">現地施工の最新実績</span><strong id="last-activity"></strong><small data-i18n="latestActualNote">週報・現場記録で確認</small></article>
+      <article class="summary"><span data-i18n="latestActual">最新の確認記録</span><strong id="last-activity"></strong><small data-i18n="latestActualNote">週報・現場記録で確認</small></article>
       <article class="summary"><span data-i18n="siteMaps">Google マップ</span><div id="site-map-links" class="site-map-links"></div></article>
     </section>
 
@@ -99,8 +99,9 @@
         </section>
       </div>
       <div class="column-block">
-        <div class="section-head compact"><div><p class="eyebrow" data-i18n="actualEyebrow">施工実績</p><h2 data-i18n="latestLog">現地施工の記録</h2></div></div>
-        <section class="panel log-card" tabindex="0" aria-label="Verified work history" data-i18n-aria-label="verifiedHistoryLabel"><div id="recent-log"></div></section>
+        <div class="section-head compact"><div><p class="eyebrow" data-i18n="actualEyebrow">確認記録</p><h2 data-i18n="latestLog">検査・準備の記録</h2></div></div>
+        <section class="panel log-card" tabindex="0" aria-label="Verified work history" data-i18n-aria-label="verifiedHistoryLabel"><p class="section-caption" data-i18n="recordCaption">検査・準備を含む確認記録です。撤去・補修の着工日は未確認です。</p>
+        <div id="recent-log"></div></section>
       </div>
     </section>
 
@@ -159,7 +160,7 @@
   </dialog>
 
   <footer><span data-i18n="dashboardName">Construction Progress Dashboard</span><span data-i18n="publicOnly">Showing publication-approved information only</span><span><span data-i18n="lastUpdated">Last updated:</span> <time id="updated-at"></time></span></footer>
-  <script src="data.js?v=20261124-64c87acd3b"></script>
-  <script src="app.js?v=20261124-64c87acd3b"></script>
+  <script src="data.js?v=20261204-6ff39428e3"></script>
+  <script src="app.js?v=20261204-6ff39428e3"></script>
 </body>
 </html>
