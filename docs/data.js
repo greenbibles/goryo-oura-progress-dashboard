@@ -8,7 +8,7 @@ window.PROGRESS_DATA = {
     "recordStart": null,
     "asOf": "2026-12-04",
     "lastActivity": "2026-12-03",
-    "updatedAt": "2026-12-04T04:55:45Z",
+    "updatedAt": "2026-12-04T05:11:44Z",
     "status": "契約締結済み",
     "currentPhase": "アスベスト調査実施済み・分析結果待ち",
     "currentMilestone": "分析結果の確認",
@@ -413,7 +413,44 @@ window.PROGRESS_DATA = {
       "updatedAt": "2026-12-04"
     }
   ],
-  "gallery": [],
+  "gallery": [
+    {
+      "siteId": "goryo",
+      "phase": "調査当日の外観",
+      "title": "御領港・調査当日の外観",
+      "description": "12月3日の調査当日に記録した灯台の外観です。",
+      "alt": "御領港一号防波堤灯台の赤い灯塔と周辺の防波堤",
+      "date": "2026-12-03",
+      "image": "gallery/2026-12-03-goryo-before-work.jpg"
+    },
+    {
+      "siteId": "goryo",
+      "phase": "アスベスト調査",
+      "title": "御領港・外壁タイルの試料採取",
+      "description": "外壁タイルの採取箇所と試料を記録した写真です。分析結果は確認待ちです。",
+      "alt": "御領港一号防波堤灯台の外壁タイルの採取箇所と採取した試料",
+      "date": "2026-12-03",
+      "image": "gallery/2026-12-03-goryo-survey-tile.jpg"
+    },
+    {
+      "siteId": "oura",
+      "phase": "調査当日の外観",
+      "title": "大浦港・調査当日の外観",
+      "description": "12月3日の調査当日に記録した灯台の外観です。",
+      "alt": "大浦港防波堤灯台の赤い灯塔と周囲の港",
+      "date": "2026-12-03",
+      "image": "gallery/2026-12-03-oura-before-work.jpg"
+    },
+    {
+      "siteId": "oura",
+      "phase": "アスベスト調査",
+      "title": "大浦港・シーリング材の試料採取",
+      "description": "扉まわりのシーリング材の採取箇所と試料を記録した写真です。分析結果は確認待ちです。",
+      "alt": "大浦港防波堤灯台の扉まわりのシーリング材の採取箇所と試料",
+      "date": "2026-12-03",
+      "image": "gallery/2026-12-03-oura-survey-sealant.jpg"
+    }
+  ],
   "upcoming": [
     {
       "siteId": "goryo",
@@ -616,7 +653,19 @@ window.PROGRESS_DATA = {
       "12月3日に御領港のアスベスト調査を実施。分析結果は確認待ちです。": "The asbestos survey at Goryo was carried out on December 3. Analysis results are pending.",
       "12月3日に大浦港のアスベスト調査を実施。分析結果は確認待ちです。": "The asbestos survey at Oura was carried out on December 3. Analysis results are pending.",
       "共通": "Common",
-      "共": "C"
+      "共": "C",
+      "調査当日の外観": "Exterior on the survey day",
+      "御領港・調査当日の外観": "Goryo: exterior on the survey day",
+      "大浦港・調査当日の外観": "Oura: exterior on the survey day",
+      "12月3日の調査当日に記録した灯台の外観です。": "The lighthouse exterior recorded on the survey day, December 3.",
+      "御領港一号防波堤灯台の赤い灯塔と周辺の防波堤": "The red tower of Goryo Port No. 1 Breakwater Lighthouse and the surrounding breakwater",
+      "御領港・外壁タイルの試料採取": "Goryo: exterior tile sampling",
+      "外壁タイルの採取箇所と試料を記録した写真です。分析結果は確認待ちです。": "The exterior tile sampling location and collected sample. Analysis results are pending.",
+      "御領港一号防波堤灯台の外壁タイルの採取箇所と採取した試料": "The exterior tile sampling location and collected sample at Goryo Port No. 1 Breakwater Lighthouse",
+      "大浦港防波堤灯台の赤い灯塔と周囲の港": "The red tower of Oura Port Breakwater Lighthouse and the surrounding port",
+      "大浦港・シーリング材の試料採取": "Oura: sealant sampling",
+      "扉まわりのシーリング材の採取箇所と試料を記録した写真です。分析結果は確認待ちです。": "The door-frame sealant sampling location and collected sample. Analysis results are pending.",
+      "大浦港防波堤灯台の扉まわりのシーリング材の採取箇所と試料": "The door-frame sealant sampling location and sample at Oura Port Breakwater Lighthouse"
     }
   }
 };
