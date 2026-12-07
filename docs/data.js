@@ -6,9 +6,9 @@ window.PROGRESS_DATA = {
     "contractEnd": "2027-02-26",
     "plannedStart": null,
     "recordStart": null,
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-08",
     "lastActivity": "2026-12-03",
-    "updatedAt": "2026-12-04T05:11:44Z",
+    "updatedAt": "2026-12-07T23:43:12Z",
     "status": "契約締結済み",
     "currentPhase": "アスベスト調査実施済み・分析結果待ち",
     "currentMilestone": "分析結果の確認",
@@ -16,7 +16,7 @@ window.PROGRESS_DATA = {
     "overallProgress": null,
     "publicationReady": true,
     "weatherUrl": null,
-    "statusCopy": "12月3日に御領港・大浦港のアスベスト調査を実施しました。分析結果は確認待ちです。撤去・補修の着工日はまだ確認できていません。",
+    "statusCopy": "最新週報に石綿分析結果待ちの準備工予定が追加されました。実施欄は未記入で、撤去・補修の着工日はまだ確認できていません。",
     "timelineStart": "2026-11-01",
     "timelineEnd": "2027-02-26",
     "milestoneNote": "結果確認後に施工日程を調整"
@@ -46,7 +46,7 @@ window.PROGRESS_DATA = {
     },
     {
       "siteId": "common",
-      "text": "12月3日の調査実施を確認済み。分析結果と、その後の施工日程は確認待ちです。"
+      "text": "12月5日更新の週報を確認済み。石綿分析結果待ちの準備工予定が追加されていますが、実施欄は未記入で着工は未確認です。"
     },
     {
       "siteId": "oura",
@@ -345,6 +345,13 @@ window.PROGRESS_DATA = {
   ],
   "recent": [
     {
+      "siteId": "common",
+      "date": "2026-12-05",
+      "actual": "週報の更新を確認（実施欄は未記入）",
+      "planned": "準備工（石綿分析結果待ち）",
+      "status": "planned"
+    },
+    {
       "siteId": "goryo",
       "date": "2026-12-03",
       "actual": "アスベスト調査を実施（分析結果待ち）",
@@ -634,13 +641,15 @@ window.PROGRESS_DATA = {
       "アスベスト調査実施済み・分析結果待ち": "Asbestos survey completed; analysis results pending",
       "分析結果の確認": "Review analysis results",
       "結果確認後に施工日程を調整": "Review construction dates after the results",
-      "12月3日に御領港・大浦港のアスベスト調査を実施しました。分析結果は確認待ちです。撤去・補修の着工日はまだ確認できていません。": "Asbestos surveys at Goryo and Oura were carried out on December 3. Analysis results are pending. The start of removal and repair work has not yet been confirmed.",
-      "12月3日の調査実施を確認済み。分析結果と、その後の施工日程は確認待ちです。": "The December 3 survey is confirmed. Analysis results and subsequent construction dates are awaiting confirmation.",
+      "最新週報に石綿分析結果待ちの準備工予定が追加されました。実施欄は未記入で、撤去・補修の着工日はまだ確認できていません。": "The latest weekly report adds planned preparation while awaiting the asbestos analysis results. The actual-work column is blank, and the start of removal and repair work has not been confirmed.",
+      "12月5日更新の週報を確認済み。石綿分析結果待ちの準備工予定が追加されていますが、実施欄は未記入で着工は未確認です。": "The weekly report updated on December 5 has been reviewed. It adds planned preparation while awaiting the asbestos analysis results, but the actual-work column is blank and construction has not been confirmed as started.",
       "鍵の受け取り": "Key collection",
       "実施済み・準備": "Completed preparation",
       "調査実施済み・結果待ち": "Survey completed; results pending",
       "アスベスト調査": "Asbestos survey",
       "アスベスト調査を実施（分析結果待ち）": "Asbestos survey carried out (analysis pending)",
+      "週報の更新を確認（実施欄は未記入）": "Weekly report update confirmed (actual-work column blank)",
+      "準備工（石綿分析結果待ち）": "Preparation (awaiting asbestos analysis results)",
       "鍵の受け取りを確認": "Key collection confirmed",
       "熊本への移動を確認": "Travel to Kumamoto confirmed",
       "仮設足場（検査結果確認後の目安）": "Temporary scaffolding (estimate after results review)",
