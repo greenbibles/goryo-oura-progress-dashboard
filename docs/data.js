@@ -8,7 +8,7 @@ window.PROGRESS_DATA = {
     "recordStart": null,
     "asOf": "2026-12-08",
     "lastActivity": "2026-12-03",
-    "updatedAt": "2026-12-07T23:43:12Z",
+    "updatedAt": "2026-12-08T09:02:00+09:00",
     "status": "契約締結済み",
     "currentPhase": "アスベスト調査実施済み・分析結果待ち",
     "currentMilestone": "分析結果の確認",
@@ -28,6 +28,7 @@ window.PROGRESS_DATA = {
       "shortName": "御領港",
       "mark": "御",
       "place": "熊本県天草市五和町",
+      "routeOrigin": "32.5178802,130.1954703",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E9%A0%98%E6%B8%AF%E4%B8%80%E5%8F%B7%E9%98%B2%E6%B3%A2%E5%A0%A4%E7%81%AF%E5%8F%B0%20%E7%86%8A%E6%9C%AC%E7%9C%8C%E5%A4%A9%E8%8D%89%E5%B8%82%E4%BA%94%E5%92%8C%E7%94%BA"
     },
     {
@@ -36,7 +37,154 @@ window.PROGRESS_DATA = {
       "shortName": "大浦港",
       "mark": "大",
       "place": "熊本県天草市有明町",
+      "routeOrigin": "32.5240717,130.3738228",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%B5%A6%E6%B8%AF%E9%98%B2%E6%B3%A2%E5%A0%A4%E7%81%AF%E5%8F%B0%20%E7%86%8A%E6%9C%AC%E7%9C%8C%E5%A4%A9%E8%8D%89%E5%B8%82%E6%9C%89%E6%98%8E%E7%94%BA"
+    }
+  ],
+  "nearbyFacilities": [
+    {
+      "id": "goryo-komeri-itsuwa",
+      "siteId": "goryo",
+      "category": "home-center",
+      "name": "コメリハード＆グリーン五和店",
+      "nameEn": "Komeri Hard & Green Itsuwa",
+      "address": "熊本県天草市五和町御領8807-1",
+      "addressEn": "8807-1 Goryo, Itsuwa-machi, Amakusa",
+      "direction": "現場近隣",
+      "directionEn": "Near the site",
+      "infoUrl": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?cmdStoreSearch=0&id=1811"
+    },
+    {
+      "id": "goryo-komeri-shigaki",
+      "siteId": "goryo",
+      "category": "home-center",
+      "name": "コメリハード＆グリーン志柿店",
+      "nameEn": "Komeri Hard & Green Shigaki",
+      "address": "熊本県天草市志柿町6325-35",
+      "addressEn": "6325-35 Shigaki-machi, Amakusa",
+      "direction": "本渡方面",
+      "directionEn": "Hondo direction",
+      "infoUrl": "https://www.komeri.com/shop/storeSearch/StoreSelect.aspx?a_name=%E5%A4%A9%E8%8D%89%E5%B8%82&p_code=43"
+    },
+    {
+      "id": "goryo-nafco-hondo",
+      "siteId": "goryo",
+      "category": "home-center",
+      "name": "ホームプラザナフコ 本渡店",
+      "nameEn": "Home Plaza Nafco Hondo",
+      "address": "熊本県天草市北原町5-42",
+      "addressEn": "5-42 Kitahara-machi, Amakusa",
+      "direction": "本渡方面",
+      "directionEn": "Hondo direction",
+      "infoUrl": "https://www.nafco.life/shop_list/1620/"
+    },
+    {
+      "id": "goryo-daily-saitsu",
+      "siteId": "goryo",
+      "category": "convenience-store",
+      "name": "デイリーヤマザキ 本渡佐伊津店",
+      "nameEn": "Daily Yamazaki Hondo Saitsu",
+      "address": "熊本県天草市佐伊津町1938-22",
+      "addressEn": "1938-22 Saitsu-machi, Amakusa",
+      "direction": "佐伊津方面",
+      "directionEn": "Saitsu direction",
+      "infoUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%87%E3%82%A4%E3%83%AA%E3%83%BC%E3%83%A4%E3%83%9E%E3%82%B6%E3%82%AD%20%E6%9C%AC%E6%B8%A1%E4%BD%90%E4%BC%8A%E6%B4%A5%E5%BA%97"
+    },
+    {
+      "id": "goryo-seven-maruo",
+      "siteId": "goryo",
+      "category": "convenience-store",
+      "name": "セブン-イレブン 天草丸尾町店",
+      "nameEn": "7-Eleven Amakusa Maruocho",
+      "address": "熊本県天草市丸尾町10-6",
+      "addressEn": "10-6 Maruo-machi, Amakusa",
+      "direction": "本渡方面",
+      "directionEn": "Hondo direction",
+      "infoUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BB%E3%83%96%E3%83%B3-%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3%20%E5%A4%A9%E8%8D%89%E4%B8%B8%E5%B0%BE%E7%94%BA%E5%BA%97"
+    },
+    {
+      "id": "goryo-familymart-minamishinmachi",
+      "siteId": "goryo",
+      "category": "convenience-store",
+      "name": "ファミリーマート 天草南新町店",
+      "nameEn": "FamilyMart Amakusa Minamishinmachi",
+      "address": "熊本県天草市南新町6-6",
+      "addressEn": "6-6 Minamishinmachi, Amakusa",
+      "direction": "本渡中心部",
+      "directionEn": "Central Hondo",
+      "infoUrl": "https://store.family.co.jp/detail/71693"
+    },
+    {
+      "id": "oura-komeri-matsushima",
+      "siteId": "oura",
+      "category": "home-center",
+      "name": "コメリハード＆グリーン天草松島店",
+      "nameEn": "Komeri Hard & Green Amakusa Matsushima",
+      "address": "熊本県上天草市松島町合津3196",
+      "addressEn": "3196 Aitsu, Matsushima-machi, Kamiamakusa",
+      "direction": "松島方面",
+      "directionEn": "Matsushima direction",
+      "infoUrl": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1569"
+    },
+    {
+      "id": "oura-komeri-sumoto",
+      "siteId": "oura",
+      "category": "home-center",
+      "name": "コメリハード＆グリーン天草栖本店",
+      "nameEn": "Komeri Hard & Green Amakusa Sumoto",
+      "address": "熊本県天草市栖本町馬場2563-31",
+      "addressEn": "2563-31 Baba, Sumoto-machi, Amakusa",
+      "direction": "栖本方面",
+      "directionEn": "Sumoto direction",
+      "infoUrl": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1791"
+    },
+    {
+      "id": "oura-komeri-hondo",
+      "siteId": "oura",
+      "category": "home-center",
+      "name": "コメリハード＆グリーン本渡店",
+      "nameEn": "Komeri Hard & Green Hondo",
+      "address": "熊本県天草市亀場町食場831番地1",
+      "addressEn": "831-1 Jikiba, Kameba-machi, Amakusa",
+      "direction": "本渡方面",
+      "directionEn": "Hondo direction",
+      "infoUrl": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1041"
+    },
+    {
+      "id": "oura-familymart-matsushima",
+      "siteId": "oura",
+      "category": "convenience-store",
+      "name": "ファミリーマート 松島合津店",
+      "nameEn": "FamilyMart Matsushima Aitsu",
+      "address": "熊本県上天草市松島町合津7914-6",
+      "addressEn": "7914-6 Aitsu, Matsushima-machi, Kamiamakusa",
+      "direction": "松島方面",
+      "directionEn": "Matsushima direction",
+      "infoUrl": "https://store.family.co.jp/detail/71829"
+    },
+    {
+      "id": "oura-lawson-matsushima",
+      "siteId": "oura",
+      "category": "convenience-store",
+      "name": "ローソン 上天草松島店",
+      "nameEn": "Lawson Kamiamakusa Matsushima",
+      "address": "熊本県上天草市松島町合津3248-1",
+      "addressEn": "3248-1 Aitsu, Matsushima-machi, Kamiamakusa",
+      "direction": "松島方面",
+      "directionEn": "Matsushima direction",
+      "infoUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%83%BC%E3%82%BD%E3%83%B3%20%E4%B8%8A%E5%A4%A9%E8%8D%89%E6%9D%BE%E5%B3%B6%E5%BA%97"
+    },
+    {
+      "id": "oura-familymart-ariake",
+      "siteId": "oura",
+      "category": "convenience-store",
+      "name": "ファミリーマート 天草有明店",
+      "nameEn": "FamilyMart Amakusa Ariake",
+      "address": "熊本県天草市有明町大島子字沖ノ田2886番3",
+      "addressEn": "2886-3 Oshima-go, Ariake-machi, Amakusa",
+      "direction": "本渡方面",
+      "directionEn": "Hondo direction",
+      "infoUrl": "https://store.family.co.jp/detail/70824"
     }
   ],
   "notes": [

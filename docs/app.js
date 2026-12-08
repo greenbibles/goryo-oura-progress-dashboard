@@ -10,7 +10,7 @@
   const UI_TEXT = {
     en: {
       calendarTitleLabel: "Work calendar",
-      eyebrowBrand: "ONE CONTRACT · TWO SITES", statusEyebrow: "CURRENT STATUS", compareEyebrow: "SITE OVERVIEW", compareSites: "Compare the two sites", workEyebrow: "WORK SCHEDULE", calendarEyebrow: "WORK CALENDAR", actualEyebrow: "VERIFIED RECORDS", upcomingEyebrow: "UPCOMING PLAN", photoEyebrow: "PHOTO JOURNAL", materialsEyebrow: "MATERIAL REFERENCES", plannedStart: "Planned site-work start", plannedStartNote: "To be set after inspection results", allSites: "All sites", nextPlan: "Next plan", noUpcomingPlan: "No upcoming plan", siteCount: "{count} sites", siteScope: "View by site", workItem: "Work item", noVerifiedRecords: "No verified records", reviewItems: "Items to confirm", dayLabel: "Check a day", noCalendarEvents: "No entries for this date.", scrollSchedule: "Scroll within the schedule to see later dates.", skipToContent: "Skip to main content",
+      eyebrowBrand: "ONE CONTRACT · TWO SITES", statusEyebrow: "CURRENT STATUS", compareEyebrow: "SITE OVERVIEW", compareSites: "Compare the two sites", workEyebrow: "WORK SCHEDULE", calendarEyebrow: "WORK CALENDAR", actualEyebrow: "VERIFIED RECORDS", upcomingEyebrow: "UPCOMING PLAN", photoEyebrow: "PHOTO JOURNAL", materialsEyebrow: "MATERIAL REFERENCES", facilitiesEyebrow: "NEAR EACH SITE", plannedStart: "Planned site-work start", plannedStartNote: "To be set after inspection results", allSites: "All sites", nextPlan: "Next plan", noUpcomingPlan: "No upcoming plan", siteCount: "{count} sites", siteScope: "View by site", workItem: "Work item", noVerifiedRecords: "No verified records", reviewItems: "Items to confirm", dayLabel: "Check a day", noCalendarEvents: "No entries for this date.", scrollSchedule: "Scroll within the schedule to see later dates.", skipToContent: "Skip to main content",
       asOfLabel: "As of", checking: "Checking", weatherInfo: "Weather", languageSelector: "Language",
       statusCopy: "Site work has not started. Work dates will be reviewed after the inspection results.",
       projectSummaryLabel: "Project summary", contractPeriod: "Contract period", contractPeriodNote: "Period verified from source documents",
@@ -21,7 +21,7 @@
       mon: "Mon", tue: "Tue", wed: "Wed", thu: "Thu", fri: "Fri", sat: "Sat", sun: "Sun",
       recordCaption: "Includes surveys and preparation. The start of removal and repair work is not yet confirmed.", latestLog: "Verified activity records", verifiedHistoryLabel: "Verified activity history", upcomingPlan: "Upcoming plan",
       upcomingCaption: "Site work is expected after inspection results are reviewed; construction windows remain estimates.", fieldMaterials: "Material references",
-      materialsCaption: "AI summaries are a reading aid. Follow the current catalog, product label, SDS and approved conditions. Registration does not establish material approval or use.", photoJournal: "Construction photo journal",
+      materialsCaption: "AI summaries are a reading aid. Follow the current catalog, product label, SDS and approved conditions. Registration does not establish material approval or use.", nearbyFacilities: "Stores and supply options", facilitiesCaption: "Open driving directions from each site in Google Maps. Check opening status, stock and road conditions before departure.", homeCenter: "Home centers", convenienceStore: "Convenience stores", facilityOptions: "{count} options", googleDirections: "Driving directions", storeInfo: "Store details", directionsToFacility: "Open Google Maps driving directions from {site} to {facility}", photoJournal: "Construction photo journal",
       galleryCaption: "Publication-approved milestone images", galleryPreviewCaption: "Preview-selected milestone images",
       noGalleryPhotos: "No construction photos have been added yet.", noSiteGalleryPhotos: "No construction photos have been added for {site} yet.",
       galleryLabel: "Construction photo gallery", openSelectedPhoto: "Open selected photo", zoom: "Zoom",
@@ -38,7 +38,7 @@
     },
     ja: {
       calendarTitleLabel: "工程カレンダー",
-      eyebrowBrand: "1契約・2現場", statusEyebrow: "いまの状況", compareEyebrow: "現場別の状況", compareSites: "2現場の比較", workEyebrow: "全体の見通し", calendarEyebrow: "日付で見る工程", actualEyebrow: "確認記録", upcomingEyebrow: "予定", photoEyebrow: "写真記録", materialsEyebrow: "材料資料", plannedStart: "現地工事の着工予定", plannedStartNote: "検査結果確認後に調整", allSites: "全体", nextPlan: "次の予定", noUpcomingPlan: "予定の記録なし", siteCount: "{count}現場", siteScope: "現場の切り替え", workItem: "工程", noVerifiedRecords: "確認済み記録なし", reviewItems: "確認事項", dayLabel: "日付を選ぶ", noCalendarEvents: "この日の記録はありません。", scrollSchedule: "後の日付は工程表の中を横にスクロールして確認できます。", skipToContent: "本文へ移動",
+      eyebrowBrand: "1契約・2現場", statusEyebrow: "いまの状況", compareEyebrow: "現場別の状況", compareSites: "2現場の比較", workEyebrow: "全体の見通し", calendarEyebrow: "日付で見る工程", actualEyebrow: "確認記録", upcomingEyebrow: "予定", photoEyebrow: "写真記録", materialsEyebrow: "材料資料", facilitiesEyebrow: "現場周辺", plannedStart: "現地工事の着工予定", plannedStartNote: "検査結果確認後に調整", allSites: "全体", nextPlan: "次の予定", noUpcomingPlan: "予定の記録なし", siteCount: "{count}現場", siteScope: "現場の切り替え", workItem: "工程", noVerifiedRecords: "確認済み記録なし", reviewItems: "確認事項", dayLabel: "日付を選ぶ", noCalendarEvents: "この日の記録はありません。", scrollSchedule: "後の日付は工程表の中を横にスクロールして確認できます。", skipToContent: "本文へ移動",
       asOfLabel: "基準日", checking: "確認中", weatherInfo: "天気情報", languageSelector: "言語",
       statusCopy: "現地工事は未着工です。検査結果を確認してから作業日程を調整します。",
       projectSummaryLabel: "工事概要", contractPeriod: "契約工期", contractPeriodNote: "根拠資料で確認できた期間",
@@ -49,7 +49,7 @@
       mon: "月", tue: "火", wed: "水", thu: "木", fri: "金", sat: "土", sun: "日",
       recordCaption: "検査・準備を含む確認記録です。撤去・補修の着工日は未確認です。", latestLog: "検査・準備の記録", verifiedHistoryLabel: "確認済みの検査・準備の履歴", upcomingPlan: "今後の予定",
       upcomingCaption: "検査結果を確認してから作業開始を見込んでいます。施工期間は調整前の目安です。", fieldMaterials: "材料の参考資料",
-      materialsCaption: "AI要約は参考です。最新カタログ・製品表示・SDSと承諾条件を優先してください。資料の登録は材料の承諾・使用実績を示しません。", photoJournal: "写真で見る工事の記録",
+      materialsCaption: "AI要約は参考です。最新カタログ・製品表示・SDSと承諾条件を優先してください。資料の登録は材料の承諾・使用実績を示しません。", nearbyFacilities: "店舗・資材調達候補", facilitiesCaption: "各現場からの運転経路をGoogleマップで開けます。営業状況・在庫・道路状況は出発前に確認してください。", homeCenter: "ホームセンター", convenienceStore: "コンビニ", facilityOptions: "候補{count}件", googleDirections: "車での経路", storeInfo: "店舗情報", directionsToFacility: "{site}から{facility}までの運転経路をGoogleマップで開く", photoJournal: "写真で見る工事の記録",
       galleryCaption: "公開確認済みの節目写真", galleryPreviewCaption: "プレビュー選定済みの節目写真",
       noGalleryPhotos: "掲載写真はまだありません。", noSiteGalleryPhotos: "{site}の掲載写真はまだありません。",
       galleryLabel: "工事写真ギャラリー", openSelectedPhoto: "選択中の写真を拡大表示", zoom: "拡大",
@@ -79,6 +79,7 @@
   const phases = list("phases");
   const recent = list("recent");
   const upcomingItems = list("upcoming");
+  const facilityItems = list("nearbyFacilities");
   const materialItems = list("materials");
   const calendarRanges = list("calendarRanges");
   const galleryItems = Array.isArray(data.gallery)
@@ -225,6 +226,86 @@
   const notices = element("site-notes");
   notices.hidden = notes.length === 0;
   for (const item of notes) appendText(element("site-note-list"), "li", item.text);
+
+  const facilitiesList = element("facilities-list");
+  const facilityText = (item, key) => language === "en" ? (item[`${key}En`] || item[key]) : item[key];
+  const categoryLabels = {
+    "home-center": ui("homeCenter"),
+    "convenience-store": ui("convenienceStore"),
+  };
+  const makeDirectionsUrl = (site, item) => {
+    const url = new URL("https://www.google.com/maps/dir/");
+    url.searchParams.set("api", "1");
+    url.searchParams.set("origin", site.routeOrigin || site.name);
+    url.searchParams.set("destination", `${item.name} ${item.address}`);
+    url.searchParams.set("travelmode", "driving");
+    return url.href;
+  };
+  for (const site of sites) {
+    const siteFacilities = facilityItems.filter(item => item.siteId === site.id);
+    if (!siteFacilities.length) continue;
+
+    const group = document.createElement("section");
+    group.className = `facility-site-group panel ${site.id}`;
+    const groupHead = document.createElement("header");
+    const groupTitle = document.createElement("div");
+    appendText(groupTitle, "span", site.mark, `site-token ${site.id}`);
+    appendText(groupTitle, "h3", site.name);
+    appendText(groupHead, "span", ui("facilityOptions", { count: siteFacilities.length }), "facility-count");
+    groupHead.prepend(groupTitle);
+
+    const columns = document.createElement("div");
+    columns.className = "facility-columns";
+    for (const category of ["home-center", "convenience-store"]) {
+      const items = siteFacilities.filter(item => item.category === category);
+      if (!items.length) continue;
+      const categorySection = document.createElement("section");
+      categorySection.className = "facility-category";
+      appendText(categorySection, "h4", categoryLabels[category]);
+      const cards = document.createElement("div");
+      cards.className = "facility-list";
+      for (const item of items) {
+        const card = document.createElement("article");
+        card.className = "facility-card";
+        const meta = document.createElement("div");
+        meta.className = "facility-meta";
+        appendText(meta, "span", facilityText(item, "direction"), "facility-direction");
+        appendText(card, "h5", facilityText(item, "name"));
+        appendText(card, "p", facilityText(item, "address"), "facility-address");
+        card.prepend(meta);
+
+        const actions = document.createElement("div");
+        actions.className = "facility-actions";
+        const route = document.createElement("a");
+        route.href = makeDirectionsUrl(site, item);
+        route.target = "_blank";
+        route.rel = "noopener noreferrer";
+        route.className = "facility-route";
+        route.textContent = ui("googleDirections");
+        route.setAttribute("aria-label", ui("directionsToFacility", {
+          site: localize(site.shortName || site.name),
+          facility: facilityText(item, "name"),
+        }));
+        actions.appendChild(route);
+        if (item.infoUrl) {
+          const info = document.createElement("a");
+          info.href = item.infoUrl;
+          info.target = "_blank";
+          info.rel = "noopener noreferrer";
+          info.className = "facility-info";
+          info.textContent = ui("storeInfo");
+          actions.appendChild(info);
+        }
+        card.appendChild(actions);
+        cards.appendChild(card);
+      }
+      categorySection.appendChild(cards);
+      columns.appendChild(categorySection);
+    }
+    group.append(groupHead, columns);
+    facilitiesList.appendChild(group);
+  }
+  if (!facilityItems.length) element("facilities-section")?.setAttribute("hidden", "");
 
 
   const gantt = element("gantt");

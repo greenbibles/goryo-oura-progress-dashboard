@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex,nofollow">
   <link rel="icon" href="data:,">
   <title>工事進捗ダッシュボード</title>
-  <link rel="stylesheet" href="style.css?v=20261208-weekly-5d409843">
+  <link rel="stylesheet" href="style.css?v=20261208-facilities">
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipToContent">本文へ移動</a>
@@ -63,6 +63,15 @@
     <nav id="site-filters" class="scope-controls" aria-label="現場の切り替え" data-i18n-aria-label="siteScope"></nav>
     <span id="active-scope" class="active-scope"></span>
   </div>
+
+    <section id="facilities-section" aria-labelledby="facilities-heading">
+      <div class="section-head facilities-head">
+        <div><p class="eyebrow" data-i18n="facilitiesEyebrow">現場周辺</p><h2 id="facilities-heading" data-i18n="nearbyFacilities">店舗・資材調達候補</h2></div>
+        <p class="section-caption" data-i18n="facilitiesCaption">各現場からの運転経路をGoogleマップで開けます。営業状況・在庫・道路状況は出発前に確認してください。</p>
+      </div>
+      <div id="facilities-list" class="facility-groups"></div>
+    </section>
+
     <section class="section-head">
       <div><p class="eyebrow" data-i18n="workEyebrow">全体の見通し</p><h2 data-i18n="workStream">Work stream</h2></div>
       <div class="legend" aria-label="Status legend" data-i18n-aria-label="statusLegendLabel"><span class="dot completed"></span><span data-i18n="completed">Completed</span> <span class="dot in-progress"></span><span data-i18n="inProgress">In progress</span> <span class="dot paused"></span><span data-i18n="paused">Paused</span> <span class="dot planned"></span><span data-i18n="planned">Planned</span></div>
@@ -160,7 +169,7 @@
   </dialog>
 
   <footer><span data-i18n="dashboardName">Construction Progress Dashboard</span><span data-i18n="publicOnly">Showing publication-approved information only</span><span><span data-i18n="lastUpdated">Last updated:</span> <time id="updated-at"></time></span></footer>
-  <script src="data.js?v=20261208-weekly-5d409843"></script>
-  <script src="app.js?v=20261208-weekly-5d409843"></script>
+  <script src="data.js?v=20261208-facilities"></script>
+  <script src="app.js?v=20261208-facilities"></script>
 </body>
 </html>
