@@ -6,9 +6,9 @@ window.PROGRESS_DATA = {
     "contractEnd": "2027-02-26",
     "plannedStart": null,
     "recordStart": null,
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "lastActivity": "2026-12-03",
-    "updatedAt": "2026-12-08T09:02:00+09:00",
+    "updatedAt": "2026-12-09T11:02:11+09:00",
     "status": "契約締結済み",
     "currentPhase": "アスベスト調査実施済み・分析結果待ち",
     "currentMilestone": "分析結果の確認",
@@ -16,7 +16,7 @@ window.PROGRESS_DATA = {
     "overallProgress": null,
     "publicationReady": true,
     "weatherUrl": null,
-    "statusCopy": "最新週報に石綿分析結果待ちの準備工予定が追加されました。実施欄は未記入で、撤去・補修の着工日はまだ確認できていません。",
+    "statusCopy": "御領港では12月14日から足場仮設に入る予定です。石綿分析結果は確認待ちで、着工と現場監督の立会い日程は調整中です。",
     "timelineStart": "2026-11-01",
     "timelineEnd": "2027-02-26",
     "milestoneNote": "結果確認後に施工日程を調整"
@@ -190,11 +190,11 @@ window.PROGRESS_DATA = {
   "notes": [
     {
       "siteId": "common",
-      "text": "施工期間は11月18日付の修正工程表に基づく目安です。休工日を含む予定期間で、実際の作業日・工程は検査結果を確認して調整します。"
+      "text": "12月9日に共有された御領港の直近予定を反映しています。その他の工程は11月18日付の修正工程表による目安です。作業日程は分析結果を確認して調整します。"
     },
     {
-      "siteId": "common",
-      "text": "12月5日更新の週報を確認済み。石綿分析結果待ちの準備工予定が追加されていますが、実施欄は未記入で着工は未確認です。"
+      "siteId": "goryo",
+      "text": "御領港の現場監督立会いは着手時を目安に調整中です。機器撤去・発生材処理の個別日程は確認待ちです。"
     },
     {
       "siteId": "oura",
@@ -283,68 +283,34 @@ window.PROGRESS_DATA = {
       ]
     },
     {
+      "id": "goryo-dec-travel",
+      "siteId": "goryo",
+      "name": "移動",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "status": "planned",
+      "label": "現場連絡による予定",
+      "summary": "12月9日の現場連絡で共有された移動予定です。"
+    },
+    {
       "id": "goryo-scaffold",
       "siteId": "goryo",
       "name": "仮設足場",
-      "start": "2026-12-10",
-      "end": "2026-12-11",
-      "segments": [
-        {
-          "start": "2026-12-10",
-          "end": "2026-12-11"
-        }
-      ],
+      "start": "2026-12-14",
+      "end": "2026-12-15",
       "status": "planned",
-      "label": "検査結果確認後の目安",
-      "summary": "11月18日付の修正工程表による予定期間。検査結果を確認してから作業開始を見込み、日程は調整します。"
-    },
-    {
-      "id": "goryo-equipment",
-      "siteId": "goryo",
-      "name": "機器撤去",
-      "start": "2026-12-12",
-      "end": "2026-12-14",
-      "segments": [
-        {
-          "start": "2026-12-12",
-          "end": "2026-12-14"
-        }
-      ],
-      "status": "planned",
-      "label": "検査結果確認後の目安",
-      "summary": "11月18日付の修正工程表による予定期間。検査結果を確認してから作業開始を見込み、日程は調整します。"
+      "label": "現場連絡による予定",
+      "summary": "12月14日は足場仮設、15日は設置作業と足場仮設の予定です。"
     },
     {
       "id": "goryo-tower",
       "siteId": "goryo",
-      "name": "灯塔撤去",
-      "start": "2026-12-15",
-      "end": "2026-12-30",
-      "segments": [
-        {
-          "start": "2026-12-15",
-          "end": "2026-12-30"
-        }
-      ],
+      "name": "解体作業・撤去品の返却",
+      "start": "2026-12-16",
+      "end": "2026-12-19",
       "status": "planned",
-      "label": "検査結果確認後の目安",
-      "summary": "11月18日付の修正工程表による予定期間。検査結果を確認してから作業開始を見込み、日程は調整します。"
-    },
-    {
-      "id": "goryo-waste",
-      "siteId": "goryo",
-      "name": "発生材処理",
-      "start": "2026-12-15",
-      "end": "2026-12-30",
-      "segments": [
-        {
-          "start": "2026-12-15",
-          "end": "2026-12-30"
-        }
-      ],
-      "status": "planned",
-      "label": "検査結果確認後の目安",
-      "summary": "11月18日付の修正工程表による予定期間。検査結果を確認してから作業開始を見込み、日程は調整します。"
+      "label": "現場連絡による予定",
+      "summary": "12月16〜19日の解体作業にあわせ、返却対象品を返す予定です。"
     },
     {
       "id": "goryo-cleanup",
@@ -493,6 +459,13 @@ window.PROGRESS_DATA = {
   ],
   "recent": [
     {
+      "siteId": "goryo",
+      "date": "2026-12-09",
+      "actual": "直近の作業予定を確認（立会い日程は調整中）",
+      "planned": "仮設足場・解体作業",
+      "status": "planned"
+    },
+    {
       "siteId": "common",
       "date": "2026-12-05",
       "actual": "週報の更新を確認（実施欄は未記入）",
@@ -609,9 +582,21 @@ window.PROGRESS_DATA = {
   "upcoming": [
     {
       "siteId": "goryo",
-      "date": "2026-12-10",
-      "work": "仮設足場（検査結果確認後の目安）",
-      "note": "修正工程表では12月10〜11日。分析結果を確認して施工日程を調整します。"
+      "date": "2026-12-11",
+      "work": "移動",
+      "note": "12月11〜13日の予定です。"
+    },
+    {
+      "siteId": "goryo",
+      "date": "2026-12-14",
+      "work": "仮設足場",
+      "note": "12月14日は足場仮設、15日は設置作業と足場仮設の予定です。"
+    },
+    {
+      "siteId": "goryo",
+      "date": "2026-12-16",
+      "work": "解体作業・撤去品の返却",
+      "note": "12月16〜19日の解体作業にあわせ、返却対象品を返す予定です。"
     },
     {
       "siteId": "oura",
@@ -638,36 +623,36 @@ window.PROGRESS_DATA = {
       "labelStatus": "修正計画"
     },
     {
-      "start": "2026-12-10",
-      "end": "2026-12-11",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "siteId": "goryo",
+      "label": "移動",
+      "status": "planned",
+      "labelStatus": "現場連絡による予定"
+    },
+    {
+      "start": "2026-12-14",
+      "end": "2026-12-14",
       "siteId": "goryo",
       "label": "仮設足場",
       "status": "planned",
-      "labelStatus": "検査結果確認後の目安"
-    },
-    {
-      "start": "2026-12-12",
-      "end": "2026-12-14",
-      "siteId": "goryo",
-      "label": "機器撤去",
-      "status": "planned",
-      "labelStatus": "検査結果確認後の目安"
+      "labelStatus": "現場連絡による予定"
     },
     {
       "start": "2026-12-15",
-      "end": "2026-12-30",
+      "end": "2026-12-15",
       "siteId": "goryo",
-      "label": "灯塔撤去",
+      "label": "設置作業・足場仮設",
       "status": "planned",
-      "labelStatus": "検査結果確認後の目安"
+      "labelStatus": "現場連絡による予定"
     },
     {
-      "start": "2026-12-15",
-      "end": "2026-12-30",
+      "start": "2026-12-16",
+      "end": "2026-12-19",
       "siteId": "goryo",
-      "label": "発生材処理",
+      "label": "解体作業・撤去品の返却",
       "status": "planned",
-      "labelStatus": "検査結果確認後の目安"
+      "labelStatus": "現場連絡による予定"
     },
     {
       "start": "2026-12-31",
@@ -758,7 +743,18 @@ window.PROGRESS_DATA = {
       "大浦港の機器撤去は対象を確認中。": "Equipment removal at Oura remains subject to scope confirmation.",
       "熊本への移動": "Travel to Kumamoto",
       "アスベスト検査": "Asbestos inspection",
-      "施工期間は11月18日付の修正工程表に基づく目安です。休工日を含む予定期間で、実際の作業日・工程は検査結果を確認して調整します。": "Construction windows are estimates from the revised schedule dated November 18. They include rest days; work dates and sequencing will be reviewed after the inspection results.",
+      "12月9日に共有された御領港の直近予定を反映しています。その他の工程は11月18日付の修正工程表による目安です。作業日程は分析結果を確認して調整します。": "Goryo's near-term dates reflect the December 9 site update. Other dates are estimates from the November 18 revised schedule. Work dates will be reviewed after the analysis results.",
+      "御領港の現場監督立会いは着手時を目安に調整中です。機器撤去・発生材処理の個別日程は確認待ちです。": "A site supervision visit is being arranged around the start of work at Goryo. Dates for equipment removal and waste handling are pending confirmation.",
+      "移動": "Travel",
+      "現場連絡による予定": "Tentative site schedule",
+      "12月9日の現場連絡で共有された移動予定です。": "Tentative travel dates shared in the December 9 site update.",
+      "12月11〜13日の予定です。": "Tentatively scheduled for December 11–13.",
+      "12月14日は足場仮設、15日は設置作業と足場仮設の予定です。": "Scaffolding is planned for December 14, with installation and scaffolding work planned for December 15.",
+      "設置作業・足場仮設": "Installation and scaffolding",
+      "解体作業・撤去品の返却": "Dismantling and return of removed items",
+      "12月16〜19日の解体作業にあわせ、返却対象品を返す予定です。": "Dismantling is planned for December 16–19, with designated removed items to be returned during that period.",
+      "直近の作業予定を確認（立会い日程は調整中）": "Near-term work plan confirmed as shared (supervision visit being arranged)",
+      "仮設足場・解体作業": "Scaffolding and dismantling",
       "準備工": "Preparatory work",
       "修正計画・現地施工前": "Revised plan; before site work",
       "11月18日付の修正工程表に記載された準備期間。現地施工の実績を示しません。": "Preparation period in the revised schedule dated November 18. This does not indicate completed site work.",
@@ -789,8 +785,7 @@ window.PROGRESS_DATA = {
       "アスベスト調査実施済み・分析結果待ち": "Asbestos survey completed; analysis results pending",
       "分析結果の確認": "Review analysis results",
       "結果確認後に施工日程を調整": "Review construction dates after the results",
-      "最新週報に石綿分析結果待ちの準備工予定が追加されました。実施欄は未記入で、撤去・補修の着工日はまだ確認できていません。": "The latest weekly report adds planned preparation while awaiting the asbestos analysis results. The actual-work column is blank, and the start of removal and repair work has not been confirmed.",
-      "12月5日更新の週報を確認済み。石綿分析結果待ちの準備工予定が追加されていますが、実施欄は未記入で着工は未確認です。": "The weekly report updated on December 5 has been reviewed. It adds planned preparation while awaiting the asbestos analysis results, but the actual-work column is blank and construction has not been confirmed as started.",
+      "御領港では12月14日から足場仮設に入る予定です。石綿分析結果は確認待ちで、着工と現場監督の立会い日程は調整中です。": "Scaffolding at Goryo is tentatively scheduled to start on December 14. Asbestos analysis results are pending, and the start of work and the site supervision visit are being arranged.",
       "鍵の受け取り": "Key collection",
       "実施済み・準備": "Completed preparation",
       "調査実施済み・結果待ち": "Survey completed; results pending",
@@ -800,9 +795,7 @@ window.PROGRESS_DATA = {
       "準備工（石綿分析結果待ち）": "Preparation (awaiting asbestos analysis results)",
       "鍵の受け取りを確認": "Key collection confirmed",
       "熊本への移動を確認": "Travel to Kumamoto confirmed",
-      "仮設足場（検査結果確認後の目安）": "Temporary scaffolding (estimate after results review)",
       "仮設工事（検査結果確認後の目安）": "Temporary works (estimate after results review)",
-      "修正工程表では12月10〜11日。分析結果を確認して施工日程を調整します。": "The revised schedule shows December 10–11. Construction dates will be reviewed after the analysis results.",
       "修正工程表では1月1〜2日。分析結果を確認して施工日程を調整します。": "The revised schedule shows January 1–2. Construction dates will be reviewed after the analysis results.",
       "11月25日付の材料承諾を確認済み。現場での使用実績は未確認。": "Material approval dated November 25 has been confirmed. Use on site is not yet verified.",
       "12月1日の熊本への移動を確認。撤去・補修の着工記録とは別に扱います。": "Travel to Kumamoto on December 1 is confirmed. This is separate from the start of removal and repair work.",
