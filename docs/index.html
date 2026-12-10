@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex,nofollow">
   <link rel="icon" href="data:,">
   <title>工事進捗ダッシュボード</title>
-  <link rel="stylesheet" href="style.css?v=20261208-facilities">
+  <link rel="stylesheet" href="style.css?v=20261210-facilities-disclosure">
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipToContent">本文へ移動</a>
@@ -65,11 +65,22 @@
   </div>
 
     <section id="facilities-section" aria-labelledby="facilities-heading">
-      <div class="section-head facilities-head">
-        <div><p class="eyebrow" data-i18n="facilitiesEyebrow">現場周辺</p><h2 id="facilities-heading" data-i18n="nearbyFacilities">店舗・資材調達候補</h2></div>
-        <p class="section-caption" data-i18n="facilitiesCaption">各現場からの運転経路をGoogleマップで開けます。営業状況・在庫・道路状況は出発前に確認してください。</p>
-      </div>
-      <div id="facilities-list" class="facility-groups"></div>
+      <details id="facilities-disclosure" class="facilities-disclosure panel">
+        <summary class="facilities-toggle">
+          <h2 id="facilities-heading" class="facilities-title">
+            <span data-i18n="nearbyFacilities">周辺のお店・資材調達</span>
+            <span class="facilities-toggle-state" aria-hidden="true">
+              <span class="facilities-open-label" data-i18n="openFacilities">開く</span>
+              <span class="facilities-close-label" data-i18n="closeFacilities">閉じる</span>
+              <span class="facilities-chevron"></span>
+            </span>
+          </h2>
+        </summary>
+        <div class="facilities-body">
+          <p class="section-caption" data-i18n="facilitiesCaption">各現場からの運転経路をGoogleマップで開けます。営業状況・在庫・道路状況は出発前に確認してください。</p>
+          <div id="facilities-list" class="facility-groups"></div>
+        </div>
+      </details>
     </section>
 
     <section class="section-head">
@@ -170,6 +181,6 @@
 
   <footer><span data-i18n="dashboardName">Construction Progress Dashboard</span><span data-i18n="publicOnly">Showing publication-approved information only</span><span><span data-i18n="lastUpdated">Last updated:</span> <time id="updated-at"></time></span></footer>
   <script src="data.js?v=20261209-goryo-plan"></script>
-  <script src="app.js?v=20261208-facilities"></script>
+  <script src="app.js?v=20261210-facilities-disclosure"></script>
 </body>
 </html>

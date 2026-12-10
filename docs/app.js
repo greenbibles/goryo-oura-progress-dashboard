@@ -21,7 +21,7 @@
       mon: "Mon", tue: "Tue", wed: "Wed", thu: "Thu", fri: "Fri", sat: "Sat", sun: "Sun",
       recordCaption: "Includes surveys and preparation. The start of removal and repair work is not yet confirmed.", latestLog: "Verified activity records", verifiedHistoryLabel: "Verified activity history", upcomingPlan: "Upcoming plan",
       upcomingCaption: "Site work is expected after inspection results are reviewed; construction windows remain estimates.", fieldMaterials: "Material references",
-      materialsCaption: "AI summaries are a reading aid. Follow the current catalog, product label, SDS and approved conditions. Registration does not establish material approval or use.", nearbyFacilities: "Stores and supply options", facilitiesCaption: "Open driving directions from each site in Google Maps. Check opening status, stock and road conditions before departure.", homeCenter: "Home centers", convenienceStore: "Convenience stores", facilityOptions: "{count} options", googleDirections: "Driving directions", storeInfo: "Store details", directionsToFacility: "Open Google Maps driving directions from {site} to {facility}", photoJournal: "Construction photo journal",
+      materialsCaption: "AI summaries are a reading aid. Follow the current catalog, product label, SDS and approved conditions. Registration does not establish material approval or use.", nearbyFacilities: "Nearby stores and supplies", openFacilities: "Open", closeFacilities: "Close", facilitiesCaption: "Open driving directions from each site in Google Maps. Check opening status, stock and road conditions before departure.", homeCenter: "Home centers", convenienceStore: "Convenience stores", facilityOptions: "{count} options", googleDirections: "Driving directions", storeInfo: "Store details", directionsToFacility: "Open Google Maps driving directions from {site} to {facility}", photoJournal: "Construction photo journal",
       galleryCaption: "Publication-approved milestone images", galleryPreviewCaption: "Preview-selected milestone images",
       noGalleryPhotos: "No construction photos have been added yet.", noSiteGalleryPhotos: "No construction photos have been added for {site} yet.",
       galleryLabel: "Construction photo gallery", openSelectedPhoto: "Open selected photo", zoom: "Zoom",
@@ -49,7 +49,7 @@
       mon: "月", tue: "火", wed: "水", thu: "木", fri: "金", sat: "土", sun: "日",
       recordCaption: "検査・準備を含む確認記録です。撤去・補修の着工日は未確認です。", latestLog: "検査・準備の記録", verifiedHistoryLabel: "確認済みの検査・準備の履歴", upcomingPlan: "今後の予定",
       upcomingCaption: "検査結果を確認してから作業開始を見込んでいます。施工期間は調整前の目安です。", fieldMaterials: "材料の参考資料",
-      materialsCaption: "AI要約は参考です。最新カタログ・製品表示・SDSと承諾条件を優先してください。資料の登録は材料の承諾・使用実績を示しません。", nearbyFacilities: "店舗・資材調達候補", facilitiesCaption: "各現場からの運転経路をGoogleマップで開けます。営業状況・在庫・道路状況は出発前に確認してください。", homeCenter: "ホームセンター", convenienceStore: "コンビニ", facilityOptions: "候補{count}件", googleDirections: "車での経路", storeInfo: "店舗情報", directionsToFacility: "{site}から{facility}までの運転経路をGoogleマップで開く", photoJournal: "写真で見る工事の記録",
+      materialsCaption: "AI要約は参考です。最新カタログ・製品表示・SDSと承諾条件を優先してください。資料の登録は材料の承諾・使用実績を示しません。", nearbyFacilities: "周辺のお店・資材調達", openFacilities: "開く", closeFacilities: "閉じる", facilitiesCaption: "各現場からの運転経路をGoogleマップで開けます。営業状況・在庫・道路状況は出発前に確認してください。", homeCenter: "ホームセンター", convenienceStore: "コンビニ", facilityOptions: "候補{count}件", googleDirections: "車での経路", storeInfo: "店舗情報", directionsToFacility: "{site}から{facility}までの運転経路をGoogleマップで開く", photoJournal: "写真で見る工事の記録",
       galleryCaption: "公開確認済みの節目写真", galleryPreviewCaption: "プレビュー選定済みの節目写真",
       noGalleryPhotos: "掲載写真はまだありません。", noSiteGalleryPhotos: "{site}の掲載写真はまだありません。",
       galleryLabel: "工事写真ギャラリー", openSelectedPhoto: "選択中の写真を拡大表示", zoom: "拡大",
@@ -226,6 +226,16 @@
   const notices = element("site-notes");
   notices.hidden = notes.length === 0;
   for (const item of notes) appendText(element("site-note-list"), "li", item.text);
+
+  const facilitiesDisclosure = element("facilities-disclosure");
+  const facilitiesStorageKey = `promoni.facilities.open:${window.location.pathname}`;
+  if (facilitiesDisclosure) {
+    // Keep the user's choice when the language or site filter reloads this page.
+    try { facilitiesDisclosure.open = window.sessionStorage.getItem(facilitiesStorageKey) === "true"; } catch {}
+    facilitiesDisclosure.addEventListener("toggle", () => {
+      try { window.sessionStorage.setItem(facilitiesStorageKey, String(facilitiesDisclosure.open)); } catch {}
+    });
+  }
 
   const facilitiesList = element("facilities-list");
   const facilityText = (item, key) => language === "en" ? (item[`${key}En`] || item[key]) : item[key];

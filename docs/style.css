@@ -359,6 +359,20 @@ footer { display: flex; justify-content: space-between; gap: 18px; max-width: 11
 .site-notes ul { padding-inline-start:1.15rem; margin:.3rem 0 0; }
 .site-notes li + li { margin-top:.25rem; }
 .active-scope { margin-left:auto; color:var(--muted); font-weight:700; font-size:.85rem; }
+.facilities-disclosure { margin:1.25rem 0; }
+.facilities-toggle { display:block; min-height:44px; padding:.85rem 1rem; cursor:pointer; list-style:none; }
+.facilities-toggle::-webkit-details-marker { display:none; }
+.facilities-toggle:focus-visible { outline:3px solid var(--orange); outline-offset:3px; }
+.facilities-title { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin:0; color:var(--navy); font-size:1rem; line-height:1.5; }
+.facilities-title > span:first-child { min-width:0; overflow-wrap:anywhere; }
+.facilities-toggle-state { display:inline-flex; align-items:center; flex:0 0 auto; gap:.65rem; color:var(--teal); font-size:.8rem; font-weight:700; }
+.facilities-chevron { width:.5rem; height:.5rem; border-right:2px solid currentColor; border-bottom:2px solid currentColor; transform:rotate(45deg); }
+.facilities-close-label { display:none; }
+.facilities-disclosure[open] .facilities-open-label { display:none; }
+.facilities-disclosure[open] .facilities-close-label { display:inline; }
+.facilities-disclosure[open] .facilities-chevron { transform:rotate(225deg); }
+.facilities-body { padding:0 1rem 1rem; border-top:1px solid var(--line); }
+.facilities-body > .section-caption { max-width:none; margin:.85rem 0; text-align:left; }
 .facility-groups { display:grid; gap:.8rem; }
 .facility-site-group { min-width:0; padding:1rem; border-top:3px solid var(--goryo); }
 .facility-site-group.oura { border-top-color:var(--oura); }
@@ -440,8 +454,6 @@ footer { display: flex; justify-content: space-between; gap: 18px; max-width: 11
   .calendar-card { padding:.55rem; }
   .calendar-day { min-height:2.7rem; }
   .active-scope { margin-left:0; }
-  .facilities-head { align-items:flex-start; }
-  .facilities-head .section-caption { text-align:left; }
   .facility-columns { grid-template-columns:minmax(0,1fr); }
   .facility-site-group { padding:.75rem; }
 }
