@@ -4,22 +4,22 @@ window.PROGRESS_DATA = {
     "shortMark": "灯",
     "contractStart": "2026-11-11",
     "contractEnd": "2027-02-26",
-    "plannedStart": null,
+    "plannedStart": "2026-12-14",
     "recordStart": null,
-    "asOf": "2026-12-09",
-    "lastActivity": "2026-12-03",
-    "updatedAt": "2026-12-09T11:02:11+09:00",
+    "asOf": "2026-12-10",
+    "lastActivity": "2026-12-10",
+    "updatedAt": "2026-12-10T02:33:45+00:00",
     "status": "契約締結済み",
-    "currentPhase": "アスベスト調査実施済み・分析結果待ち",
-    "currentMilestone": "分析結果の確認",
-    "sourceFiles": 7,
+    "currentPhase": "石綿調査結果を確認・着工準備中",
+    "currentMilestone": "12月14日 御領港・足場仮設予定",
+    "sourceFiles": 2,
     "overallProgress": null,
     "publicationReady": true,
     "weatherUrl": null,
-    "statusCopy": "御領港では12月14日から足場仮設に入る予定です。石綿分析結果は確認待ちで、着工と現場監督の立会い日程は調整中です。",
+    "statusCopy": "両灯台の調査対象材は石綿含有なしと報告されました。御領港は12月14日から足場仮設を予定しています。実際の着工と立会い日程は確認待ちです。",
     "timelineStart": "2026-11-01",
     "timelineEnd": "2027-02-26",
-    "milestoneNote": "結果確認後に施工日程を調整"
+    "milestoneNote": "実際の着工・立会い日程は確認待ち"
   },
   "sites": [
     {
@@ -190,7 +190,7 @@ window.PROGRESS_DATA = {
   "notes": [
     {
       "siteId": "common",
-      "text": "12月9日に共有された御領港の直近予定を反映しています。その他の工程は11月18日付の修正工程表による目安です。作業日程は分析結果を確認して調整します。"
+      "text": "御領港の12月11〜19日は、12月9日の現場連絡による予定です。その他の工程は11月18日付の修正工程表による目安で、具体的な施工日程は確認待ちです。"
     },
     {
       "siteId": "goryo",
@@ -264,7 +264,7 @@ window.PROGRESS_DATA = {
       ],
       "status": "planned",
       "label": "修正計画",
-      "summary": "修正工程表の予備期間。検査結果に応じて工程を調整します。"
+      "summary": "修正工程表の予備期間。全体工程に応じて調整します。"
     },
     {
       "id": "goryo-asbestos-inspection",
@@ -273,8 +273,8 @@ window.PROGRESS_DATA = {
       "start": "2026-12-03",
       "end": "2026-12-03",
       "status": "completed",
-      "label": "調査実施済み・結果待ち",
-      "summary": "12月3日に御領港のアスベスト調査を実施。分析結果は確認待ちです。",
+      "label": "現地調査実施済み",
+      "summary": "12月3日に御領港の現地調査を実施。12月10日に調査対象材の石綿含有なしの結果を確認しました。",
       "segments": [
         {
           "start": "2026-12-03",
@@ -325,8 +325,8 @@ window.PROGRESS_DATA = {
         }
       ],
       "status": "planned",
-      "label": "検査結果確認後の目安",
-      "summary": "11月18日付の修正工程表による予定期間。検査結果を確認してから作業開始を見込み、日程は調整します。"
+      "label": "工程表の目安・日程要確認",
+      "summary": "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。"
     },
     {
       "id": "goryo-concrete",
@@ -341,8 +341,8 @@ window.PROGRESS_DATA = {
         }
       ],
       "status": "planned",
-      "label": "検査結果確認後の目安",
-      "summary": "11月18日付の修正工程表による予定期間。検査結果を確認してから作業開始を見込み、日程は調整します。"
+      "label": "工程表の目安・日程要確認",
+      "summary": "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。"
     },
     {
       "id": "oura-asbestos-inspection",
@@ -351,8 +351,8 @@ window.PROGRESS_DATA = {
       "start": "2026-12-03",
       "end": "2026-12-03",
       "status": "completed",
-      "label": "調査実施済み・結果待ち",
-      "summary": "12月3日に大浦港のアスベスト調査を実施。分析結果は確認待ちです。",
+      "label": "現地調査実施済み",
+      "summary": "12月3日に大浦港の現地調査を実施。12月10日に調査対象材の石綿含有なしの結果を確認しました。",
       "segments": [
         {
           "start": "2026-12-03",
@@ -373,8 +373,8 @@ window.PROGRESS_DATA = {
         }
       ],
       "status": "planned",
-      "label": "検査結果確認後の目安",
-      "summary": "11月18日付の修正工程表による予定期間。検査結果を確認してから作業開始を見込み、日程は調整します。"
+      "label": "工程表の目安・日程要確認",
+      "summary": "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。"
     },
     {
       "id": "oura-equipment",
@@ -390,7 +390,7 @@ window.PROGRESS_DATA = {
       ],
       "status": "planned",
       "label": "日程・対象確認待ち",
-      "summary": "修正工程表の予定期間。検査結果を確認後に日程を調整します。大浦港の機器撤去範囲も確認待ちです。"
+      "summary": "修正工程表による目安です。大浦港の機器撤去範囲と具体的な施工日程は確認待ちです。"
     },
     {
       "id": "oura-tower",
@@ -405,8 +405,8 @@ window.PROGRESS_DATA = {
         }
       ],
       "status": "planned",
-      "label": "検査結果確認後の目安",
-      "summary": "11月18日付の修正工程表による予定期間。検査結果を確認してから作業開始を見込み、日程は調整します。"
+      "label": "工程表の目安・日程要確認",
+      "summary": "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。"
     },
     {
       "id": "oura-waste",
@@ -421,8 +421,8 @@ window.PROGRESS_DATA = {
         }
       ],
       "status": "planned",
-      "label": "検査結果確認後の目安",
-      "summary": "11月18日付の修正工程表による予定期間。検査結果を確認してから作業開始を見込み、日程は調整します。"
+      "label": "工程表の目安・日程要確認",
+      "summary": "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。"
     },
     {
       "id": "oura-concrete",
@@ -437,16 +437,16 @@ window.PROGRESS_DATA = {
         }
       ],
       "status": "planned",
-      "label": "検査結果確認後の目安",
-      "summary": "11月18日付の修正工程表による予定期間。検査結果を確認してから作業開始を見込み、日程は調整します。"
+      "label": "工程表の目安・日程要確認",
+      "summary": "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。"
     },
     {
       "id": "oura-cleanup",
       "siteId": "oura",
       "name": "足場解体・片付け",
       "status": "planned",
-      "label": "検査結果確認後の目安",
-      "summary": "11月18日付の修正工程表による予定期間。検査結果を確認してから作業開始を見込み、日程は調整します。",
+      "label": "工程表の目安・日程要確認",
+      "summary": "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。",
       "start": "2027-01-21",
       "end": "2027-01-22",
       "segments": [
@@ -460,17 +460,31 @@ window.PROGRESS_DATA = {
   "recent": [
     {
       "siteId": "goryo",
+      "date": "2026-12-10",
+      "actual": "事前調査結果を確認（対象材は石綿含有なし）",
+      "planned": "事前調査結果の確認",
+      "status": "completed"
+    },
+    {
+      "siteId": "oura",
+      "date": "2026-12-10",
+      "actual": "事前調査結果を確認（対象材は石綿含有なし）",
+      "planned": "事前調査結果の確認",
+      "status": "completed"
+    },
+    {
+      "siteId": "goryo",
       "date": "2026-12-09",
       "actual": "直近の作業予定を確認（立会い日程は調整中）",
       "planned": "仮設足場・解体作業",
-      "status": "planned"
+      "status": "completed"
     },
     {
       "siteId": "common",
       "date": "2026-12-05",
       "actual": "週報の更新を確認（実施欄は未記入）",
       "planned": "準備工（石綿分析結果待ち）",
-      "status": "planned"
+      "status": "completed"
     },
     {
       "siteId": "goryo",
@@ -555,7 +569,7 @@ window.PROGRESS_DATA = {
       "siteId": "goryo",
       "phase": "アスベスト調査",
       "title": "御領港・外壁タイルの試料採取",
-      "description": "外壁タイルの採取箇所と試料を記録した写真です。分析結果は確認待ちです。",
+      "description": "外壁タイルの採取箇所と試料を記録した写真です。調査対象材は石綿含有なしと報告されています。",
       "alt": "御領港一号防波堤灯台の外壁タイルの採取箇所と採取した試料",
       "date": "2026-12-03",
       "image": "gallery/2026-12-03-goryo-survey-tile.jpg"
@@ -573,7 +587,7 @@ window.PROGRESS_DATA = {
       "siteId": "oura",
       "phase": "アスベスト調査",
       "title": "大浦港・シーリング材の試料採取",
-      "description": "扉まわりのシーリング材の採取箇所と試料を記録した写真です。分析結果は確認待ちです。",
+      "description": "扉まわりのシーリング材の採取箇所と試料を記録した写真です。調査対象材は石綿含有なしと報告されています。",
       "alt": "大浦港防波堤灯台の扉まわりのシーリング材の採取箇所と試料",
       "date": "2026-12-03",
       "image": "gallery/2026-12-03-oura-survey-sealant.jpg"
@@ -601,8 +615,8 @@ window.PROGRESS_DATA = {
     {
       "siteId": "oura",
       "date": "2027-01-01",
-      "work": "仮設工事（検査結果確認後の目安）",
-      "note": "修正工程表では1月1〜2日。分析結果を確認して施工日程を調整します。"
+      "work": "仮設工事（工程表の目安・日程要確認）",
+      "note": "修正工程表では1月1〜2日。具体的な施工日程は確認待ちです。"
     }
   ],
   "calendarRanges": [
@@ -660,7 +674,7 @@ window.PROGRESS_DATA = {
       "siteId": "goryo",
       "label": "足場解体・片付け",
       "status": "planned",
-      "labelStatus": "検査結果確認後の目安"
+      "labelStatus": "工程表の目安・日程要確認"
     },
     {
       "start": "2027-01-23",
@@ -668,7 +682,7 @@ window.PROGRESS_DATA = {
       "siteId": "goryo",
       "label": "コンクリート打設",
       "status": "planned",
-      "labelStatus": "検査結果確認後の目安"
+      "labelStatus": "工程表の目安・日程要確認"
     },
     {
       "start": "2027-01-01",
@@ -676,7 +690,7 @@ window.PROGRESS_DATA = {
       "siteId": "oura",
       "label": "仮設工事",
       "status": "planned",
-      "labelStatus": "検査結果確認後の目安"
+      "labelStatus": "工程表の目安・日程要確認"
     },
     {
       "start": "2027-01-03",
@@ -692,7 +706,7 @@ window.PROGRESS_DATA = {
       "siteId": "oura",
       "label": "灯塔撤去",
       "status": "planned",
-      "labelStatus": "検査結果確認後の目安"
+      "labelStatus": "工程表の目安・日程要確認"
     },
     {
       "start": "2027-01-05",
@@ -700,7 +714,7 @@ window.PROGRESS_DATA = {
       "siteId": "oura",
       "label": "発生材処理",
       "status": "planned",
-      "labelStatus": "検査結果確認後の目安"
+      "labelStatus": "工程表の目安・日程要確認"
     },
     {
       "start": "2027-01-30",
@@ -708,7 +722,7 @@ window.PROGRESS_DATA = {
       "siteId": "oura",
       "label": "コンクリート打設",
       "status": "planned",
-      "labelStatus": "検査結果確認後の目安"
+      "labelStatus": "工程表の目安・日程要確認"
     },
     {
       "start": "2027-01-21",
@@ -716,7 +730,7 @@ window.PROGRESS_DATA = {
       "siteId": "oura",
       "label": "足場解体・片付け",
       "status": "planned",
-      "labelStatus": "検査結果確認後の目安"
+      "labelStatus": "工程表の目安・日程要確認"
     }
   ],
   "translations": {
@@ -743,7 +757,6 @@ window.PROGRESS_DATA = {
       "大浦港の機器撤去は対象を確認中。": "Equipment removal at Oura remains subject to scope confirmation.",
       "熊本への移動": "Travel to Kumamoto",
       "アスベスト検査": "Asbestos inspection",
-      "12月9日に共有された御領港の直近予定を反映しています。その他の工程は11月18日付の修正工程表による目安です。作業日程は分析結果を確認して調整します。": "Goryo's near-term dates reflect the December 9 site update. Other dates are estimates from the November 18 revised schedule. Work dates will be reviewed after the analysis results.",
       "御領港の現場監督立会いは着手時を目安に調整中です。機器撤去・発生材処理の個別日程は確認待ちです。": "A site supervision visit is being arranged around the start of work at Goryo. Dates for equipment removal and waste handling are pending confirmation.",
       "移動": "Travel",
       "現場連絡による予定": "Tentative site schedule",
@@ -759,11 +772,7 @@ window.PROGRESS_DATA = {
       "修正計画・現地施工前": "Revised plan; before site work",
       "11月18日付の修正工程表に記載された準備期間。現地施工の実績を示しません。": "Preparation period in the revised schedule dated November 18. This does not indicate completed site work.",
       "修正計画": "Revised plan",
-      "修正工程表の予備期間。検査結果に応じて工程を調整します。": "Reserve period in the revised schedule. The schedule will be reviewed after the inspection results.",
-      "検査結果確認後の目安": "Estimate after results review",
-      "11月18日付の修正工程表による予定期間。検査結果を確認してから作業開始を見込み、日程は調整します。": "Planned window in the revised schedule dated November 18. Site work is expected after the inspection results have been reviewed; dates remain subject to adjustment.",
       "日程・対象確認待ち": "Dates and scope to confirm",
-      "修正工程表の予定期間。検査結果を確認後に日程を調整します。大浦港の機器撤去範囲も確認待ちです。": "Planned window in the revised schedule. Dates will be reviewed after the inspection results; the equipment removal scope at Oura also needs confirmation.",
       "太平洋プレユーロックスGC": "Taiheiyo PRE U-LOX GC",
       "無収縮グラウト材": "Non-shrink grout",
       "コンクリート構造物の欠損部・増厚部や、接合部・間隙部の充填に用いるセメント系無収縮グラウトコンクリート。": "Cement-based non-shrink grout concrete for filling concrete defects, thickened sections, joints and gaps.",
@@ -782,26 +791,17 @@ window.PROGRESS_DATA = {
       "低温時の硬化、養生、換気・保護具と最新SDSを確認。": "Check curing in cold conditions, protection, ventilation, protective equipment and the current SDS.",
       "ボンド E200 製品ガイド・技術資料": "BOND E200 product guide and technical data",
       "2024年11月版": "November 2024 edition",
-      "アスベスト調査実施済み・分析結果待ち": "Asbestos survey completed; analysis results pending",
-      "分析結果の確認": "Review analysis results",
-      "結果確認後に施工日程を調整": "Review construction dates after the results",
-      "御領港では12月14日から足場仮設に入る予定です。石綿分析結果は確認待ちで、着工と現場監督の立会い日程は調整中です。": "Scaffolding at Goryo is tentatively scheduled to start on December 14. Asbestos analysis results are pending, and the start of work and the site supervision visit are being arranged.",
       "鍵の受け取り": "Key collection",
       "実施済み・準備": "Completed preparation",
-      "調査実施済み・結果待ち": "Survey completed; results pending",
       "アスベスト調査": "Asbestos survey",
       "アスベスト調査を実施（分析結果待ち）": "Asbestos survey carried out (analysis pending)",
       "週報の更新を確認（実施欄は未記入）": "Weekly report update confirmed (actual-work column blank)",
       "準備工（石綿分析結果待ち）": "Preparation (awaiting asbestos analysis results)",
       "鍵の受け取りを確認": "Key collection confirmed",
       "熊本への移動を確認": "Travel to Kumamoto confirmed",
-      "仮設工事（検査結果確認後の目安）": "Temporary works (estimate after results review)",
-      "修正工程表では1月1〜2日。分析結果を確認して施工日程を調整します。": "The revised schedule shows January 1–2. Construction dates will be reviewed after the analysis results.",
       "11月25日付の材料承諾を確認済み。現場での使用実績は未確認。": "Material approval dated November 25 has been confirmed. Use on site is not yet verified.",
       "12月1日の熊本への移動を確認。撤去・補修の着工記録とは別に扱います。": "Travel to Kumamoto on December 1 is confirmed. This is separate from the start of removal and repair work.",
       "12月2日の鍵の受け取りを確認。撤去・補修の着工記録とは別に扱います。": "Key collection on December 2 is confirmed. This is separate from the start of removal and repair work.",
-      "12月3日に御領港のアスベスト調査を実施。分析結果は確認待ちです。": "The asbestos survey at Goryo was carried out on December 3. Analysis results are pending.",
-      "12月3日に大浦港のアスベスト調査を実施。分析結果は確認待ちです。": "The asbestos survey at Oura was carried out on December 3. Analysis results are pending.",
       "共通": "Common",
       "共": "C",
       "調査当日の外観": "Exterior on the survey day",
@@ -810,12 +810,28 @@ window.PROGRESS_DATA = {
       "12月3日の調査当日に記録した灯台の外観です。": "The lighthouse exterior recorded on the survey day, December 3.",
       "御領港一号防波堤灯台の赤い灯塔と周辺の防波堤": "The red tower of Goryo Port No. 1 Breakwater Lighthouse and the surrounding breakwater",
       "御領港・外壁タイルの試料採取": "Goryo: exterior tile sampling",
-      "外壁タイルの採取箇所と試料を記録した写真です。分析結果は確認待ちです。": "The exterior tile sampling location and collected sample. Analysis results are pending.",
       "御領港一号防波堤灯台の外壁タイルの採取箇所と採取した試料": "The exterior tile sampling location and collected sample at Goryo Port No. 1 Breakwater Lighthouse",
       "大浦港防波堤灯台の赤い灯塔と周囲の港": "The red tower of Oura Port Breakwater Lighthouse and the surrounding port",
       "大浦港・シーリング材の試料採取": "Oura: sealant sampling",
-      "扉まわりのシーリング材の採取箇所と試料を記録した写真です。分析結果は確認待ちです。": "The door-frame sealant sampling location and collected sample. Analysis results are pending.",
-      "大浦港防波堤灯台の扉まわりのシーリング材の採取箇所と試料": "The door-frame sealant sampling location and sample at Oura Port Breakwater Lighthouse"
+      "大浦港防波堤灯台の扉まわりのシーリング材の採取箇所と試料": "The door-frame sealant sampling location and sample at Oura Port Breakwater Lighthouse",
+      "石綿調査結果を確認・着工準備中": "Asbestos results reviewed; preparing for site work",
+      "12月14日 御領港・足場仮設予定": "Dec 14: Goryo scaffolding planned",
+      "実際の着工・立会い日程は確認待ち": "Actual start and attendance dates to be confirmed",
+      "両灯台の調査対象材は石綿含有なしと報告されました。御領港は12月14日から足場仮設を予定しています。実際の着工と立会い日程は確認待ちです。": "The surveyed materials at both lighthouses were reported to contain no asbestos. Scaffolding at Goryo is planned from December 14. Actual commencement and supervisor attendance dates are awaiting confirmation.",
+      "御領港の12月11〜19日は、12月9日の現場連絡による予定です。その他の工程は11月18日付の修正工程表による目安で、具体的な施工日程は確認待ちです。": "The December 11–19 plan for Goryo was shared by field staff on December 9. Other phases remain estimates from the revised schedule dated November 18; specific construction dates are awaiting confirmation.",
+      "現地調査実施済み": "Site survey carried out",
+      "12月3日に御領港の現地調査を実施。12月10日に調査対象材の石綿含有なしの結果を確認しました。": "The site survey at Goryo was carried out on December 3. Results reporting no asbestos in the surveyed materials were reviewed on December 10.",
+      "12月3日に大浦港の現地調査を実施。12月10日に調査対象材の石綿含有なしの結果を確認しました。": "The site survey at Oura was carried out on December 3. Results reporting no asbestos in the surveyed materials were reviewed on December 10.",
+      "工程表の目安・日程要確認": "Schedule estimate; dates to confirm",
+      "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。": "An estimate from the revised schedule dated November 18. Specific construction dates, including alignment with the latest plans, are awaiting confirmation.",
+      "修正工程表による目安です。大浦港の機器撤去範囲と具体的な施工日程は確認待ちです。": "An estimate from the revised schedule. The equipment removal scope and specific construction dates at Oura are awaiting confirmation.",
+      "修正工程表の予備期間。全体工程に応じて調整します。": "Reserve period in the revised schedule, subject to the overall work program.",
+      "事前調査結果を確認（対象材は石綿含有なし）": "Survey results reviewed (no asbestos in the surveyed materials)",
+      "事前調査結果の確認": "Review of pre-work survey results",
+      "仮設工事（工程表の目安・日程要確認）": "Temporary works (schedule estimate; dates to confirm)",
+      "修正工程表では1月1〜2日。具体的な施工日程は確認待ちです。": "The revised schedule shows January 1–2. Specific construction dates are awaiting confirmation.",
+      "外壁タイルの採取箇所と試料を記録した写真です。調査対象材は石綿含有なしと報告されています。": "The exterior tile sampling location and collected sample. The surveyed materials were reported to contain no asbestos.",
+      "扉まわりのシーリング材の採取箇所と試料を記録した写真です。調査対象材は石綿含有なしと報告されています。": "The door-frame sealant sampling location and collected sample. The surveyed materials were reported to contain no asbestos."
     }
   }
 };
