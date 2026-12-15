@@ -10,23 +10,22 @@
   const UI_TEXT = {
     en: {
       calendarTitleLabel: "Work calendar",
-      eyebrowBrand: "ONE CONTRACT · TWO SITES", statusEyebrow: "CURRENT STATUS", compareEyebrow: "SITE OVERVIEW", compareSites: "Compare the two sites", workEyebrow: "WORK SCHEDULE", calendarEyebrow: "WORK CALENDAR", actualEyebrow: "VERIFIED RECORDS", upcomingEyebrow: "UPCOMING PLAN", photoEyebrow: "PHOTO JOURNAL", materialsEyebrow: "MATERIAL REFERENCES", facilitiesEyebrow: "NEAR EACH SITE", plannedStart: "Site work began", plannedStartNote: "Goryo scaffolding", allSites: "All sites", nextPlan: "Next plan", noUpcomingPlan: "No upcoming plan", siteCount: "{count} sites", siteScope: "View by site", workItem: "Work item", noVerifiedRecords: "No verified records", reviewItems: "Items to confirm", dayLabel: "Check a day", noCalendarEvents: "No entries for this date.", scrollSchedule: "Scroll within the schedule to see later dates.", skipToContent: "Skip to main content",
+      compareSites: "Site overview", plannedStart: "Site work began", plannedStartNote: "Goryo scaffolding", allSites: "All sites", nextPlan: "Next plan", noUpcomingPlan: "No upcoming plan", siteScope: "View by site", workItem: "Work item", noVerifiedRecords: "No verified records", reviewItems: "Pending confirmation", dayLabel: "Check a day", noCalendarEvents: "No entries for this date.", skipToContent: "Skip to main content",
       asOfLabel: "As of", checking: "Checking", weatherInfo: "Rain radar ↗", languageSelector: "Language",
       statusCopy: "See each site for details.",
-      projectSummaryLabel: "Project summary", contractPeriod: "Contract period", contractPeriodNote: "Period verified from source documents",
-      recordStart: "Verified record start", recordStartNote: "First confirmed work date", latestActual: "Latest verified record",
-      latestActualNote: "Checked against site-work records", siteMaps: "Google Maps", openSiteMap: "Open {site} in Google Maps (new tab)", workStream: "Work stream", statusLegendLabel: "Status legend",
+      projectSummaryLabel: "Project summary", contractPeriod: "Contract period",
+      recordStart: "Verified record start", recordStartNote: "First confirmed work date", latestActual: "Latest activity",
+      siteMaps: "Google Maps", openSiteMap: "Open {site} in Google Maps (new tab)", workStream: "Work stream", statusLegendLabel: "Status legend",
       completed: "Completed", inProgress: "In progress", paused: "Paused", planned: "Planned", scheduleLabel: "Work schedule, scrollable",
       calendarNavigationLabel: "Change displayed month", previousMonth: "Previous month", nextMonth: "Next month",
       mon: "Mon", tue: "Tue", wed: "Wed", thu: "Thu", fri: "Fri", sat: "Sat", sun: "Sun",
-      recordCaption: "Activities verified through field reports, weekly records and photos.", latestLog: "Verified activity records", verifiedHistoryLabel: "Verified activity history", upcomingPlan: "Upcoming plan",
-      upcomingCaption: "Plans from the weekly report and schedule. Dates may change.", fieldMaterials: "Material references",
-      materialsCaption: "AI summaries are a reading aid. Follow the current catalog, product label, SDS and approved conditions. Registration does not establish material approval or use.", nearbyFacilities: "Nearby stores and supplies", openFacilities: "Open", closeFacilities: "Close", facilitiesCaption: "Open driving directions from each site in Google Maps. Check opening status, stock and road conditions before departure.", homeCenter: "Home centers", convenienceStore: "Convenience stores", facilityOptions: "{count} options", googleDirections: "Driving directions", storeInfo: "Store details", directionsToFacility: "Open Google Maps driving directions from {site} to {facility}", photoJournal: "Construction photo journal",
-      galleryCaption: "Publication-approved milestone images", galleryPreviewCaption: "Preview-selected milestone images",
+      latestLog: "Site activity", verifiedHistoryLabel: "Verified activity history", upcomingPlan: "Upcoming plan",
+      fieldMaterials: "Material references",
+      materialsCaption: "Check the current catalog, SDS and approved conditions before use.", nearbyFacilities: "Nearby stores and supplies", openFacilities: "Open", closeFacilities: "Close", homeCenter: "Home centers", convenienceStore: "Convenience stores", facilityOptions: "{count} options", googleDirections: "Driving directions", storeInfo: "Store details", directionsToFacility: "Open Google Maps driving directions from {site} to {facility}", photoJournal: "Construction photo journal",
       noGalleryPhotos: "No construction photos have been added yet.", noSiteGalleryPhotos: "No construction photos have been added for {site} yet.",
       galleryLabel: "Construction photo gallery", openSelectedPhoto: "Open selected photo", zoom: "Zoom",
       previousPhoto: "Previous photo", nextPhoto: "Next photo", choosePhoto: "Choose a construction photo", closePhoto: "Close enlarged photo",
-      dashboardName: "Construction Progress Dashboard", publicOnly: "Showing publication-approved information only", previewOnly: "Local preview · publication approval pending", lastUpdated: "Last updated:",
+      dashboardName: "Construction Progress Dashboard", previewOnly: "Local preview · publication approval pending", lastUpdated: "Last updated:",
       pageTitleSuffix: "Construction Progress", waitingForConfirmation: "Awaiting confirmation", verifiedProgress: "Verified progress",
       currentMilestone: "Next milestone", latestActualWithDate: "Latest record: {date}",
       phaseDateRange: "{status} · {start} – {end}", noPhases: "No work phases are available.",
@@ -38,23 +37,22 @@
     },
     ja: {
       calendarTitleLabel: "工程カレンダー",
-      eyebrowBrand: "1契約・2現場", statusEyebrow: "いまの状況", compareEyebrow: "現場別の状況", compareSites: "2現場の比較", workEyebrow: "全体の見通し", calendarEyebrow: "日付で見る工程", actualEyebrow: "確認記録", upcomingEyebrow: "予定", photoEyebrow: "写真記録", materialsEyebrow: "材料資料", facilitiesEyebrow: "現場周辺", plannedStart: "現地作業開始", plannedStartNote: "御領港・足場仮設", allSites: "全体", nextPlan: "次の予定", noUpcomingPlan: "予定の記録なし", siteCount: "{count}現場", siteScope: "現場の切り替え", workItem: "工程", noVerifiedRecords: "確認済み記録なし", reviewItems: "確認事項", dayLabel: "日付を選ぶ", noCalendarEvents: "この日の記録はありません。", scrollSchedule: "後の日付は工程表の中を横にスクロールして確認できます。", skipToContent: "本文へ移動",
+      compareSites: "現場別の状況", plannedStart: "現地作業開始", plannedStartNote: "御領港・足場仮設", allSites: "全体", nextPlan: "次の予定", noUpcomingPlan: "予定の記録なし", siteScope: "現場の切り替え", workItem: "工程", noVerifiedRecords: "確認済み記録なし", reviewItems: "確認待ち", dayLabel: "日付を選ぶ", noCalendarEvents: "この日の記録はありません。", skipToContent: "本文へ移動",
       asOfLabel: "基準日", checking: "確認中", weatherInfo: "雨雲レーダー ↗", languageSelector: "言語",
       statusCopy: "現場ごとの状況をご確認ください。",
-      projectSummaryLabel: "工事概要", contractPeriod: "契約工期", contractPeriodNote: "根拠資料で確認できた期間",
-      recordStart: "実績記録開始", recordStartNote: "最初の確認済み実施日", latestActual: "最新の確認記録",
-      latestActualNote: "週報・現場記録で確認", siteMaps: "Google マップ", openSiteMap: "{site}をGoogle マップで開く（新しいタブ）", workStream: "工程の流れ", statusLegendLabel: "状態の凡例",
+      projectSummaryLabel: "工事概要", contractPeriod: "契約工期",
+      recordStart: "実績記録開始", recordStartNote: "最初の確認済み実施日", latestActual: "最新の記録",
+      siteMaps: "Google マップ", openSiteMap: "{site}をGoogle マップで開く（新しいタブ）", workStream: "工程の流れ", statusLegendLabel: "状態の凡例",
       completed: "実施済み", inProgress: "進行中", paused: "中断・休工", planned: "予定", scheduleLabel: "横にスクロールできる工程表",
       calendarNavigationLabel: "表示月の切り替え", previousMonth: "前月", nextMonth: "次月",
       mon: "月", tue: "火", wed: "水", thu: "木", fri: "金", sat: "土", sun: "日",
-      recordCaption: "現場からの報告や週報、写真で確認した内容です。", latestLog: "現場の記録", verifiedHistoryLabel: "確認済みの作業・調査・準備の履歴", upcomingPlan: "今後の予定",
-      upcomingCaption: "週報と工程表に基づく予定です。日程は変更になることがあります。", fieldMaterials: "材料の参考資料",
-      materialsCaption: "AI要約は参考です。最新カタログ・製品表示・SDSと承諾条件を優先してください。資料の登録は材料の承諾・使用実績を示しません。", nearbyFacilities: "周辺のお店・資材調達", openFacilities: "開く", closeFacilities: "閉じる", facilitiesCaption: "各現場からの運転経路をGoogleマップで開けます。営業状況・在庫・道路状況は出発前に確認してください。", homeCenter: "ホームセンター", convenienceStore: "コンビニ", facilityOptions: "候補{count}件", googleDirections: "車での経路", storeInfo: "店舗情報", directionsToFacility: "{site}から{facility}までの運転経路をGoogleマップで開く", photoJournal: "写真で見る工事の記録",
-      galleryCaption: "公開確認済みの節目写真", galleryPreviewCaption: "プレビュー選定済みの節目写真",
+      latestLog: "現場の記録", verifiedHistoryLabel: "確認済みの作業・調査・準備の履歴", upcomingPlan: "今後の予定",
+      fieldMaterials: "材料の参考資料",
+      materialsCaption: "使用前に最新のカタログ・SDS・承諾条件をご確認ください。", nearbyFacilities: "周辺のお店・資材調達", openFacilities: "開く", closeFacilities: "閉じる", homeCenter: "ホームセンター", convenienceStore: "コンビニ", facilityOptions: "候補{count}件", googleDirections: "車での経路", storeInfo: "店舗情報", directionsToFacility: "{site}から{facility}までの運転経路をGoogleマップで開く", photoJournal: "写真で見る工事の記録",
       noGalleryPhotos: "掲載写真はまだありません。", noSiteGalleryPhotos: "{site}の掲載写真はまだありません。",
       galleryLabel: "工事写真ギャラリー", openSelectedPhoto: "選択中の写真を拡大表示", zoom: "拡大",
       previousPhoto: "前の写真", nextPhoto: "次の写真", choosePhoto: "表示する工事写真を選択", closePhoto: "拡大写真を閉じる",
-      dashboardName: "工事進捗ダッシュボード", publicOnly: "公開用に限定した情報を表示", previewOnly: "ローカルプレビュー・公開承認待ち", lastUpdated: "最終更新：",
+      dashboardName: "工事進捗ダッシュボード", previewOnly: "ローカルプレビュー・公開承認待ち", lastUpdated: "最終更新：",
       pageTitleSuffix: "工事進捗", waitingForConfirmation: "確認待ち", verifiedProgress: "確認済み進捗",
       currentMilestone: "次の節目", latestActualWithDate: "最新記録 {date}",
       phaseDateRange: "{status} ・ {start} - {end}", noPhases: "表示できる工程がありません。",
@@ -98,10 +96,10 @@
     if (target) target.textContent = localize(value) ?? "";
   };
   document.querySelectorAll("[data-i18n]").forEach(target => { target.textContent = ui(target.dataset.i18n); });
-  const publicationStatus = document.querySelector('[data-i18n="publicOnly"]');
-  if (publicationStatus && project.publicationReady === false) publicationStatus.textContent = ui("previewOnly");
-  const galleryCaption = document.querySelector('[data-i18n="galleryCaption"]');
-  if (galleryCaption && project.publicationReady === false) galleryCaption.textContent = ui("galleryPreviewCaption");
+  if (project.publicationReady === false) {
+    setText("draft-flag",ui("previewOnly"));
+    element("draft-flag").hidden = false;
+  }
   document.querySelectorAll("[data-i18n-aria-label]").forEach(target => { target.setAttribute("aria-label", ui(target.dataset.i18nAriaLabel)); });
   document.querySelectorAll("[data-language]").forEach(button => {
     const active = button.dataset.language === language;
@@ -196,7 +194,6 @@
     link.href = url.href;
     if (scope === item.id) link.setAttribute("aria-current", "page");
   }
-  setText("active-scope", scope === "all" ? ui("allSites") : siteName(scope));
   const focusSite = sites.find(site=>site.id===scope);
   setText("planned-start", formatDate(focusSite ? focusSite.workStart : project.recordStart));
   if(focusSite) {
@@ -207,7 +204,6 @@
       if(focusSite[prop]) setText(dom,focusSite[prop]);
     }
   }
-  setText("site-count", ui("siteCount", {count: sites.length}));
   const scopedLatest = recent.filter(item=>scope==="all"||item.siteId===scope).map(item => item.date).sort().at(-1);
   setText("last-activity", scopedLatest ? formatDate(scopedLatest) : ui("noVerifiedRecords"));
   const overview = element("site-overview");
@@ -341,7 +337,7 @@
     cursor = new Date(Date.UTC(cursor.getUTCFullYear(),cursor.getUTCMonth()+1,1))) {
     scaleMonths.push(cursor);
   }
-  element("gantt-content").style.setProperty("--gantt-axis-width", `${scaleMonths.length * 18}rem`);
+  element("gantt-content").style.setProperty("--gantt-axis-width", `${scaleMonths.length * 14}rem`);
   const axis = document.createElement("div");
   axis.className = "gantt-axis";
   axis.style.gridTemplateColumns = scaleMonths.map(month =>
@@ -449,13 +445,14 @@
     const visible = monthRows.filter(r=>r.date>=tokyoDay());
     const source = element("forecast-source");
     source.hidden = false;
-    setText("forecast-jma",say("気象庁の最新予報 ↗","Latest JMA forecast ↗"));
+    setText("forecast-jma",say("気象庁の予報 ↗","JMA forecast ↗"));
     const older = visible.some(r=>Date.now()-Date.parse(r.issuedAt)>DAY);
     const caption = element("forecast-caption");
     caption.classList.toggle("older",older);
-    const label = visible.length ? say("気象庁の予報（表示用に加工）","Adapted from JMA forecasts") :
-      say("この月の予報は表示期間外です","No current forecast for this month");
+    const label = visible.length ? say("気象庁予報を加工","Adapted from JMA") :
+      "";
     const period = new Set(visible.map(r=>r.issuedAt)).size===1 ? " · "+published(visible[0]) : "";
+    caption.hidden = !visible.length;
     caption.textContent = label+period+(older?say(" · 発表から24時間以上"," · Over 24 hours old"):"");
   };
   const renderDayExtras = key => {
@@ -476,8 +473,10 @@
           appendText(pair,"b",prob+"%");
         }
       }
-      const type = f.weekly ? say("週間予報","Weekly forecast") : say("天気予報","Forecast");
-      appendText(panel,"small",[scopeName(f),areaName(f),type,published(f)].join(" · "));
+      const labels = [areaName(f)];
+      if (f.siteIds.length !== sites.length && scope === "all") labels.unshift(scopeName(f));
+      if (forecasts.some(other=>other.date.slice(0,7)===key.slice(0,7) && other.issuedAt!==f.issuedAt)) labels.push(published(f));
+      appendText(panel,"small",labels.join(" · "));
     }
     for(const note of dayNotes.filter(n=>n.date===key)) {
       const box=appendText(notices,"div","","notice-box");
@@ -635,8 +634,8 @@
     body.className = "log-body";
     appendText(body, "strong", localize(siteName(item.siteId)) + " · " + localize(item.actual || ui("noRecord")));
     const details=[];
-    if (item.planned) details.push(say("予定　","Plan · ")+localize(item.planned));
-    if (item.weather) details.push(say("週報の天候　","Reported weather · ")+localize(item.weather));
+
+    if (item.weather) details.push(say("天候　","Weather · ")+localize(item.weather));
     if (details.length) appendText(body, "small", details.join(" / "));
     row.append(pin, body);
     recentLog.appendChild(row);
@@ -648,10 +647,12 @@
     upcomingItems.forEach(item => {
       const row = document.createElement("div");
       row.className = "upcoming-item";
-      appendText(row, "div", formatShort(item.date), "upcoming-date");
+      const dates = item.end && item.end !== item.date
+        ? [formatShort(item.date),formatShort(item.end)].join(" – ") : formatShort(item.date);
+      appendText(row, "div", dates, "upcoming-date");
       const body = document.createElement("div");
       appendText(body, "strong", localize(siteName(item.siteId)) + " · " + localize(item.work));
-      appendText(body, "small", item.note || ui("plannedFallback"));
+      if (item.note) appendText(body, "small", item.note);
       row.appendChild(body);
       upcomingLog.appendChild(row);
     });
@@ -672,11 +673,13 @@
       appendText(heading, "strong", item.name);
       const state = appendText(summary, "span", item.reviewStatus === "reviewed" ? ui("reviewed") : ui("needsReview"), `material-state ${item.reviewStatus}`);
       state.setAttribute("aria-label", ui("summaryState", { state: state.textContent }));
+      if (item.reviewStatus === "reviewed") state.remove();
       summary.prepend(heading);
 
       const body = document.createElement("div");
       body.className = "material-body";
 
+      appendText(body,"p",ui("materialsCaption"),"material-reminder");
       const purpose = document.createElement("section");
       appendText(purpose, "h3", ui("purpose"));
       appendText(purpose, "p", item.purpose);

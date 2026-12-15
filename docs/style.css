@@ -94,7 +94,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 28px 24px 52px; }
   overflow: hidden;
 }
 .status-band > div:first-child { padding: 28px 30px; }
-.status-line { display: flex; align-items: center; gap: 9px; margin-top: 10px; color: var(--muted); font-size: 13px; }
+.status-line { display: flex; align-items: center; gap: 9px; margin-top: 0; color: var(--muted); font-size: 13px; }
 .pulse { width: 9px; height: 9px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 5px rgba(69, 131, 93, 0.12); }
 .status-band h2 { margin: 8px 0 4px; font-size: 30px; line-height: 1.2; overflow-wrap: anywhere; }
 .status-copy { max-width: 670px; margin: 0; color: var(--muted); font-size: 13px; }
@@ -112,13 +112,13 @@ main { max-width: 1180px; margin: 0 auto; padding: 28px 24px 52px; }
 .milestone small { color: var(--muted); font-size: 11px; }
 
 .summary-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 34px; }
-.summary { display: grid; align-content: center; min-width: 0; min-height: 112px; padding: 17px 18px; overflow-wrap: anywhere; }
+.summary { display: grid; align-content: start; min-width: 0; min-height: 112px; padding: 17px 18px; overflow-wrap: anywhere; }
 .summary > span, .summary small { display: block; color: var(--muted); font-size: 10px; }
 .summary strong { display: block; overflow-wrap: anywhere; margin: 7px 0 4px; font-size: 16px; line-height: 1.3; }
 
 .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin: 30px 0 10px; }
 .section-head h2 { margin: 2px 0 0; font-size: 20px; }
-.section-head.compact { min-height: 52px; margin-top: 30px; }
+.section-head.compact { min-height: 44px; margin-top: 24px; align-items:center; }
 .legend { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 12px; color: var(--muted); font-size: 11px; }
 .dot { display: inline-block; width: 8px; height: 8px; margin-right: 3px; border-radius: 50%; }
 .completed { background-color: var(--green); }
@@ -203,7 +203,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 28px 24px 52px; }
 .section-caption { max-width: 430px; margin: 0; color: var(--muted); font-size: 11px; text-align: right; }
 .upcoming-card { padding: 12px; }
 .upcoming-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
-.upcoming-item { display: flex; flex-direction: column; gap: 4px; min-width: 0; min-height: 92px; padding: 14px; border: 1px solid rgba(23, 54, 66, 0.14); border-radius: 6px; background: var(--surface); }
+.upcoming-item { display: flex; flex-direction: column; gap: 4px; min-width: 0; min-height: 0; padding: 14px; border: 1px solid rgba(23, 54, 66, 0.14); border-radius: 6px; background: var(--surface); }
 .upcoming-date { color: var(--blue); font-size: 10px; font-weight: 800; }
 .upcoming-item strong, .upcoming-item small { display: block; overflow-wrap: anywhere; }
 .upcoming-item strong { margin-top: 2px; font-size: 12px; line-height: 1.35; }
@@ -396,7 +396,7 @@ footer { display: flex; justify-content: space-between; gap: 18px; max-width: 11
 .gantt-hint { margin:.45rem 0 .65rem; color:var(--muted); font-size:.8rem; }
 .gantt-wrap { max-width:100%; padding:0; overflow:auto; border-radius:.45rem; }
 .gantt-wrap:focus-visible { outline:3px solid var(--teal); outline-offset:3px; }
-.gantt-content { --gantt-label-width:11.5rem; --gantt-axis-width:72rem; width:calc(var(--gantt-label-width) + var(--gantt-axis-width)); }
+.gantt-content { --gantt-label-width:11.5rem; --gantt-axis-width:72rem; width:max(100%,calc(var(--gantt-label-width) + var(--gantt-axis-width))); }
 .gantt-scale,.gantt-row { display:grid; grid-template-columns:var(--gantt-label-width) minmax(0,1fr); min-width:0; margin-left:0; }
 .gantt-scale { min-height:2.6rem; font-size:.8rem; background:#eef3ef; }
 .gantt-axis { display:grid; }
@@ -423,10 +423,10 @@ footer { display: flex; justify-content: space-between; gap: 18px; max-width: 11
 .calendar-day .num,.calendar-week span { font-size:.72rem; }
 .calendar-marks { display:flex; flex-wrap:wrap; gap:.13rem; }
 .calendar-marks .site-token { padding:.05rem .16rem; font-size:.64rem; min-width:1rem; min-height:1rem; }
-.calendar-detail { border-top:1px solid var(--line); margin-top:.8rem; padding-top:.7rem; }
-.calendar-detail label { display:block; font-weight:700; color:var(--navy); font-size:.85rem; }
-.calendar-detail select { width:100%; min-height:44px; margin-top:.35rem; padding:.45rem .6rem; border:1px solid #bfccc6; border-radius:.35rem; color:var(--navy); background:#fff; font:inherit; }
-.calendar-detail select:focus-visible { outline:3px solid var(--orange); outline-offset:2px; }
+.calendar-detail { border-top:1px solid var(--line); }
+.calendar-picker { margin-bottom:.45rem; }
+.calendar-picker select { width:100%; min-height:44px; padding:.45rem .6rem; border:1px solid #bfccc6; border-radius:.35rem; color:var(--navy); background:#fff; font:inherit; }
+.calendar-picker select:focus-visible { outline:3px solid var(--orange); outline-offset:2px; }
 .calendar-agenda { display:grid; gap:.3rem; list-style:none; padding:0; margin:.7rem 0 0; }
 .calendar-agenda li { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:start; gap:.4rem; font-size:.82rem; overflow-wrap:anywhere; }
 .event-state { color:#3f625c; font-size:.73rem; max-width:7.5rem; text-align:right; }
@@ -450,7 +450,7 @@ footer { display: flex; justify-content: space-between; gap: 18px; max-width: 11
   .summary-grid,.site-overview { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55rem; }
   .site-card { padding:.75rem; }
   .site-card h3 { font-size:.95rem; }
-  .gantt-content { --gantt-label-width:7.25rem; }
+  .gantt-content { --gantt-label-width:min(7.25rem,45vw); }
   .gantt-scale,.gantt { min-width:0; }
   .gantt-label { padding:.5rem .4rem; }
   .gantt-row { grid-template-columns:var(--gantt-label-width) minmax(0,1fr); }
@@ -475,7 +475,9 @@ footer { display: flex; justify-content: space-between; gap: 18px; max-width: 11
 
 .gantt-track { background-image:none; }
 
-.summary-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,10.4rem),1fr)); }
+.summary-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+@media(max-width:900px){ .summary-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:26rem){ .summary-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr)); } }
 .contract-date { display:inline-block; max-width:100%; }
 
 .site-map-links { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.5rem; }
@@ -505,7 +507,7 @@ footer { display: flex; justify-content: space-between; gap: 18px; max-width: 11
   .material-state { justify-self: start; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
 }
 
-.log-card > .section-caption { padding-top: 12px; text-align: left; }
+
 
 /* The radar stays accessible even when the saved forecast is unavailable. */
 #work-calendar { scroll-margin-top:1rem; }
@@ -540,7 +542,8 @@ button.calendar-day:focus-visible { position:relative; z-index:1; outline-offset
 .forecast-source { display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; column-gap:.65rem; font-size:.76rem; color:var(--muted); border-top:1px solid var(--line); padding-top:.22rem; overflow-wrap:anywhere; }
 .forecast-source .older { color:#8c4b12; font-weight:700; }
 .forecast-source a { display:inline-flex; align-items:center; min-height:44px; color:#105c64; text-underline-offset:.18em; font-weight:700; }
-.forecast-source + .calendar-detail { margin-top:0; padding-top:.5rem; }
+.forecast-source { margin-top:.55rem; padding-top:0; }
+.forecast-source a { margin-left:auto; }
 .forecast-box,.notice-box { padding:.7rem .85rem; color:var(--navy); margin-top:.55rem; background:#edf4f9; border-radius:.45rem; font-size:.9rem; overflow-wrap:anywhere; }
 .forecast-heading,.forecast-hours { display:flex; align-items:center; flex-wrap:wrap; gap:.25rem .6rem; }
 .forecast-heading strong { font-size:1rem; }
@@ -550,13 +553,13 @@ button.calendar-day:focus-visible { position:relative; z-index:1; outline-offset
 .forecast-box small { color:#455f70; display:block; margin-top:.3rem; }
 .notice-box { background:#fbf2da; color:#68450f; }
 .notice-box p { white-space:pre-wrap; margin:.15rem 0 0; }
-.calendar-detail select { min-width:0; max-width:100%; }
+.calendar-picker select { min-width:0; max-width:100%; }
 @media(max-width:480px){
   .calendar-card { padding:4px; }
   button.calendar-day { padding:3px 2px; }
   .day-top { gap:1px; }
   .day-top .forecast-icon { width:18px; height:18px; }
-  .forecast-source, .calendar-detail { padding-inline:.25rem; }
+  .forecast-source, .calendar-detail, .calendar-picker { padding-inline:.25rem; }
   .calendar-week span { padding-inline:0; }
 }
 @media(max-width:345px){
@@ -573,4 +576,35 @@ button.calendar-day:focus-visible { position:relative; z-index:1; outline-offset
 .calendar-day[aria-pressed="true"]:hover { background:#eaf6f2; }
 @media (min-width:961px) and (max-width:1200px) {
  .topbar .header-tools { gap:.45rem; }
+}
+
+/* Align the date control, calendar and log without extra captions. */
+.visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0; }
+.summary { min-height:0; padding:1rem; }
+.summary-grid { margin-bottom:1.4rem; }
+.summary #contract-period { display:flex; flex-wrap:wrap; align-items:center; gap:.15rem .3rem; }
+.summary strong { margin-bottom:0; }
+.log-body strong,.upcoming-item strong { font-size:.875rem; }
+.log-body small,.material-category { font-size:.75rem; }
+.material-card summary { position:relative; }
+.material-card summary::after { content:""; position:absolute; right:1.1rem; top:calc(50% - .4rem); width:.48rem; height:.48rem; border:solid var(--teal); border-width:0 2px 2px 0; transform:rotate(45deg); }
+.material-card[open] summary::after { transform:translateY(.25rem) rotate(225deg); }
+.material-reminder { margin:.45rem 0; font-size:.85rem; color:var(--muted); }
+.site-notes { display:flex; align-items:baseline; gap:.4rem 1.25rem; flex-wrap:wrap; padding:.7rem 1rem; margin-block:.85rem; }
+.site-notes ul { display:flex; flex-wrap:wrap; gap:.25rem 1.7rem; margin:0; }
+.site-notes li + li { margin:0; }
+.site-scope { margin-top:1rem; }
+.upcoming-item .upcoming-date { font-size:.8rem; line-height:1.5; margin-bottom:.25rem; }
+footer { flex-wrap:wrap; font-size:.77rem; }
+footer [hidden], .site-notes[hidden] { display:none; }
+@media (max-width:600px) {
+  .summary { padding:.8rem .7rem; }
+  .material-card summary { padding-right:2.6rem; }
+  .summary strong { font-size:.9rem; }
+  .site-map-links { gap:.35rem; }
+  .site-map-links a { min-width:44px; padding-inline:.36rem; }
+  .summary .contract-date { white-space:normal; }
+  .section-head.compact { min-height:0; }
+  .site-notes li { font-size:.85rem; }
+  footer span span { display:inline; }
 }

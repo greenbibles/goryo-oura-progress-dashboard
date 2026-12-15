@@ -6,13 +6,12 @@
   <meta name="robots" content="noindex,nofollow">
   <link rel="icon" href="data:,">
   <title>工事進捗ダッシュボード</title>
-  <link rel="stylesheet" href="style.css?v=220429ea5ea953">
+  <link rel="stylesheet" href="style.css?v=74bedcdf0097e9">
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipToContent">本文へ移動</a>
   <header class="topbar">
     <div class="brand-copy">
-      <p class="eyebrow" data-i18n="eyebrowBrand">1契約・2現場</p>
       <h1 id="project-name">御領港一号防波堤灯台ほか１件撤去工事</h1>
     </div>
     <a id="weather-link" class="weather-link" href="https://www.jma.go.jp/bosai/nowc/" target="_blank" rel="noopener noreferrer" data-i18n="weatherInfo">雨雲レーダー ↗</a>
@@ -28,7 +27,6 @@
   <main id="main-content">
     <section class="status-band" aria-labelledby="current-phase">
       <div>
-        <p class="eyebrow" data-i18n="statusEyebrow">いまの状況</p>
         <div class="status-line"><span class="pulse" aria-hidden="true"></span><strong id="project-status"></strong></div>
         <h2 id="current-phase"></h2>
         <p id="status-copy" class="status-copy" data-i18n="statusCopy">御領港で足場を仮設しています。</p>
@@ -41,17 +39,16 @@
     </section>
 
     <section class="summary-grid" aria-label="Project summary" data-i18n-aria-label="projectSummaryLabel">
-      <article class="summary"><span data-i18n="contractPeriod">Contract period</span><strong id="contract-period"></strong><small data-i18n="contractPeriodNote">Period verified from source documents</small></article>
+      <article class="summary"><span data-i18n="contractPeriod">Contract period</span><strong id="contract-period"></strong></article>
       <article class="summary"><span data-i18n="plannedStart">現地作業開始</span><strong id="planned-start"></strong><small data-i18n="plannedStartNote">御領港・足場仮設</small></article>
-      <article class="summary"><span data-i18n="latestActual">最新の確認記録</span><strong id="last-activity"></strong><small data-i18n="latestActualNote">週報・現場記録で確認</small></article>
+      <article class="summary"><span data-i18n="latestActual">最新の確認記録</span><strong id="last-activity"></strong></article>
       <article class="summary"><span data-i18n="siteMaps">Google マップ</span><div id="site-map-links" class="site-map-links"></div></article>
     </section>
 
 
   <section aria-labelledby="site-compare-heading">
     <div class="section-head">
-      <div><p class="eyebrow" data-i18n="compareEyebrow">現場別の状況</p><h2 id="site-compare-heading" data-i18n="compareSites">2現場の比較</h2></div>
-      <span id="site-count" class="section-caption"></span>
+      <div><h2 id="site-compare-heading" data-i18n="compareSites">現場別の状況</h2></div>
     </div>
     <div id="site-overview" class="site-overview"></div>
     <div id="site-notes" class="site-notes" aria-labelledby="site-notes-heading" hidden>
@@ -61,7 +58,6 @@
   </section>
   <div id="site-scope" class="site-scope">
     <nav id="site-filters" class="scope-controls" aria-label="現場の切り替え" data-i18n-aria-label="siteScope"></nav>
-    <span id="active-scope" class="active-scope"></span>
   </div>
 
     <section id="facilities-section" aria-labelledby="facilities-heading">
@@ -77,17 +73,15 @@
           </h2>
         </summary>
         <div class="facilities-body">
-          <p class="section-caption" data-i18n="facilitiesCaption">各現場からの運転経路をGoogleマップで開けます。営業状況・在庫・道路状況は出発前に確認してください。</p>
           <div id="facilities-list" class="facility-groups"></div>
         </div>
       </details>
     </section>
 
     <section class="section-head">
-      <div><p class="eyebrow" data-i18n="workEyebrow">全体の見通し</p><h2 data-i18n="workStream">Work stream</h2></div>
+      <div><h2 data-i18n="workStream">Work stream</h2></div>
       <div class="legend" aria-label="Status legend" data-i18n-aria-label="statusLegendLabel"><span class="dot completed"></span><span data-i18n="completed">Completed</span> <span class="dot in-progress"></span><span data-i18n="inProgress">In progress</span> <span class="dot paused"></span><span data-i18n="paused">Paused</span> <span class="dot planned"></span><span data-i18n="planned">Planned</span></div>
     </section>
-    <p class="gantt-hint" data-i18n="scrollSchedule">後の日付は工程表内を横にスクロールしてください。</p>
     <section class="panel gantt-wrap" tabindex="0" aria-label="工程表" data-i18n-aria-label="scheduleLabel">
       <div id="gantt-content" class="gantt-content">
         <div id="gantt-scale" class="gantt-scale"></div>
@@ -98,7 +92,7 @@
     <section class="two-col">
       <div class="column-block" id="work-calendar">
         <div class="section-head compact">
-          <div><p class="eyebrow" data-i18n="calendarEyebrow">日付で見る工程</p><h2 id="calendar-title" data-i18n="calendarTitleLabel">工程カレンダー</h2></div>
+          <div><h2 id="calendar-title" data-i18n="calendarTitleLabel">工程カレンダー</h2></div>
           <div class="calendar-nav" aria-label="Change displayed month" data-i18n-aria-label="calendarNavigationLabel">
             <button id="calendar-prev" type="button" aria-label="Previous month" data-i18n-aria-label="previousMonth">‹</button>
             <span id="calendar-month"></span>
@@ -106,15 +100,13 @@
           </div>
         </div>
         <section class="panel calendar-card">
+          <div class="calendar-picker">
+            <label class="visually-hidden" for="calendar-day-select" data-i18n="dayLabel">日付を選ぶ</label>
+            <select id="calendar-day-select"></select>
+          </div>
           <div class="calendar-week" aria-hidden="true"><span data-i18n="mon">Mon</span><span data-i18n="tue">Tue</span><span data-i18n="wed">Wed</span><span data-i18n="thu">Thu</span><span data-i18n="fri">Fri</span><span data-i18n="sat">Sat</span><span data-i18n="sun">Sun</span></div>
           <div id="calendar" class="calendar" role="group" aria-labelledby="calendar-title calendar-month"></div>
-          <div class="forecast-source" id="forecast-source" hidden>
-            <span id="forecast-caption"></span>
-            <a href="https://www.jma.go.jp/bosai/forecast/#area_type=offices&amp;area_code=430000" id="forecast-jma" target="_blank" rel="noopener noreferrer"></a>
-          </div>
           <div class="calendar-detail">
-            <label for="calendar-day-select" data-i18n="dayLabel">日付を選ぶ</label>
-            <select id="calendar-day-select"></select>
             <div aria-live="polite">
               <div id="day-forecasts" hidden></div>
               <div id="day-notices" hidden></div>
@@ -122,35 +114,36 @@
               <p id="calendar-empty" data-i18n="noCalendarEvents" hidden>この日の記録はありません。</p>
             </div>
           </div>
+          <div class="forecast-source" id="forecast-source" hidden>
+            <span id="forecast-caption"></span>
+            <a href="https://www.jma.go.jp/bosai/forecast/#area_type=offices&amp;area_code=430000" id="forecast-jma" target="_blank" rel="noopener noreferrer"></a>
+          </div>
         </section>
       </div>
       <div class="column-block">
-        <div class="section-head compact"><div><p class="eyebrow" data-i18n="actualEyebrow">確認記録</p><h2 data-i18n="latestLog">現場の記録</h2></div></div>
-        <section class="panel log-card" tabindex="0" aria-label="Verified work history" data-i18n-aria-label="verifiedHistoryLabel"><p class="section-caption" data-i18n="recordCaption">現場からの報告や週報、写真で確認した内容です。</p>
+        <div class="section-head compact"><div><h2 data-i18n="latestLog">現場の記録</h2></div></div>
+        <section class="panel log-card" tabindex="0" aria-label="Verified work history" data-i18n-aria-label="verifiedHistoryLabel">
         <div id="recent-log"></div></section>
       </div>
     </section>
 
     <section id="upcoming-section">
       <div class="section-head upcoming-head">
-        <div><p class="eyebrow" data-i18n="upcomingEyebrow">予定</p><h2 data-i18n="upcomingPlan">Upcoming plan</h2></div>
-        <p class="section-caption" data-i18n="upcomingCaption">週報と工程表に基づく予定です。日程は変更になることがあります。</p>
+        <div><h2 data-i18n="upcomingPlan">Upcoming plan</h2></div>
       </div>
       <section class="panel upcoming-card"><div id="upcoming-log" class="upcoming-grid"></div></section>
     </section>
 
     <section id="materials-section">
       <div class="section-head materials-head">
-        <div><p class="eyebrow" data-i18n="materialsEyebrow">材料資料</p><h2 data-i18n="fieldMaterials">材料の参考資料</h2></div>
-        <p class="section-caption" data-i18n="materialsCaption">AI要約は参考です。最新カタログ・製品表示・SDSと承諾条件を優先してください。資料の登録は材料の承諾・使用実績を示しません。</p>
+        <div><h2 data-i18n="fieldMaterials">材料の参考資料</h2></div>
       </div>
       <div id="materials-list" class="materials-grid"></div>
     </section>
 
     <section id="gallery-section">
       <div class="section-head gallery-head">
-        <div><p class="eyebrow" data-i18n="photoEyebrow">写真記録</p><h2 data-i18n="photoJournal">Construction photo journal</h2></div>
-        <p class="section-caption" data-i18n="galleryCaption">Publication-approved milestone images</p>
+        <div><h2 data-i18n="photoJournal">Construction photo journal</h2></div>
       </div>
       <p id="gallery-empty" class="empty-state" hidden></p>
       <div id="gallery" class="photo-carousel" hidden aria-label="Construction photo gallery" data-i18n-aria-label="galleryLabel">
@@ -185,8 +178,8 @@
     </div>
   </dialog>
 
-  <footer><span data-i18n="dashboardName">Construction Progress Dashboard</span><span data-i18n="publicOnly">Showing publication-approved information only</span><span><span data-i18n="lastUpdated">Last updated:</span> <time id="updated-at"></time></span></footer>
-  <script src="data.js?v=220429ea5ea953"></script>
-  <script src="app.js?v=220429ea5ea953"></script>
+  <footer><span data-i18n="dashboardName">Construction Progress Dashboard</span><span id="draft-flag" hidden></span><span><span data-i18n="lastUpdated">Last updated:</span> <time id="updated-at"></time></span></footer>
+  <script src="data.js?v=74bedcdf0097e9"></script>
+  <script src="app.js?v=74bedcdf0097e9"></script>
 </body>
 </html>
