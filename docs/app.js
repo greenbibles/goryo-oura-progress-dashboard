@@ -10,17 +10,17 @@
   const UI_TEXT = {
     en: {
       calendarTitleLabel: "Work calendar",
-      eyebrowBrand: "ONE CONTRACT · TWO SITES", statusEyebrow: "CURRENT STATUS", compareEyebrow: "SITE OVERVIEW", compareSites: "Compare the two sites", workEyebrow: "WORK SCHEDULE", calendarEyebrow: "WORK CALENDAR", actualEyebrow: "VERIFIED RECORDS", upcomingEyebrow: "UPCOMING PLAN", photoEyebrow: "PHOTO JOURNAL", materialsEyebrow: "MATERIAL REFERENCES", facilitiesEyebrow: "NEAR EACH SITE", plannedStart: "Planned site-work start", plannedStartNote: "Goryo scaffolding plan", allSites: "All sites", nextPlan: "Next plan", noUpcomingPlan: "No upcoming plan", siteCount: "{count} sites", siteScope: "View by site", workItem: "Work item", noVerifiedRecords: "No verified records", reviewItems: "Items to confirm", dayLabel: "Check a day", noCalendarEvents: "No entries for this date.", scrollSchedule: "Scroll within the schedule to see later dates.", skipToContent: "Skip to main content",
-      asOfLabel: "As of", checking: "Checking", weatherInfo: "Weather", languageSelector: "Language",
-      statusCopy: "Survey results have been reviewed. Actual commencement of site work is awaiting confirmation.",
+      eyebrowBrand: "ONE CONTRACT · TWO SITES", statusEyebrow: "CURRENT STATUS", compareEyebrow: "SITE OVERVIEW", compareSites: "Compare the two sites", workEyebrow: "WORK SCHEDULE", calendarEyebrow: "WORK CALENDAR", actualEyebrow: "VERIFIED RECORDS", upcomingEyebrow: "UPCOMING PLAN", photoEyebrow: "PHOTO JOURNAL", materialsEyebrow: "MATERIAL REFERENCES", facilitiesEyebrow: "NEAR EACH SITE", plannedStart: "Site work began", plannedStartNote: "Goryo scaffolding", allSites: "All sites", nextPlan: "Next plan", noUpcomingPlan: "No upcoming plan", siteCount: "{count} sites", siteScope: "View by site", workItem: "Work item", noVerifiedRecords: "No verified records", reviewItems: "Items to confirm", dayLabel: "Check a day", noCalendarEvents: "No entries for this date.", scrollSchedule: "Scroll within the schedule to see later dates.", skipToContent: "Skip to main content",
+      asOfLabel: "As of", checking: "Checking", weatherInfo: "Rain radar ↗", languageSelector: "Language",
+      statusCopy: "See each site for details.",
       projectSummaryLabel: "Project summary", contractPeriod: "Contract period", contractPeriodNote: "Period verified from source documents",
       recordStart: "Verified record start", recordStartNote: "First confirmed work date", latestActual: "Latest verified record",
       latestActualNote: "Checked against site-work records", siteMaps: "Google Maps", openSiteMap: "Open {site} in Google Maps (new tab)", workStream: "Work stream", statusLegendLabel: "Status legend",
       completed: "Completed", inProgress: "In progress", paused: "Paused", planned: "Planned", scheduleLabel: "Work schedule, scrollable",
       calendarNavigationLabel: "Change displayed month", previousMonth: "Previous month", nextMonth: "Next month",
       mon: "Mon", tue: "Tue", wed: "Wed", thu: "Thu", fri: "Fri", sat: "Sat", sun: "Sun",
-      recordCaption: "Verified survey, preparation and communication records. Actual commencement of site work is not yet confirmed.", latestLog: "Verified activity records", verifiedHistoryLabel: "Verified activity history", upcomingPlan: "Upcoming plan",
-      upcomingCaption: "Plans shared by field staff. Actual execution and attendance dates will be updated when confirmed.", fieldMaterials: "Material references",
+      recordCaption: "Activities verified through field reports, weekly records and photos.", latestLog: "Verified activity records", verifiedHistoryLabel: "Verified activity history", upcomingPlan: "Upcoming plan",
+      upcomingCaption: "Plans from the weekly report and schedule. Dates may change.", fieldMaterials: "Material references",
       materialsCaption: "AI summaries are a reading aid. Follow the current catalog, product label, SDS and approved conditions. Registration does not establish material approval or use.", nearbyFacilities: "Nearby stores and supplies", openFacilities: "Open", closeFacilities: "Close", facilitiesCaption: "Open driving directions from each site in Google Maps. Check opening status, stock and road conditions before departure.", homeCenter: "Home centers", convenienceStore: "Convenience stores", facilityOptions: "{count} options", googleDirections: "Driving directions", storeInfo: "Store details", directionsToFacility: "Open Google Maps driving directions from {site} to {facility}", photoJournal: "Construction photo journal",
       galleryCaption: "Publication-approved milestone images", galleryPreviewCaption: "Preview-selected milestone images",
       noGalleryPhotos: "No construction photos have been added yet.", noSiteGalleryPhotos: "No construction photos have been added for {site} yet.",
@@ -30,7 +30,7 @@
       pageTitleSuffix: "Construction Progress", waitingForConfirmation: "Awaiting confirmation", verifiedProgress: "Verified progress",
       currentMilestone: "Next milestone", latestActualWithDate: "Latest record: {date}",
       phaseDateRange: "{status} · {start} – {end}", noPhases: "No work phases are available.",
-      calendarTitle: "{month} Work Calendar", plannedWeather: "Planned: {planned} / Weather: {weather}", noRecord: "No record",
+      calendarTitle: "{month} Work Calendar", plannedWeather: "Planned: {planned} / Recorded weather: {weather}", noRecord: "No record",
       noRecentActuals: "No verified activity has been recorded yet.", plannedFallback: "Planned", reviewed: "Reference registered", needsReview: "Needs review",
       summaryState: "Summary status: {state}", purpose: "Purpose", fieldUse: "How it is used on site", checksBeforeUse: "Checks before use",
       sourceDocument: "Source document", summaryUpdated: "{version} / Summary updated {date}", viewCatalog: "View catalog", viewSds: "View SDS",
@@ -38,17 +38,17 @@
     },
     ja: {
       calendarTitleLabel: "工程カレンダー",
-      eyebrowBrand: "1契約・2現場", statusEyebrow: "いまの状況", compareEyebrow: "現場別の状況", compareSites: "2現場の比較", workEyebrow: "全体の見通し", calendarEyebrow: "日付で見る工程", actualEyebrow: "確認記録", upcomingEyebrow: "予定", photoEyebrow: "写真記録", materialsEyebrow: "材料資料", facilitiesEyebrow: "現場周辺", plannedStart: "現地工事の着工予定", plannedStartNote: "御領港・足場仮設の予定", allSites: "全体", nextPlan: "次の予定", noUpcomingPlan: "予定の記録なし", siteCount: "{count}現場", siteScope: "現場の切り替え", workItem: "工程", noVerifiedRecords: "確認済み記録なし", reviewItems: "確認事項", dayLabel: "日付を選ぶ", noCalendarEvents: "この日の記録はありません。", scrollSchedule: "後の日付は工程表の中を横にスクロールして確認できます。", skipToContent: "本文へ移動",
-      asOfLabel: "基準日", checking: "確認中", weatherInfo: "天気情報", languageSelector: "言語",
-      statusCopy: "調査結果を確認済みです。現地施工の開始は未確認です。",
+      eyebrowBrand: "1契約・2現場", statusEyebrow: "いまの状況", compareEyebrow: "現場別の状況", compareSites: "2現場の比較", workEyebrow: "全体の見通し", calendarEyebrow: "日付で見る工程", actualEyebrow: "確認記録", upcomingEyebrow: "予定", photoEyebrow: "写真記録", materialsEyebrow: "材料資料", facilitiesEyebrow: "現場周辺", plannedStart: "現地作業開始", plannedStartNote: "御領港・足場仮設", allSites: "全体", nextPlan: "次の予定", noUpcomingPlan: "予定の記録なし", siteCount: "{count}現場", siteScope: "現場の切り替え", workItem: "工程", noVerifiedRecords: "確認済み記録なし", reviewItems: "確認事項", dayLabel: "日付を選ぶ", noCalendarEvents: "この日の記録はありません。", scrollSchedule: "後の日付は工程表の中を横にスクロールして確認できます。", skipToContent: "本文へ移動",
+      asOfLabel: "基準日", checking: "確認中", weatherInfo: "雨雲レーダー ↗", languageSelector: "言語",
+      statusCopy: "現場ごとの状況をご確認ください。",
       projectSummaryLabel: "工事概要", contractPeriod: "契約工期", contractPeriodNote: "根拠資料で確認できた期間",
       recordStart: "実績記録開始", recordStartNote: "最初の確認済み実施日", latestActual: "最新の確認記録",
       latestActualNote: "週報・現場記録で確認", siteMaps: "Google マップ", openSiteMap: "{site}をGoogle マップで開く（新しいタブ）", workStream: "工程の流れ", statusLegendLabel: "状態の凡例",
       completed: "実施済み", inProgress: "進行中", paused: "中断・休工", planned: "予定", scheduleLabel: "横にスクロールできる工程表",
       calendarNavigationLabel: "表示月の切り替え", previousMonth: "前月", nextMonth: "次月",
       mon: "月", tue: "火", wed: "水", thu: "木", fri: "金", sat: "土", sun: "日",
-      recordCaption: "調査・準備・連絡の確認記録です。現地施工の開始は未確認です。", latestLog: "検査・準備の記録", verifiedHistoryLabel: "確認済みの検査・準備の履歴", upcomingPlan: "今後の予定",
-      upcomingCaption: "現場連絡で共有された予定です。実施状況と立会い日程を確認して更新します。", fieldMaterials: "材料の参考資料",
+      recordCaption: "現場からの報告や週報、写真で確認した内容です。", latestLog: "現場の記録", verifiedHistoryLabel: "確認済みの作業・調査・準備の履歴", upcomingPlan: "今後の予定",
+      upcomingCaption: "週報と工程表に基づく予定です。日程は変更になることがあります。", fieldMaterials: "材料の参考資料",
       materialsCaption: "AI要約は参考です。最新カタログ・製品表示・SDSと承諾条件を優先してください。資料の登録は材料の承諾・使用実績を示しません。", nearbyFacilities: "周辺のお店・資材調達", openFacilities: "開く", closeFacilities: "閉じる", facilitiesCaption: "各現場からの運転経路をGoogleマップで開けます。営業状況・在庫・道路状況は出発前に確認してください。", homeCenter: "ホームセンター", convenienceStore: "コンビニ", facilityOptions: "候補{count}件", googleDirections: "車での経路", storeInfo: "店舗情報", directionsToFacility: "{site}から{facility}までの運転経路をGoogleマップで開く", photoJournal: "写真で見る工事の記録",
       galleryCaption: "公開確認済みの節目写真", galleryPreviewCaption: "プレビュー選定済みの節目写真",
       noGalleryPhotos: "掲載写真はまだありません。", noSiteGalleryPhotos: "{site}の掲載写真はまだありません。",
@@ -58,7 +58,7 @@
       pageTitleSuffix: "工事進捗", waitingForConfirmation: "確認待ち", verifiedProgress: "確認済み進捗",
       currentMilestone: "次の節目", latestActualWithDate: "最新記録 {date}",
       phaseDateRange: "{status} ・ {start} - {end}", noPhases: "表示できる工程がありません。",
-      calendarTitle: "{month}月の工程カレンダー", plannedWeather: "予定：{planned} / 天候：{weather}", noRecord: "記録なし",
+      calendarTitle: "{month}月の工程カレンダー", plannedWeather: "予定　{planned}　／　記録天候　{weather}", noRecord: "記録なし",
       noRecentActuals: "確認済みの記録はまだありません。", plannedFallback: "予定", reviewed: "資料登録済み", needsReview: "要確認",
       summaryState: "要約状態：{state}", purpose: "使い道", fieldUse: "現場での使い方", checksBeforeUse: "使用前の確認",
       sourceDocument: "参照資料", summaryUpdated: "{version} / 要約更新 {date}", viewCatalog: "カタログを見る", viewSds: "SDSを見る",
@@ -174,7 +174,8 @@
 
   const weatherLink = element("weather-link");
   if (project.weatherUrl && weatherLink) {
-    weatherLink.href = project.weatherUrl;
+    weatherLink.href = sites.find(site=>site.id===scope)?.weatherUrl || project.weatherUrl;
+    weatherLink.title = language === "ja" ? "気象庁のナウキャストを開く" : "Open JMA Nowcast";
     weatherLink.hidden = false;
   }
 
@@ -196,9 +197,18 @@
     if (scope === item.id) link.setAttribute("aria-current", "page");
   }
   setText("active-scope", scope === "all" ? ui("allSites") : siteName(scope));
-  setText("planned-start", formatDate(project.plannedStart));
+  const focusSite = sites.find(site=>site.id===scope);
+  setText("planned-start", formatDate(focusSite ? focusSite.workStart : project.recordStart));
+  if(focusSite) {
+    const target=document.querySelector('[data-i18n="plannedStartNote"]');
+    target.textContent=localize(focusSite.startNote);
+    for (const [dom,prop] of [["project-status","status"],["current-phase","currentPhase"],["status-copy","statusCopy"],
+      ["milestone-value","currentMilestone"],["milestone-note","milestoneNote"]]) {
+      if(focusSite[prop]) setText(dom,focusSite[prop]);
+    }
+  }
   setText("site-count", ui("siteCount", {count: sites.length}));
-  const scopedLatest = recent.map(item => item.date).sort().at(-1);
+  const scopedLatest = recent.filter(item=>scope==="all"||item.siteId===scope).map(item => item.date).sort().at(-1);
   setText("last-activity", scopedLatest ? formatDate(scopedLatest) : ui("noVerifiedRecords"));
   const overview = element("site-overview");
   for (const site of sites) {
@@ -383,7 +393,105 @@
   }
   if (!phases.length) appendText(gantt,"p",ui("noPhases"),"empty-state");
 
+  // Forecasts belong to an area and a date, independent of work records and site notices.
+  const say = (ja,en) => language === "ja" ? ja : en;
+  const tokyoDate = new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Tokyo"});
+  const tokyoDay = () => tokyoDate.format(new Date());
+  const forecasts = Array.isArray(data.calendarForecasts) ? data.calendarForecasts.filter(
+    r=>Array.isArray(r.siteIds) && (scope==="all" || r.siteIds.includes(scope))) : [];
+  const dayNotes = list("calendarMemos");
+  const dailyWeather = key => key < tokyoDay() ? [] : forecasts.filter(f=>f.date===key);
+  const weatherName = row => say(row.description, row.descriptionEn || row.description);
+  const areaName = row => say(row.region, row.regionEn || row.region);
+  const noteTitle = say("管理者メモ","Manager’s note");
+  const scopeName = row => row.siteIds.length===sites.length && sites.length>1
+    ? say("両港共通","Both ports") : row.siteIds.map(id=>localize(siteName(id))).join(" / ");
+  const published = row => {
+    const time = new Intl.DateTimeFormat(locale, {month:"numeric",day:"numeric",hour:"2-digit",
+      minute:"2-digit",hourCycle:"h23",timeZone:"Asia/Tokyo"}).format(new Date(row.issuedAt));
+    return say(time+" 発表","Issued "+time+" JST");
+  };
+  function weatherArt(row) {
+    const label = row.short;
+    const sun = /晴/.test(label);
+    const rain = /雨|みぞれ/.test(label);
+    const snow = /雪|みぞれ/.test(label);
+    const sky = /曇|霧/.test(label) || rain || snow;
+    const icon = document.createElement("span");
+    icon.className = "forecast-icon";
+    icon.setAttribute("aria-hidden","true");
+    const svg = document.createElementNS("http://www.w3.org/2000/svg","svg");
+    svg.setAttribute("viewBox","0 0 32 30");
+    const shape = (d, fill, line, width=1.8) => {
+      const p = document.createElementNS(svg.namespaceURI,"path");
+      for (const [k,v] of Object.entries({d,fill,stroke:line,"stroke-width":width,"stroke-linecap":"round","stroke-linejoin":"round"})) p.setAttribute(k,v);
+      svg.append(p);
+      return p;
+    };
+    if(sun) {
+      const s=shape("M22 15a6 6 0 1 1-12 0a6 6 0 1 1 12 0M16 3v3M16 24v3M4 15h3M25 15h3M7.5 6.5l2 2M22.5 21.5l2 2M7.5 23.5l2-2M22.5 8.5l2-2","#ffcd52","#c77705",2.2);
+      if(sky) s.setAttribute("transform","translate(-1 0) scale(.73)");
+    }
+    if(sky) shape("M8 21a5.5 5.5 0 1 1 1-11a8 8 0 0 1 15 1a5 5 0 1 1 0 10Z",rain||snow?"#b0c7de":"#dae4ea","#516c81").setAttribute("transform",sun?"translate(5 6) scale(.83)":"");
+    if(rain) {
+      const drops = label.startsWith("雨")?"M10 24l-2 4M17 24l-2 4M24 24l-2 4":
+        label.includes("時々")?"M13 24l-2 4M21 24l-2 4":"M17 24l-2 4";
+      shape(drops,"none","#166bb1",2.8);
+    }
+    if(snow) shape("M14 13l5 5m0-5l-5 5M13 15.5h7","none","#17587a");
+    if(/雷/.test(label)) shape("M17 10L11 17h5l-1 5 7-8h-5Z","#ffdc5e","#966c10",1.3);
+    if(label==="霧") shape("M5 24h18M10 28h17","none","#526979");
+    icon.append(svg);
+    return icon;
+  }
+  const renderForecastInfo = (monthKey) => {
+    const monthRows = forecasts.filter(r=>r.date.startsWith(monthKey));
+    const visible = monthRows.filter(r=>r.date>=tokyoDay());
+    const source = element("forecast-source");
+    source.hidden = false;
+    setText("forecast-jma",say("気象庁の最新予報 ↗","Latest JMA forecast ↗"));
+    const older = visible.some(r=>Date.now()-Date.parse(r.issuedAt)>DAY);
+    const caption = element("forecast-caption");
+    caption.classList.toggle("older",older);
+    const label = visible.length ? say("気象庁の予報（表示用に加工）","Adapted from JMA forecasts") :
+      say("この月の予報は表示期間外です","No current forecast for this month");
+    const period = new Set(visible.map(r=>r.issuedAt)).size===1 ? " · "+published(visible[0]) : "";
+    caption.textContent = label+period+(older?say(" · 発表から24時間以上"," · Over 24 hours old"):"");
+  };
+  const renderDayExtras = key => {
+    const weather = element("day-forecasts"), notices = element("day-notices");
+    weather.replaceChildren();
+    notices.replaceChildren();
+    for(const f of dailyWeather(key)) {
+      const panel=appendText(weather,"div","","forecast-box");
+      const head=appendText(panel,"div","","forecast-heading");
+      head.appendChild(weatherArt(f));
+      appendText(head,"strong",weatherName(f));
+      if(Number.isInteger(f.pop)) appendText(head,"span",say("降水確率 ","Precipitation ")+f.pop+"%","daily-pop");
+      if(f.periods?.length) {
+        const slots = appendText(panel,"div","","forecast-hours");
+        appendText(slots,"span",say("降水確率","Precipitation (JST)"));
+        for(const [from,prob] of f.periods) {
+          const pair = appendText(slots,"span",from+"–"+(from+6)+say("時 ","h "));
+          appendText(pair,"b",prob+"%");
+        }
+      }
+      const type = f.weekly ? say("週間予報","Weekly forecast") : say("天気予報","Forecast");
+      appendText(panel,"small",[scopeName(f),areaName(f),type,published(f)].join(" · "));
+    }
+    for(const note of dayNotes.filter(n=>n.date===key)) {
+      const box=appendText(notices,"div","","notice-box");
+      appendText(box,"strong",noteTitle+" · "+localize(siteName(note.siteId)));
+      const content=appendText(box,"p","");
+      content.textContent=note.text;
+    }
+    weather.hidden = !weather.childElementCount;
+    notices.hidden = !notices.childElementCount;
+  };
+
+
   const allCalendarDates = [
+    ...forecasts.map(r=>r.date), ...dayNotes.map(n=>n.date),
     project.asOf, project.contractEnd,
     ...calendarRanges.flatMap(item=>[item.start,item.end]),
     ...recent.map(item=>item.date), ...upcomingItems.map(item=>item.date),
@@ -393,8 +501,12 @@
   const months = [];
   for (let cursor = new Date(Date.UTC(calendarStart.getUTCFullYear(),calendarStart.getUTCMonth(),1));
     cursor <= calendarEnd; cursor = new Date(Date.UTC(cursor.getUTCFullYear(),cursor.getUTCMonth()+1,1))) months.push(cursor);
-  let selectedMonth = Math.max(0,months.findIndex(month=>month.toISOString().slice(0,7)===project.asOf.slice(0,7)));
-  let selectedDate = project.asOf;
+  const requestedDate = pageUrl.searchParams.get("day");
+  const activeDay = dailyWeather(tokyoDay()).length ? tokyoDay() : project.asOf;
+  let selectedDate = /^\d{4}-\d{2}-\d{2}$/.test(requestedDate) && requestedDate>=allCalendarDates[0] &&
+    requestedDate<=allCalendarDates.at(-1) && Number.isFinite(+parseDate(requestedDate)) &&
+    parseDate(requestedDate).toISOString().startsWith(requestedDate) ? requestedDate : activeDay;
+  let selectedMonth = Math.max(0,months.findIndex(month=>month.toISOString().slice(0,7)===selectedDate.slice(0,7)));
   const calendar = element("calendar");
   const calendarPrev = element("calendar-prev");
   const calendarNext = element("calendar-next");
@@ -406,6 +518,10 @@
     return [...ranges,...actuals];
   };
   const renderAgenda = () => {
+    selectedDate = daySelect.value;
+    for(const cell of calendar.querySelectorAll("button[data-date]"))
+      cell.setAttribute("aria-pressed",String(cell.dataset.date===selectedDate));
+    renderDayExtras(selectedDate);
     agenda.replaceChildren();
     const events = eventsFor(daySelect.value);
     for (const event of events) {
@@ -416,7 +532,7 @@
       appendText(row,"span",event.labelStatus ? localize(event.labelStatus) : statusName(event.status),"event-state");
       agenda.appendChild(row);
     }
-    element("calendar-empty").hidden = events.length > 0;
+    element("calendar-empty").hidden = events.length>0 || !element("day-forecasts").hidden || !element("day-notices").hidden;
   };
   const renderCalendar = () => {
     const month = months[selectedMonth];
@@ -427,37 +543,86 @@
     setText("calendar-month",new Intl.DateTimeFormat(locale,{year:"numeric",month:"long",timeZone:"UTC"}).format(month));
     calendarPrev.disabled = selectedMonth === 0;
     calendarNext.disabled = selectedMonth === months.length-1;
+    renderForecastInfo(monthKey);
     calendar.replaceChildren();
     daySelect.replaceChildren();
     const lead = (month.getUTCDay()+6)%7;
     for (let i=0;i<lead;i++) calendar.appendChild(Object.assign(document.createElement("div"),{className:"calendar-day empty"}));
     for (let day=1;day<=days;day++) {
       const key = `${monthKey}-${String(day).padStart(2,"0")}`;
-      const cell = document.createElement("div");
+      const cell = document.createElement("button");
+      cell.type="button";
       cell.className = "calendar-day";
-      if (key === project.asOf) cell.classList.add("as-of-day");
-      appendText(cell,"span",String(day),"num");
-      const events = eventsFor(key);
-      const marks = document.createElement("div");
-      marks.className = "calendar-marks";
-      for (const id of new Set(events.map(event=>event.siteId || "common"))) {
-        const badge = appendText(marks,"span",localize(siteMark(id)),`site-token ${id}`);
-        badge.title = localize(siteName(id));
+      cell.dataset.date=key;
+      if(key===tokyoDay()) cell.setAttribute("aria-current","date");
+      const top=appendText(cell,"span","","day-top");
+      appendText(top,"span",String(day),"num");
+      const events=eventsFor(key);
+      const rows=dailyWeather(key);
+      const hasNote=dayNotes.some(n=>n.date===key);
+      const descriptions=[formatShort(key)];
+      for(const row of rows) {
+        const name = scopeName(row)+" "+areaName(row)+" "+weatherName(row);
+        descriptions.push(say("予報 ","Forecast ")+name);
+        const badge=appendText(top,"span","","day-icon");
+        badge.title=name;
+        if(rows.length>1) appendText(badge,"small",row.siteIds.map(id=>localize(siteMark(id))).join("/"));
+        badge.append(weatherArt(row));
       }
-      cell.appendChild(marks);
+      const marks = appendText(cell,"span","","calendar-marks");
+      for (const id of new Set(events.map(event=>event.siteId || "common"))) {
+        const badge = appendText(marks,"span",siteMark(id),"site-token "+id);
+        badge.title=localize(siteName(id));
+        descriptions.push(badge.title);
+      }
+      if(hasNote) {
+        appendText(marks,"span","","day-note").title=noteTitle;
+        descriptions.push(noteTitle);
+      }
+      if(rows.length===1 && language==="ja") appendText(marks,"span",rows[0].short,"forecast-abbrev");
+      cell.setAttribute("aria-label",descriptions.join(" · "));
+      cell.setAttribute("aria-controls","day-forecasts day-notices calendar-agenda");
+      cell.addEventListener("click",()=>{
+        daySelect.value=key;
+        daySelect.dispatchEvent(new Event("change",{bubbles:true}));
+      });
       calendar.appendChild(cell);
+
       const option = appendText(daySelect,"option",formatShort(key));
       option.value = key;
     }
     for (let i=0;i<(7-(lead+days)%7)%7;i++) calendar.appendChild(Object.assign(document.createElement("div"),{className:"calendar-day empty"}));
     daySelect.value = selectedDate.startsWith(monthKey) ? selectedDate :
+      activeDay.startsWith(monthKey) ? activeDay :
       [...daySelect.options].find(option=>eventsFor(option.value).length)?.value || `${monthKey}-01`;
     renderAgenda();
   };
-  daySelect.addEventListener("change",()=>{selectedDate=daySelect.value;renderAgenda();});
+  daySelect.addEventListener("change",()=>{
+    renderAgenda();
+    if (location.protocol.startsWith("http")) {
+      pageUrl.hash = location.hash;
+      pageUrl.searchParams.set("day", selectedDate);
+      history.replaceState(null,"",pageUrl);
+      for(const link of scopeBar.querySelectorAll("a")) {
+        const target = new URL(link.href);
+        target.searchParams.set("day",selectedDate);
+        link.href=target.href;
+      }
+    }
+  });
   calendarPrev.addEventListener("click",()=>{if(selectedMonth>0){selectedMonth--;renderCalendar();}});
   calendarNext.addEventListener("click",()=>{if(selectedMonth<months.length-1){selectedMonth++;renderCalendar();}});
   renderCalendar();
+  let lastTokyoDay = tokyoDay();
+  const updateForNewDay = () => {
+    if (lastTokyoDay !== tokyoDay()) {
+      lastTokyoDay = tokyoDay();
+      renderCalendar();
+    }
+  };
+  window.addEventListener("pageshow", updateForNewDay);
+  document.addEventListener("visibilitychange",updateForNewDay);
+  window.setInterval(updateForNewDay,60000);
 
   const recentLog = element("recent-log");
   recent.forEach(item => {
@@ -469,7 +634,10 @@
     const body = document.createElement("div");
     body.className = "log-body";
     appendText(body, "strong", localize(siteName(item.siteId)) + " · " + localize(item.actual || ui("noRecord")));
-    appendText(body, "small", ui("plannedWeather", { planned: localize(item.planned || "-"), weather: localize(item.weather || "-") }));
+    const details=[];
+    if (item.planned) details.push(say("予定　","Plan · ")+localize(item.planned));
+    if (item.weather) details.push(say("週報の天候　","Reported weather · ")+localize(item.weather));
+    if (details.length) appendText(body, "small", details.join(" / "));
     row.append(pin, body);
     recentLog.appendChild(row);
   });
