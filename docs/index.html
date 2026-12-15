@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex,nofollow">
   <link rel="icon" href="data:,">
   <title>工事進捗ダッシュボード</title>
-  <link rel="stylesheet" href="style.css?v=74bedcdf0097e9">
+  <link rel="stylesheet" href="style.css?v=5223fd6d8b18c5">
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipToContent">本文へ移動</a>
@@ -78,9 +78,14 @@
       </details>
     </section>
 
-    <section class="section-head">
+    <section class="section-head schedule-head">
       <div><h2 data-i18n="workStream">Work stream</h2></div>
-      <div class="legend" aria-label="Status legend" data-i18n-aria-label="statusLegendLabel"><span class="dot completed"></span><span data-i18n="completed">Completed</span> <span class="dot in-progress"></span><span data-i18n="inProgress">In progress</span> <span class="dot paused"></span><span data-i18n="paused">Paused</span> <span class="dot planned"></span><span data-i18n="planned">Planned</span></div>
+      <div class="legend" role="group" aria-label="Status legend" data-i18n-aria-label="statusLegendLabel">
+        <span class="legend-item"><span class="dot completed" aria-hidden="true"></span><span data-i18n="completed">Completed</span></span>
+        <span class="legend-item"><span class="dot in-progress" aria-hidden="true"></span><span data-i18n="inProgress">In progress</span></span>
+        <span class="legend-item"><span class="dot paused" aria-hidden="true"></span><span data-i18n="paused">Paused</span></span>
+        <span class="legend-item"><span class="dot planned" aria-hidden="true"></span><span data-i18n="planned">Planned</span></span>
+      </div>
     </section>
     <section class="panel gantt-wrap" tabindex="0" aria-label="工程表" data-i18n-aria-label="scheduleLabel">
       <div id="gantt-content" class="gantt-content">
@@ -179,7 +184,7 @@
   </dialog>
 
   <footer><span data-i18n="dashboardName">Construction Progress Dashboard</span><span id="draft-flag" hidden></span><span><span data-i18n="lastUpdated">Last updated:</span> <time id="updated-at"></time></span></footer>
-  <script src="data.js?v=74bedcdf0097e9"></script>
-  <script src="app.js?v=74bedcdf0097e9"></script>
+  <script src="data.js?v=5223fd6d8b18c5"></script>
+  <script src="app.js?v=5223fd6d8b18c5"></script>
 </body>
 </html>
