@@ -10,18 +10,18 @@
   const UI_TEXT = {
     en: {
       calendarTitleLabel: "Work calendar",
-      compareSites: "Site overview", plannedStart: "Site work began", plannedStartNote: "Goryo scaffolding", allSites: "All sites", nextPlan: "Next plan", noUpcomingPlan: "No upcoming plan", siteScope: "View by site", workItem: "Work item", noVerifiedRecords: "No verified records", reviewItems: "Pending confirmation", dayLabel: "Check a day", noCalendarEvents: "No entries for this date.", skipToContent: "Skip to main content",
-      asOfLabel: "As of", checking: "Checking", weatherInfo: "Rain radar ↗", languageSelector: "Language",
+      compareSites: "Site overview", plannedStart: "Site work began", plannedStartNote: "Goryo scaffolding", allSites: "All sites", nextPlan: "Next", noUpcomingPlan: "No upcoming plan", siteScope: "View by site", workItem: "Work item", noVerifiedRecords: "No verified records", reviewItems: "Pending confirmation", dayLabel: "Check a day", noCalendarEvents: "No entries for this date.", skipToContent: "Skip to main content",
+      asOfLabel: "As of", checking: "Checking", weatherInfo: "Rain radar\u00a0↗", languageSelector: "Language",
       statusCopy: "See each site for details.",
       projectSummaryLabel: "Project summary", contractPeriod: "Contract period",
       recordStart: "Verified record start", recordStartNote: "First confirmed work date", latestActual: "Latest activity",
       siteMaps: "Google Maps", openSiteMap: "Open {site} in Google Maps (new tab)", workStream: "Work stream", statusLegendLabel: "Status legend",
       completed: "Completed", inProgress: "In progress", paused: "Paused", planned: "Planned", scheduleLabel: "Work schedule, scrollable",
       calendarNavigationLabel: "Change displayed month", previousMonth: "Previous month", nextMonth: "Next month",
-      mon: "Mon", tue: "Tue", wed: "Wed", thu: "Thu", fri: "Fri", sat: "Sat", sun: "Sun",
+      mon: "Mo", tue: "Tu", wed: "We", thu: "Th", fri: "Fr", sat: "Sa", sun: "Su",
       latestLog: "Site activity", verifiedHistoryLabel: "Verified activity history", upcomingPlan: "Upcoming plan",
       fieldMaterials: "Material references",
-      materialsCaption: "Check the current catalog, SDS and approved conditions before use.", nearbyFacilities: "Nearby stores and supplies", openFacilities: "Open", closeFacilities: "Close", homeCenter: "Home centers", convenienceStore: "Convenience stores", facilityOptions: "{count} options", googleDirections: "Driving directions", storeInfo: "Store details", directionsToFacility: "Open Google Maps driving directions from {site} to {facility}", photoJournal: "Construction photo journal",
+      materialsCaption: "Check the current catalog, SDS and approved conditions before use.", nearbyFacilities: "Nearby stores and supplies", homeCenter: "Home centers", convenienceStore: "Convenience stores", googleDirections: "Directions", storeInfo: "Store details", directionsToFacility: "Open Google Maps driving directions from {site} to {facility}", photoJournal: "Site photos",
       noGalleryPhotos: "No construction photos have been added yet.", noSiteGalleryPhotos: "No construction photos have been added for {site} yet.",
       galleryLabel: "Construction photo gallery", openSelectedPhoto: "Open selected photo", zoom: "Zoom",
       previousPhoto: "Previous photo", nextPhoto: "Next photo", choosePhoto: "Choose a construction photo", closePhoto: "Close enlarged photo",
@@ -32,13 +32,13 @@
       calendarTitle: "{month} Work Calendar", plannedWeather: "Planned: {planned} / Recorded weather: {weather}", noRecord: "No record",
       noRecentActuals: "No verified activity has been recorded yet.", plannedFallback: "Planned", reviewed: "Reference registered", needsReview: "Needs review",
       summaryState: "Summary status: {state}", purpose: "Purpose", fieldUse: "How it is used on site", checksBeforeUse: "Checks before use",
-      sourceDocument: "Source document", summaryUpdated: "{version} / Summary updated {date}", viewCatalog: "View catalog", viewSds: "View SDS",
+      summaryUpdated: "{version} / Summary updated {date}", viewCatalog: "View catalog", viewSds: "View SDS",
       openPhotoNamed: "Open a larger view of {title}", photoTabLabel: "{date} {title}"
     },
     ja: {
       calendarTitleLabel: "工程カレンダー",
       compareSites: "現場別の状況", plannedStart: "現地作業開始", plannedStartNote: "御領港・足場仮設", allSites: "全体", nextPlan: "次の予定", noUpcomingPlan: "予定の記録なし", siteScope: "現場の切り替え", workItem: "工程", noVerifiedRecords: "確認済み記録なし", reviewItems: "確認待ち", dayLabel: "日付を選ぶ", noCalendarEvents: "この日の記録はありません。", skipToContent: "本文へ移動",
-      asOfLabel: "基準日", checking: "確認中", weatherInfo: "雨雲レーダー ↗", languageSelector: "言語",
+      asOfLabel: "基準日", checking: "確認中", weatherInfo: "雨雲レーダー\u00a0↗", languageSelector: "言語",
       statusCopy: "現場ごとの状況をご確認ください。",
       projectSummaryLabel: "工事概要", contractPeriod: "契約工期",
       recordStart: "実績記録開始", recordStartNote: "最初の確認済み実施日", latestActual: "最新の記録",
@@ -48,7 +48,7 @@
       mon: "月", tue: "火", wed: "水", thu: "木", fri: "金", sat: "土", sun: "日",
       latestLog: "現場の記録", verifiedHistoryLabel: "確認済みの作業・調査・準備の履歴", upcomingPlan: "今後の予定",
       fieldMaterials: "材料の参考資料",
-      materialsCaption: "使用前に最新のカタログ・SDS・承諾条件をご確認ください。", nearbyFacilities: "周辺のお店・資材調達", openFacilities: "開く", closeFacilities: "閉じる", homeCenter: "ホームセンター", convenienceStore: "コンビニ", facilityOptions: "候補{count}件", googleDirections: "車での経路", storeInfo: "店舗情報", directionsToFacility: "{site}から{facility}までの運転経路をGoogleマップで開く", photoJournal: "写真で見る工事の記録",
+      materialsCaption: "使用前に最新のカタログ・SDS・承諾条件をご確認ください。", nearbyFacilities: "周辺のお店・資材調達", homeCenter: "ホームセンター", convenienceStore: "コンビニ", googleDirections: "車での経路", storeInfo: "店舗情報", directionsToFacility: "{site}から{facility}までの運転経路をGoogleマップで開く", photoJournal: "工事写真",
       noGalleryPhotos: "掲載写真はまだありません。", noSiteGalleryPhotos: "{site}の掲載写真はまだありません。",
       galleryLabel: "工事写真ギャラリー", openSelectedPhoto: "選択中の写真を拡大表示", zoom: "拡大",
       previousPhoto: "前の写真", nextPhoto: "次の写真", choosePhoto: "表示する工事写真を選択", closePhoto: "拡大写真を閉じる",
@@ -59,7 +59,7 @@
       calendarTitle: "{month}月の工程カレンダー", plannedWeather: "予定　{planned}　／　記録天候　{weather}", noRecord: "記録なし",
       noRecentActuals: "確認済みの記録はまだありません。", plannedFallback: "予定", reviewed: "資料登録済み", needsReview: "要確認",
       summaryState: "要約状態：{state}", purpose: "使い道", fieldUse: "現場での使い方", checksBeforeUse: "使用前の確認",
-      sourceDocument: "参照資料", summaryUpdated: "{version} / 要約更新 {date}", viewCatalog: "カタログを見る", viewSds: "SDSを見る",
+      summaryUpdated: "{version} / 要約更新 {date}", viewCatalog: "カタログを見る", viewSds: "SDSを見る",
       openPhotoNamed: "{title}の写真を拡大表示", photoTabLabel: "{date} {title}"
     }
   };
@@ -113,8 +113,8 @@
     });
   });
   const parseDate = iso => new Date(`${iso}T00:00:00Z`);
-  const formatDate = iso => iso
-    ? new Intl.DateTimeFormat(locale, { year: "numeric", month: "long", day: "numeric", timeZone: "Asia/Tokyo" }).format(parseDate(iso))
+  const formatDate = (iso, month = "long") => iso
+    ? new Intl.DateTimeFormat(locale, { year: "numeric", month, day: "numeric", timeZone: "Asia/Tokyo" }).format(parseDate(iso))
     : ui("waitingForConfirmation");
   const formatShort = iso => new Intl.DateTimeFormat(locale, {
     month: "short", day: "numeric", weekday: "short", timeZone: "Asia/Tokyo",
@@ -134,15 +134,34 @@
   document.title = `${localize(project.name)} | ${ui("pageTitleSuffix")}`;
   setText("project-mark", project.shortMark || (language === "ja" ? "工" : "W"));
   setText("project-name", project.name);
-  setText("as-of", formatDate(project.asOf));
+  if (language === "ja" && project.name.includes("ほか")) {
+    const heading = element("project-name");
+    const split = project.name.indexOf("ほか");
+    heading.replaceChildren(project.name.slice(0,split), document.createElement("wbr"), project.name.slice(split));
+  }
+  setText("as-of", formatDate(project.asOf, "short"));
   setText("project-status", project.status);
   setText("current-phase", project.currentPhase);
   if (project.statusCopy) setText("status-copy", project.statusCopy);
   const period = element("contract-period");
   const compactDate = new Intl.DateTimeFormat(locale, {year:"numeric",month:"numeric",day:"numeric",timeZone:"Asia/Tokyo"});
+  const summaryDate = date => date ? compactDate.format(parseDate(date)) : ui("waitingForConfirmation");
+  const rangeText = (start, end) => {
+    if (!end || start === end) return formatShort(start);
+    const a = parseDate(start);
+    const b = parseDate(end);
+    if (language === "ja") {
+      const weekday = new Intl.DateTimeFormat("ja-JP", { weekday: "short", timeZone: "UTC" });
+      const left = (a.getUTCMonth() + 1) + "/" + a.getUTCDate() + "(" + weekday.format(a) + ")";
+      const right = (start.slice(0, 7) === end.slice(0, 7) ? "" : (b.getUTCMonth() + 1) + "/")
+        + b.getUTCDate() + "(" + weekday.format(b) + ")";
+      return left + "〜" + right;
+    }
+    return new Intl.DateTimeFormat(locale, { month: "short", day: "numeric", timeZone: "UTC" }).formatRange(a,b);
+  };
   for (const [index, date] of [project.contractStart,project.contractEnd].entries()) {
     if (index) period.appendChild(document.createTextNode(" – "));
-    appendText(period,"span",date ? compactDate.format(parseDate(date)) : ui("waitingForConfirmation"),"contract-date");
+    appendText(period,"span",summaryDate(date),"contract-date");
   }
   const siteMapLinks = element("site-map-links");
   for (const site of sites) {
@@ -195,19 +214,20 @@
     if (scope === item.id) link.setAttribute("aria-current", "page");
   }
   const focusSite = sites.find(site=>site.id===scope);
-  setText("planned-start", formatDate(focusSite ? focusSite.workStart : project.recordStart));
+  setText("planned-start", summaryDate(focusSite ? focusSite.workStart : project.recordStart));
   if(focusSite) {
     const target=document.querySelector('[data-i18n="plannedStartNote"]');
     target.textContent=localize(focusSite.startNote);
+    target.hidden = !target.textContent || focusSite.startNote === focusSite.shortName;
     for (const [dom,prop] of [["project-status","status"],["current-phase","currentPhase"],["status-copy","statusCopy"],
       ["milestone-value","currentMilestone"],["milestone-note","milestoneNote"]]) {
       if(focusSite[prop]) setText(dom,focusSite[prop]);
     }
   }
   const scopedLatest = recent.filter(item=>scope==="all"||item.siteId===scope).map(item => item.date).sort().at(-1);
-  setText("last-activity", scopedLatest ? formatDate(scopedLatest) : ui("noVerifiedRecords"));
+  setText("last-activity", scopedLatest ? summaryDate(scopedLatest) : ui("noVerifiedRecords"));
   const overview = element("site-overview");
-  for (const site of sites) {
+  for (const site of focusSite ? [focusSite] : sites) {
     const card = document.createElement("article");
     card.className = `site-card panel ${site.id}`;
     const meta = document.createElement("div");
@@ -223,7 +243,7 @@
       .sort((a,b) => a.date.localeCompare(b.date));
     const nextDate = next[0]?.date;
     const nextLabel = nextDate
-      ? `${formatShort(nextDate)} · ${next.filter(event => event.date === nextDate).map(event => localize(event.work)).join(language === "ja" ? "・" : " / ")}`
+      ? `${next.filter(event => event.date === nextDate).map(event => rangeText(nextDate,event.end) + " · " + localize(event.work)).join(" / ")}`
       : ui("noUpcomingPlan");
     appendText(card, "p", `${ui("nextPlan")}: ${nextLabel}`, "site-next");
     overview.appendChild(card);
@@ -267,7 +287,6 @@
     const groupTitle = document.createElement("div");
     appendText(groupTitle, "span", site.mark, `site-token ${site.id}`);
     appendText(groupTitle, "h3", site.name);
-    appendText(groupHead, "span", ui("facilityOptions", { count: siteFacilities.length }), "facility-count");
     groupHead.prepend(groupTitle);
 
     const columns = document.createElement("div");
@@ -337,7 +356,13 @@
     cursor = new Date(Date.UTC(cursor.getUTCFullYear(),cursor.getUTCMonth()+1,1))) {
     scaleMonths.push(cursor);
   }
-  element("gantt-content").style.setProperty("--gantt-axis-width", `${scaleMonths.length * 14}rem`);
+  const chart = element("gantt-content");
+  chart.style.setProperty("--gantt-axis-width", `calc(${scaleMonths.length} * clamp(144px, 48vw, 14rem))`);
+  const boundaries = scaleMonths.slice(1).map(month => {
+    const position = (month.getTime() - chartStart) / chartSpan * 100;
+    return `linear-gradient(to right, transparent ${position}%, #e3e9e7 ${position}% calc(${position}% + 1px), transparent 0)`;
+  });
+  chart.style.setProperty("--month-lines", boundaries.join(", ") || "none");
   const axis = document.createElement("div");
   axis.className = "gantt-axis";
   axis.style.gridTemplateColumns = scaleMonths.map(month =>
@@ -347,6 +372,24 @@
   for (const month of scaleMonths) appendText(axis,"span",monthFormatter.format(month));
   appendText(ganttScale,"span",ui("workItem"),"gantt-label");
   ganttScale.appendChild(axis);
+  const currentMonth = scaleMonths.findIndex(d => d.toISOString().slice(0,7) === project.asOf.slice(0,7));
+  if (currentMonth >= 0) {
+    axis.children[currentMonth].classList.add("as-of-month");
+    const viewport = chart.parentElement;
+    let lastPosition = 0;
+    const showCurrentMonth = () => {
+      // Keep a month the reader has scrolled to, even if the page resizes.
+      if (Math.abs(viewport.scrollLeft - lastPosition) > 1) return;
+      viewport.scrollLeft = axis.children[currentMonth].getBoundingClientRect().left - axis.getBoundingClientRect().left;
+      lastPosition = viewport.scrollLeft;
+    };
+    showCurrentMonth();
+    if ("ResizeObserver" in window) {
+      const observer = new ResizeObserver(showCurrentMonth);
+      observer.observe(viewport);
+      observer.observe(axis);
+    }
+  }
   for (const id of ["common", ...sites.map(site=>site.id)]) {
     const items = phases.filter(phase => (phase.siteId || "common") === id);
     if (!items.length) continue;
@@ -359,17 +402,22 @@
       row.className = "gantt-row";
       const label = document.createElement("div");
       label.className = "gantt-label";
-      appendText(label,"strong",phase.name);
+      const phaseTitle = appendText(label,"strong",phase.name);
+      if (language === "ja" && phase.name.includes("・")) {
+        const split = phase.name.indexOf("・") + 1;
+        phaseTitle.replaceChildren(phase.name.slice(0,split), document.createElement("wbr"), phase.name.slice(split));
+        phaseTitle.classList.add("phase-pair");
+      }
       appendText(label,"small",localize(phase.label));
       row.appendChild(label);
       const track = document.createElement("div");
       track.className = "gantt-track";
       const segments = Array.isArray(phase.segments) && phase.segments.length
         ? phase.segments : [{start:phase.start,end:phase.end}];
-      const dateText = segments.map(segment => segment.start === segment.end
-        ? formatShort(segment.start) : `${formatShort(segment.start)} – ${formatShort(segment.end)}`
-      ).join(" / ");
-      appendText(label,"small",dateText,"gantt-date-label");
+      const dateText = segments.map(s => rangeText(s.start,s.end)).join(" / ");
+      const dateLabel = appendText(label,"small",dateText,"gantt-date-label");
+      dateLabel.title = segments.map(s => s.start === s.end ? formatShort(s.start)
+        : formatShort(s.start) + " – " + formatShort(s.end)).join(" / ");
       for (const segment of segments) {
         const left = Math.max(0,(parseDate(segment.start).getTime()-chartStart)/chartSpan*100);
         const right = Math.min(100,(parseDate(segment.end).getTime()+DAY-chartStart)/chartSpan*100);
@@ -379,7 +427,7 @@
         if (phase.id === "oura-equipment") bar.classList.add("scope-pending");
         bar.style.left = `${left}%`;
         bar.style.width = `${right-left}%`;
-        bar.title = `${localize(phase.name)} · ${formatShort(segment.start)} – ${formatShort(segment.end)} · ${localize(phase.summary)}`;
+        bar.title = `${localize(phase.name)} · ${rangeText(segment.start, segment.end)} · ${localize(phase.summary)}`;
         bar.setAttribute("aria-hidden","true");
         track.appendChild(bar);
       }
@@ -445,7 +493,7 @@
     const visible = monthRows.filter(r=>r.date>=tokyoDay());
     const source = element("forecast-source");
     source.hidden = false;
-    setText("forecast-jma",say("気象庁の予報 ↗","JMA forecast ↗"));
+    setText("forecast-jma",say("予報を見る ↗","View forecast ↗"));
     const older = visible.some(r=>Date.now()-Date.parse(r.issuedAt)>DAY);
     const caption = element("forecast-caption");
     caption.classList.toggle("older",older);
@@ -526,9 +574,12 @@
     for (const event of events) {
       const row = document.createElement("li");
       const id = event.siteId || "common";
-      appendText(row,"span",siteMark(id),`site-token ${id}`);
-      appendText(row,"span",`${localize(siteName(id))} · ${localize(event.label)}`);
-      appendText(row,"span",event.labelStatus ? localize(event.labelStatus) : statusName(event.status),"event-state");
+      appendText(row, "span", siteName(id), `site-token ${id}`);
+      appendText(row, "span", event.label);
+      const state = event.labelStatus ? localize(event.labelStatus) : statusName(event.status);
+      if (!(event.status === "planned" && event.labelStatus === "週報の予定" && localize(event.label).includes(ui("planned")))) {
+        appendText(row, "span", state, "event-state");
+      }
       agenda.appendChild(row);
     }
     element("calendar-empty").hidden = events.length>0 || !element("day-forecasts").hidden || !element("day-notices").hidden;
@@ -578,7 +629,6 @@
         appendText(marks,"span","","day-note").title=noteTitle;
         descriptions.push(noteTitle);
       }
-      if(rows.length===1 && language==="ja") appendText(marks,"span",rows[0].short,"forecast-abbrev");
       cell.setAttribute("aria-label",descriptions.join(" · "));
       cell.setAttribute("aria-controls","day-forecasts day-notices calendar-agenda");
       cell.addEventListener("click",()=>{
@@ -630,13 +680,12 @@
     appendText(row, "div", formatShort(item.date), "log-date");
     const pin = document.createElement("div");
     pin.className = `log-pin ${item.status}`;
+    pin.setAttribute("role", "img");
+    pin.setAttribute("aria-label", statusName(item.status));
     const body = document.createElement("div");
     body.className = "log-body";
     appendText(body, "strong", localize(siteName(item.siteId)) + " · " + localize(item.actual || ui("noRecord")));
-    const details=[];
-
-    if (item.weather) details.push(say("天候　","Weather · ")+localize(item.weather));
-    if (details.length) appendText(body, "small", details.join(" / "));
+    if (item.weather) appendText(body, "small", say("天候　","Weather · ") + localize(item.weather));
     row.append(pin, body);
     recentLog.appendChild(row);
   });
@@ -647,8 +696,7 @@
     upcomingItems.forEach(item => {
       const row = document.createElement("div");
       row.className = "upcoming-item";
-      const dates = item.end && item.end !== item.date
-        ? [formatShort(item.date),formatShort(item.end)].join(" – ") : formatShort(item.date);
+      const dates = rangeText(item.date, item.end);
       appendText(row, "div", dates, "upcoming-date");
       const body = document.createElement("div");
       appendText(body, "strong", localize(siteName(item.siteId)) + " · " + localize(item.work));
@@ -697,7 +745,6 @@
       const source = document.createElement("div");
       source.className = "material-source";
       const sourceCopy = document.createElement("p");
-      appendText(sourceCopy, "span", ui("sourceDocument"));
       appendText(sourceCopy, "strong", item.sourceTitle);
       appendText(sourceCopy, "small", ui("summaryUpdated", { version: localize(item.sourceVersion), date: formatDate(item.updatedAt) }));
       const links = document.createElement("div");
@@ -759,14 +806,21 @@
     setText(`${prefix}-site`, photoSite?.shortName);
     setText(`${prefix}-date`, formatDate(item.date));
     setText(`${prefix}-phase`, item.phase);
-    setText(`${prefix}-title`, item.title);
-    setText(`${prefix}-description`, item.description);
+    const fullTitle = localize(item.title);
+    const name = localize(photoSite?.shortName);
+    const prefixLength = name && fullTitle.startsWith(name) && /^[・:：·]/.test(fullTitle.slice(name.length).trimStart())
+      ? name.length : 0;
+    const title = prefixLength ? fullTitle.slice(prefixLength).replace(/^\s*[・:：·]\s*/, "") : fullTitle;
+    setText(`${prefix}-title`, title);
+    element(`${prefix}-phase`).hidden = !item.phase || localize(item.phase) === title;
+    if (prefix === "dialog") setText("dialog-description", item.description);
   };
   const openPhoto = item => {
     element("dialog-image").src = item.image;
     element("dialog-image").alt = localize(item.alt);
     fillPhotoText("dialog", item);
     dialog.showModal();
+    dialog.scrollTop = 0;
   };
   const selectPhoto = index => {
     selectedPhoto = (index + galleryItems.length) % galleryItems.length;
@@ -778,7 +832,7 @@
     galleryMain.setAttribute("aria-label", ui("openPhotoNamed", { title: localize(item.title) }));
     galleryTabs.querySelectorAll("button").forEach((button, buttonIndex) => {
       const active = buttonIndex === selectedPhoto;
-      button.setAttribute("aria-selected", String(active));
+      button.setAttribute("aria-pressed", String(active));
       button.tabIndex = active ? 0 : -1;
     });
   };
@@ -787,7 +841,7 @@
     const button = document.createElement("button");
     button.type = "button";
     button.className = "photo-tab";
-    button.setAttribute("role", "tab");
+    button.setAttribute("aria-controls", "photo-stage");
     button.setAttribute("aria-label", ui("photoTabLabel", { date: formatDate(item.date), title: localize(item.title) }));
     const image = document.createElement("img");
     image.src = item.image;
@@ -796,20 +850,27 @@
     image.decoding = "async";
     const copy = document.createElement("span");
     appendText(copy, "time", item.date.slice(5).replace("-", "/"));
-    appendText(copy, "strong", item.title);
+    appendText(copy, "strong", siteName(item.siteId));
     button.append(image, copy);
     button.addEventListener("click", () => selectPhoto(index));
-    if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) button.addEventListener("pointerenter", () => selectPhoto(index));
+    if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      button.addEventListener("pointerenter", () => {
+        if (!galleryTabs.contains(document.activeElement)) selectPhoto(index);
+      });
+    }
     galleryTabs.appendChild(button);
   });
 
   selectPhoto(0);
   galleryMain.addEventListener("click", () => openPhoto(galleryItems[selectedPhoto]));
+  element("photo-zoom").addEventListener("click", () => openPhoto(galleryItems[selectedPhoto]));
   element("gallery-prev").addEventListener("click", () => selectPhoto(selectedPhoto - 1));
   element("gallery-next").addEventListener("click", () => selectPhoto(selectedPhoto + 1));
   gallery.addEventListener("keydown", event => {
-    if (event.key === "ArrowLeft") { event.preventDefault(); selectPhoto(selectedPhoto - 1); }
-    if (event.key === "ArrowRight") { event.preventDefault(); selectPhoto(selectedPhoto + 1); }
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    event.preventDefault();
+    selectPhoto(selectedPhoto + (event.key === "ArrowLeft" ? -1 : 1));
+    if (galleryTabs.contains(event.target)) galleryTabs.children[selectedPhoto].focus();
   });
   element("dialog-close").addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", event => { if (event.target === dialog) dialog.close(); });

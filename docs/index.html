@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex,nofollow">
   <link rel="icon" href="data:,">
   <title>工事進捗ダッシュボード</title>
-  <link rel="stylesheet" href="style.css?v=5223fd6d8b18c5">
+  <link rel="stylesheet" href="style.css?v=c74342b4b6689f">
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipToContent">本文へ移動</a>
@@ -46,30 +46,23 @@
     </section>
 
 
-  <section aria-labelledby="site-compare-heading">
-    <div class="section-head">
-      <div><h2 id="site-compare-heading" data-i18n="compareSites">現場別の状況</h2></div>
-    </div>
-    <div id="site-overview" class="site-overview"></div>
-    <div id="site-notes" class="site-notes" aria-labelledby="site-notes-heading" hidden>
-      <h3 id="site-notes-heading" data-i18n="reviewItems">確認事項</h3>
-      <ul id="site-note-list"></ul>
-    </div>
-  </section>
-  <div id="site-scope" class="site-scope">
-    <nav id="site-filters" class="scope-controls" aria-label="現場の切り替え" data-i18n-aria-label="siteScope"></nav>
-  </div>
-
+    <section id="site-scope" aria-labelledby="site-compare-heading">
+      <div class="section-head site-scope">
+        <h2 id="site-compare-heading" data-i18n="compareSites">現場別の状況</h2>
+        <nav id="site-filters" class="scope-controls" aria-label="現場の切り替え" data-i18n-aria-label="siteScope"></nav>
+      </div>
+      <div id="site-overview" class="site-overview"></div>
+      <div id="site-notes" class="site-notes" aria-labelledby="site-notes-heading" hidden>
+        <h3 id="site-notes-heading" data-i18n="reviewItems">確認事項</h3>
+        <ul id="site-note-list"></ul>
+      </div>
+    </section>
     <section id="facilities-section" aria-labelledby="facilities-heading">
       <details id="facilities-disclosure" class="facilities-disclosure panel">
         <summary class="facilities-toggle">
           <h2 id="facilities-heading" class="facilities-title">
             <span data-i18n="nearbyFacilities">周辺のお店・資材調達</span>
-            <span class="facilities-toggle-state" aria-hidden="true">
-              <span class="facilities-open-label" data-i18n="openFacilities">開く</span>
-              <span class="facilities-close-label" data-i18n="closeFacilities">閉じる</span>
-              <span class="facilities-chevron"></span>
-            </span>
+            <span class="facilities-chevron" aria-hidden="true"></span>
           </h2>
         </summary>
         <div class="facilities-body">
@@ -152,39 +145,40 @@
       </div>
       <p id="gallery-empty" class="empty-state" hidden></p>
       <div id="gallery" class="photo-carousel" hidden aria-label="Construction photo gallery" data-i18n-aria-label="galleryLabel">
-        <div class="photo-stage panel">
-          <button id="gallery-main" class="photo-main" type="button" aria-label="Open selected photo" data-i18n-aria-label="openSelectedPhoto">
+        <div id="photo-stage" class="photo-stage panel">
+          <button id="gallery-main" aria-haspopup="dialog" class="photo-main" type="button" aria-label="Open selected photo" data-i18n-aria-label="openSelectedPhoto">
             <img id="gallery-main-image" src="" alt="">
-            <span class="gallery-zoom" aria-hidden="true" data-i18n="zoom">Zoom</span>
           </button>
-          <div class="photo-detail" aria-live="polite">
+          <div class="photo-detail">
             <div class="photo-progress"><span id="gallery-counter"></span><span class="photo-line"></span></div>
             <div class="gallery-meta"><time id="gallery-date"></time><span id="gallery-site" hidden></span><span id="gallery-phase"></span></div>
-            <h3 id="gallery-title"></h3>
-            <p id="gallery-description"></p>
+            <h3 id="gallery-title" aria-live="polite"></h3>
             <div class="photo-controls">
               <button id="gallery-prev" type="button" aria-label="Previous photo" data-i18n-aria-label="previousPhoto">‹</button>
+              <button id="photo-zoom" type="button" data-i18n="zoom" aria-haspopup="dialog">Zoom</button>
               <button id="gallery-next" type="button" aria-label="Next photo" data-i18n-aria-label="nextPhoto">›</button>
             </div>
+            <div id="gallery-tabs" class="photo-tabs" role="group" aria-label="Choose a construction photo" data-i18n-aria-label="choosePhoto"></div>
           </div>
         </div>
-        <div id="gallery-tabs" class="photo-tabs" role="tablist" aria-label="Choose a construction photo" data-i18n-aria-label="choosePhoto"></div>
       </div>
     </section>
   </main>
 
   <dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="dialog-title">
-    <button id="dialog-close" class="dialog-close" type="button" aria-label="Close enlarged photo" data-i18n-aria-label="closePhoto">×</button>
+    <div class="dialog-bar">
+      <div class="gallery-meta"><time id="dialog-date"></time><span id="dialog-site" hidden></span><span id="dialog-phase"></span></div>
+      <button id="dialog-close" class="dialog-close" type="button" aria-label="Close enlarged photo" data-i18n-aria-label="closePhoto">×</button>
+    </div>
     <img id="dialog-image" src="" alt="">
     <div class="dialog-caption">
-      <p><time id="dialog-date"></time><span id="dialog-site" hidden></span><span id="dialog-phase"></span></p>
       <h2 id="dialog-title"></h2>
       <p id="dialog-description"></p>
     </div>
   </dialog>
 
-  <footer><span data-i18n="dashboardName">Construction Progress Dashboard</span><span id="draft-flag" hidden></span><span><span data-i18n="lastUpdated">Last updated:</span> <time id="updated-at"></time></span></footer>
-  <script src="data.js?v=5223fd6d8b18c5"></script>
-  <script src="app.js?v=5223fd6d8b18c5"></script>
+  <footer><span id="draft-flag" hidden></span><span><span data-i18n="lastUpdated">Last updated:</span> <time id="updated-at"></time></span></footer>
+  <script src="data.js?v=c74342b4b6689f"></script>
+  <script src="app.js?v=c74342b4b6689f"></script>
 </body>
 </html>
