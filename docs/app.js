@@ -800,25 +800,46 @@
   const galleryTabs = element("gallery-tabs");
   let selectedPhoto = 0;
 
-  const fillPhotoText = (prefix, item) => {
+  const captions = galleryItems.map(item => {
     const photoSite = sites.find(site => site.id === item.siteId);
-    element(`${prefix}-site`).hidden = !photoSite;
-    setText(`${prefix}-site`, photoSite?.shortName);
-    setText(`${prefix}-date`, formatDate(item.date));
-    setText(`${prefix}-phase`, item.phase);
     const fullTitle = localize(item.title);
     const name = localize(photoSite?.shortName);
     const prefixLength = name && fullTitle.startsWith(name) && /^[・:：·]/.test(fullTitle.slice(name.length).trimStart())
       ? name.length : 0;
     const title = prefixLength ? fullTitle.slice(prefixLength).replace(/^\s*[・:：·]\s*/, "") : fullTitle;
-    setText(`${prefix}-title`, title);
-    element(`${prefix}-phase`).hidden = !item.phase || localize(item.phase) === title;
-    if (prefix === "dialog") setText("dialog-description", item.description);
+    const phase = localize(item.phase) || "";
+    const sameLabel = phase.toLowerCase() === title.toLowerCase();
+    return { date: formatDate(item.date), site: name, phase: sameLabel ? "" : phase, title };
+  });
+
+  // Let the grid reserve space as fonts or viewport change. Only the active text is announced.
+  const caption = element("gallery-caption");
+  for (const { date, site, phase, title } of captions) {
+    const meta = document.createElement("div");
+    meta.className = "gallery-meta";
+    meta.setAttribute("aria-hidden", "true");
+    appendText(meta, "time", date);
+    if (site) appendText(meta, "span", site);
+    if (phase) appendText(meta, "span", phase);
+    caption.appendChild(meta);
+    appendText(caption, "h3", title).setAttribute("aria-hidden", "true");
+  }
+
+  const fillPhotoText = prefix => {
+    const { date, site, phase, title } = captions[selectedPhoto];
+    setText(prefix + "-date", date);
+    setText(prefix + "-site", site);
+    setText(prefix + "-phase", phase);
+    setText(prefix + "-title", title);
+    element(prefix + "-site").hidden = !site;
+    element(prefix + "-phase").hidden = !phase;
   };
-  const openPhoto = item => {
+  const openPhoto = () => {
+    const item = galleryItems[selectedPhoto];
     element("dialog-image").src = item.image;
     element("dialog-image").alt = localize(item.alt);
-    fillPhotoText("dialog", item);
+    fillPhotoText("dialog");
+    setText("dialog-description", item.description);
     dialog.showModal();
     dialog.scrollTop = 0;
   };
@@ -828,7 +849,7 @@
     mainImage.src = item.image;
     mainImage.alt = localize(item.alt);
     setText("gallery-counter", `${String(selectedPhoto + 1).padStart(2, "0")} / ${String(galleryItems.length).padStart(2, "0")}`);
-    fillPhotoText("gallery", item);
+    fillPhotoText("gallery");
     galleryMain.setAttribute("aria-label", ui("openPhotoNamed", { title: localize(item.title) }));
     galleryTabs.querySelectorAll("button").forEach((button, buttonIndex) => {
       const active = buttonIndex === selectedPhoto;
@@ -862,8 +883,8 @@
   });
 
   selectPhoto(0);
-  galleryMain.addEventListener("click", () => openPhoto(galleryItems[selectedPhoto]));
-  element("photo-zoom").addEventListener("click", () => openPhoto(galleryItems[selectedPhoto]));
+  galleryMain.addEventListener("click", openPhoto);
+  element("photo-zoom").addEventListener("click", openPhoto);
   element("gallery-prev").addEventListener("click", () => selectPhoto(selectedPhoto - 1));
   element("gallery-next").addEventListener("click", () => selectPhoto(selectedPhoto + 1));
   gallery.addEventListener("keydown", event => {
