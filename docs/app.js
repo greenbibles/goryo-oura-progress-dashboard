@@ -25,14 +25,14 @@
       noGalleryPhotos: "No construction photos have been added yet.", noSiteGalleryPhotos: "No construction photos have been added for {site} yet.",
       galleryLabel: "Construction photo gallery", openSelectedPhoto: "Open selected photo", zoom: "Zoom",
       previousPhoto: "Previous photo", nextPhoto: "Next photo", choosePhoto: "Choose a construction photo", closePhoto: "Close enlarged photo",
-      dashboardName: "Construction Progress Dashboard", previewOnly: "Local preview · publication approval pending", lastUpdated: "Last updated:",
+      dashboardName: "Construction Progress Dashboard", previewOnly: "Preview", lastUpdated: "Last updated:",
       pageTitleSuffix: "Construction Progress", waitingForConfirmation: "Awaiting confirmation", verifiedProgress: "Verified progress",
       currentMilestone: "Next milestone", latestActualWithDate: "Latest record: {date}",
       phaseDateRange: "{status} · {start} – {end}", noPhases: "No work phases are available.",
       calendarTitle: "{month} Work Calendar", plannedWeather: "Planned: {planned} / Recorded weather: {weather}", noRecord: "No record",
       noRecentActuals: "No verified activity has been recorded yet.", plannedFallback: "Planned", reviewed: "Reference registered", needsReview: "Needs review",
-      summaryState: "Summary status: {state}", purpose: "Purpose", fieldUse: "How it is used on site", checksBeforeUse: "Checks before use",
-      summaryUpdated: "{version} / Summary updated {date}", viewCatalog: "View catalog", viewSds: "View SDS",
+      summaryState: "{state}", purpose: "Purpose", fieldUse: "How it is used on site", checksBeforeUse: "Checks before use",
+      viewCatalog: "View catalog", viewSds: "View SDS",
       openPhotoNamed: "Open a larger view of {title}", photoTabLabel: "{date} {title}"
     },
     ja: {
@@ -52,14 +52,14 @@
       noGalleryPhotos: "掲載写真はまだありません。", noSiteGalleryPhotos: "{site}の掲載写真はまだありません。",
       galleryLabel: "工事写真ギャラリー", openSelectedPhoto: "選択中の写真を拡大表示", zoom: "拡大",
       previousPhoto: "前の写真", nextPhoto: "次の写真", choosePhoto: "表示する工事写真を選択", closePhoto: "拡大写真を閉じる",
-      dashboardName: "工事進捗ダッシュボード", previewOnly: "ローカルプレビュー・公開承認待ち", lastUpdated: "最終更新：",
+      dashboardName: "工事進捗ダッシュボード", previewOnly: "確認版", lastUpdated: "最終更新：",
       pageTitleSuffix: "工事進捗", waitingForConfirmation: "確認待ち", verifiedProgress: "確認済み進捗",
       currentMilestone: "次の節目", latestActualWithDate: "最新記録 {date}",
       phaseDateRange: "{status} ・ {start} - {end}", noPhases: "表示できる工程がありません。",
       calendarTitle: "{month}月の工程カレンダー", plannedWeather: "予定　{planned}　／　記録天候　{weather}", noRecord: "記録なし",
       noRecentActuals: "確認済みの記録はまだありません。", plannedFallback: "予定", reviewed: "資料登録済み", needsReview: "要確認",
-      summaryState: "要約状態：{state}", purpose: "使い道", fieldUse: "現場での使い方", checksBeforeUse: "使用前の確認",
-      summaryUpdated: "{version} / 要約更新 {date}", viewCatalog: "カタログを見る", viewSds: "SDSを見る",
+      summaryState: "{state}", purpose: "使い道", fieldUse: "現場での使い方", checksBeforeUse: "使用前の確認",
+      viewCatalog: "カタログを見る", viewSds: "SDSを見る",
       openPhotoNamed: "{title}の写真を拡大表示", photoTabLabel: "{date} {title}"
     }
   };
@@ -72,7 +72,8 @@
   const project = data.project;
   const sites = Array.isArray(data.sites) ? data.sites : [];
   const scope = sites.find(site => site.id === pageUrl.searchParams.get("site"))?.id || "all";
-  const isVisible = item => scope === "all" || !item.siteId || item.siteId === "common" || item.siteId === scope;
+  const isVisible = item => scope === "all" || (!item.overallOnly &&
+    (!item.siteId || item.siteId === "common" || item.siteId === scope));
   const list = key => Array.isArray(data[key]) ? data[key].filter(isVisible) : [];
   const phases = list("phases");
   const recent = list("recent");
@@ -256,7 +257,6 @@
   const facilitiesDisclosure = element("facilities-disclosure");
   const facilitiesStorageKey = `promoni.facilities.open:${window.location.pathname}`;
   if (facilitiesDisclosure) {
-    // Keep the user's choice when the language or site filter reloads this page.
     try { facilitiesDisclosure.open = window.sessionStorage.getItem(facilitiesStorageKey) === "true"; } catch {}
     facilitiesDisclosure.addEventListener("toggle", () => {
       try { window.sessionStorage.setItem(facilitiesStorageKey, String(facilitiesDisclosure.open)); } catch {}
@@ -378,7 +378,6 @@
     const viewport = chart.parentElement;
     let lastPosition = 0;
     const showCurrentMonth = () => {
-      // Keep a month the reader has scrolled to, even if the page resizes.
       if (Math.abs(viewport.scrollLeft - lastPosition) > 1) return;
       viewport.scrollLeft = axis.children[currentMonth].getBoundingClientRect().left - axis.getBoundingClientRect().left;
       lastPosition = viewport.scrollLeft;
@@ -437,7 +436,6 @@
   }
   if (!phases.length) appendText(gantt,"p",ui("noPhases"),"empty-state");
 
-  // Forecasts belong to an area and a date, independent of work records and site notices.
   const say = (ja,en) => language === "ja" ? ja : en;
   const tokyoDate = new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Tokyo"});
   const tokyoDay = () => tokyoDate.format(new Date());
@@ -577,7 +575,7 @@
       appendText(row, "span", siteName(id), `site-token ${id}`);
       appendText(row, "span", event.label);
       const state = event.labelStatus ? localize(event.labelStatus) : statusName(event.status);
-      if (!(event.status === "planned" && event.labelStatus === "週報の予定" && localize(event.label).includes(ui("planned")))) {
+      if (!(event.status === "planned" && state === ui("planned") && localize(event.label).includes(ui("planned")))) {
         appendText(row, "span", state, "event-state");
       }
       agenda.appendChild(row);
@@ -746,7 +744,7 @@
       source.className = "material-source";
       const sourceCopy = document.createElement("p");
       appendText(sourceCopy, "strong", item.sourceTitle);
-      appendText(sourceCopy, "small", ui("summaryUpdated", { version: localize(item.sourceVersion), date: formatDate(item.updatedAt) }));
+      appendText(sourceCopy, "small", localize(item.sourceVersion));
       const links = document.createElement("div");
       links.className = "material-links";
       const appendDocumentLink = (href, label) => {
@@ -812,7 +810,6 @@
     return { date: formatDate(item.date), site: name, phase: sameLabel ? "" : phase, title };
   });
 
-  // Let the grid reserve space as fonts or viewport change. Only the active text is announced.
   const caption = element("gallery-caption");
   for (const { date, site, phase, title } of captions) {
     const meta = document.createElement("div");

@@ -6,20 +6,20 @@ window.PROGRESS_DATA = {
     "contractEnd": "2027-02-26",
     "plannedStart": null,
     "recordStart": "2026-12-13",
-    "asOf": "2026-12-15",
-    "lastActivity": "2026-12-15",
-    "updatedAt": "2026-12-15T11:29:57+09:00",
+    "asOf": "2026-12-19",
+    "lastActivity": "2026-12-19",
+    "updatedAt": "2026-12-19T16:30:57+09:00",
     "status": "施工中",
-    "currentPhase": "御領港で足場を仮設中",
-    "currentMilestone": "12/16〜18　御領港の解体予定",
-    "sourceFiles": 2,
+    "currentPhase": "御領港で灯塔を解体中",
+    "currentMilestone": "はつり作業・がれきの運搬",
+    "sourceFiles": 3,
     "overallProgress": null,
     "publicationReady": true,
     "weatherUrl": "https://www.jma.go.jp/bosai/nowc/#zoom:10/lat:32.520976/lon:130.284647/colordepth:normal/elements:hrpns",
-    "statusCopy": "御領港は12月13日に足場の組立を確認し、14日に現場監督を実施。大浦港の着工日は確認待ちです。",
+    "statusCopy": "12月17日に機器4点を撤去・返納し、18日に灯台頂部を撤去しました。",
     "timelineStart": "2026-11-01",
     "timelineEnd": "2027-02-26",
-    "milestoneNote": "12月19・20日は休工予定です。"
+    "milestoneNote": "12月21〜27日の週間予定。作業日は未定です。"
   },
   "sites": [
     {
@@ -33,7 +33,7 @@ window.PROGRESS_DATA = {
       "weatherUrl": "https://www.jma.go.jp/bosai/nowc/#zoom:13/lat:32.5178802/lon:130.1954703/colordepth:normal/elements:hrpns",
       "workStart": "2026-12-13",
       "startNote": "御領港・足場仮設",
-      "statusCopy": "12月12日に足場材を搬入し、13日から組立を確認しています。"
+      "statusCopy": "12月17日に機器4点を撤去・返納し、18日に灯台頂部を撤去しました。"
     },
     {
       "id": "oura",
@@ -201,10 +201,6 @@ window.PROGRESS_DATA = {
   ],
   "notes": [
     {
-      "siteId": "goryo",
-      "text": "御領港　解体の着手日と撤去品の返納日"
-    },
-    {
       "siteId": "oura",
       "text": "大浦港　機器撤去の範囲"
     }
@@ -223,8 +219,8 @@ window.PROGRESS_DATA = {
         }
       ],
       "status": "planned",
-      "label": "修正計画・現地施工前",
-      "summary": "11月18日付の修正工程表に記載された準備期間。現地施工の実績を示しません。"
+      "label": "着工前の計画",
+      "summary": "11月18日付の修正工程表に基づく準備期間。"
     },
     {
       "id": "common-kumamoto-travel",
@@ -234,7 +230,7 @@ window.PROGRESS_DATA = {
       "end": "2026-12-01",
       "status": "completed",
       "label": "実施済み・準備",
-      "summary": "12月1日の熊本への移動を確認。撤去・補修の着工記録とは別に扱います。",
+      "summary": "現地調査に向けて熊本へ移動。",
       "segments": [
         {
           "start": "2026-12-01",
@@ -256,7 +252,7 @@ window.PROGRESS_DATA = {
       ],
       "status": "completed",
       "label": "実施済み・準備",
-      "summary": "12月2日の鍵の受け取りを確認。撤去・補修の着工記録とは別に扱います。"
+      "summary": "現地調査に向けて鍵を受領。"
     },
     {
       "id": "common-supervision",
@@ -266,7 +262,7 @@ window.PROGRESS_DATA = {
       "end": "2026-12-14",
       "status": "completed",
       "label": "実施済み",
-      "summary": "12月14日の現場監督実施を週報で確認しました。"
+      "summary": "現場監督を実施。"
     },
     {
       "id": "common-reserve",
@@ -292,7 +288,7 @@ window.PROGRESS_DATA = {
       "end": "2026-12-03",
       "status": "completed",
       "label": "現地調査実施済み",
-      "summary": "12月3日に御領港の現地調査を実施。12月10日に調査対象材の石綿含有なしの結果を確認しました。",
+      "summary": "12月3日に御領港で調査。12月10日、調査対象材に石綿含有なしと確認。",
       "segments": [
         {
           "start": "2026-12-03",
@@ -308,27 +304,37 @@ window.PROGRESS_DATA = {
       "end": "2026-12-12",
       "status": "completed",
       "label": "実施済み",
-      "summary": "12月11日に熊本へ移動し、12日に御領港で足場材の搬入を確認しました。"
+      "summary": "11日に熊本へ移動、12日に御領港へ足場材を搬入。"
     },
     {
       "id": "goryo-scaffold",
       "siteId": "goryo",
       "name": "仮設足場",
       "start": "2026-12-13",
-      "end": "2026-12-15",
-      "status": "in-progress",
-      "label": "仮設中",
-      "summary": "12月13・14日に組立状況を確認。15日も仮設作業中です。"
+      "end": "2026-12-16",
+      "status": "completed",
+      "label": "組立完了",
+      "summary": "12月13日に組立を開始し、16日に完了。"
+    },
+    {
+      "id": "goryo-equipment",
+      "siteId": "goryo",
+      "name": "機器撤去・返納",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "status": "completed",
+      "label": "実施済み",
+      "summary": "灯器、太陽電池モジュール、配電盤、蓄電池の4点を返納。"
     },
     {
       "id": "goryo-tower",
       "siteId": "goryo",
-      "name": "解体作業",
-      "start": "2026-12-16",
+      "name": "灯台頂部の撤去",
+      "start": "2026-12-18",
       "end": "2026-12-18",
-      "status": "planned",
-      "label": "週報の予定",
-      "summary": "12月16〜18日に御領港で解体を予定しています。"
+      "status": "completed",
+      "label": "実施済み",
+      "summary": "12月18日に灯台頂部を撤去。"
     },
     {
       "id": "goryo-cleanup",
@@ -344,7 +350,7 @@ window.PROGRESS_DATA = {
       ],
       "status": "planned",
       "label": "仮日程",
-      "summary": "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。"
+      "summary": "11月18日付の修正工程表に基づく仮日程。"
     },
     {
       "id": "goryo-concrete",
@@ -360,7 +366,7 @@ window.PROGRESS_DATA = {
       ],
       "status": "planned",
       "label": "仮日程",
-      "summary": "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。"
+      "summary": "11月18日付の修正工程表に基づく仮日程。"
     },
     {
       "id": "oura-asbestos-inspection",
@@ -370,7 +376,7 @@ window.PROGRESS_DATA = {
       "end": "2026-12-03",
       "status": "completed",
       "label": "現地調査実施済み",
-      "summary": "12月3日に大浦港の現地調査を実施。12月10日に調査対象材の石綿含有なしの結果を確認しました。",
+      "summary": "12月3日に大浦港で調査。12月10日、調査対象材に石綿含有なしと確認。",
       "segments": [
         {
           "start": "2026-12-03",
@@ -392,7 +398,7 @@ window.PROGRESS_DATA = {
       ],
       "status": "planned",
       "label": "仮日程",
-      "summary": "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。"
+      "summary": "11月18日付の修正工程表に基づく仮日程。"
     },
     {
       "id": "oura-equipment",
@@ -408,7 +414,7 @@ window.PROGRESS_DATA = {
       ],
       "status": "planned",
       "label": "日程・対象確認待ち",
-      "summary": "修正工程表による目安です。大浦港の機器撤去範囲と具体的な施工日程は確認待ちです。"
+      "summary": "大浦港の撤去範囲と日程は確認待ち。"
     },
     {
       "id": "oura-tower",
@@ -424,7 +430,7 @@ window.PROGRESS_DATA = {
       ],
       "status": "planned",
       "label": "仮日程",
-      "summary": "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。"
+      "summary": "11月18日付の修正工程表に基づく仮日程。"
     },
     {
       "id": "oura-waste",
@@ -440,7 +446,7 @@ window.PROGRESS_DATA = {
       ],
       "status": "planned",
       "label": "仮日程",
-      "summary": "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。"
+      "summary": "11月18日付の修正工程表に基づく仮日程。"
     },
     {
       "id": "oura-concrete",
@@ -456,7 +462,7 @@ window.PROGRESS_DATA = {
       ],
       "status": "planned",
       "label": "仮日程",
-      "summary": "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。"
+      "summary": "11月18日付の修正工程表に基づく仮日程。"
     },
     {
       "id": "oura-cleanup",
@@ -464,7 +470,7 @@ window.PROGRESS_DATA = {
       "name": "足場解体・片付け",
       "status": "planned",
       "label": "仮日程",
-      "summary": "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。",
+      "summary": "11月18日付の修正工程表に基づく仮日程。",
       "start": "2027-01-21",
       "end": "2027-01-22",
       "segments": [
@@ -476,6 +482,34 @@ window.PROGRESS_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-19",
+      "siteId": "common",
+      "overallOnly": true,
+      "actual": "8時7分に作業開始の連絡",
+      "status": "in-progress"
+    },
+    {
+      "date": "2026-12-18",
+      "siteId": "goryo",
+      "actual": "灯台頂部を撤去",
+      "status": "completed",
+      "weather": "晴れ"
+    },
+    {
+      "date": "2026-12-17",
+      "siteId": "goryo",
+      "actual": "機器4点を撤去し、返納",
+      "status": "completed",
+      "weather": "曇り"
+    },
+    {
+      "date": "2026-12-16",
+      "siteId": "goryo",
+      "actual": "足場の組立を完了",
+      "status": "completed",
+      "weather": "曇り"
+    },
     {
       "siteId": "goryo",
       "date": "2026-12-15",
@@ -501,7 +535,7 @@ window.PROGRESS_DATA = {
     {
       "siteId": "goryo",
       "date": "2026-12-13",
-      "actual": "灯塔の下部に足場を組み始めたことを確認",
+      "actual": "灯塔下部で足場の組立を開始",
       "status": "in-progress"
     },
     {
@@ -534,42 +568,35 @@ window.PROGRESS_DATA = {
     {
       "siteId": "goryo",
       "date": "2026-12-09",
-      "actual": "直近の作業予定を確認（立会い日程は調整中）",
+      "actual": "足場仮設と解体の予定を確認（立会い日は調整中）",
       "planned": "仮設足場・解体作業",
-      "status": "completed"
-    },
-    {
-      "siteId": "common",
-      "date": "2026-12-05",
-      "actual": "週報の更新を確認（実施欄は未記入）",
-      "planned": "準備工（石綿分析結果待ち）",
       "status": "completed"
     },
     {
       "siteId": "goryo",
       "date": "2026-12-03",
-      "actual": "アスベスト調査を実施（分析結果待ち）",
+      "actual": "アスベスト調査を実施",
       "planned": "アスベスト調査",
       "status": "completed"
     },
     {
       "siteId": "oura",
       "date": "2026-12-03",
-      "actual": "アスベスト調査を実施（分析結果待ち）",
+      "actual": "アスベスト調査を実施",
       "planned": "アスベスト調査",
       "status": "completed"
     },
     {
       "siteId": "common",
       "date": "2026-12-02",
-      "actual": "鍵の受け取りを確認",
+      "actual": "鍵を受領",
       "planned": "鍵の受け取り",
       "status": "completed"
     },
     {
       "siteId": "common",
       "date": "2026-12-01",
-      "actual": "熊本への移動を確認",
+      "actual": "熊本へ移動",
       "planned": "熊本への移動",
       "status": "completed"
     }
@@ -583,7 +610,7 @@ window.PROGRESS_DATA = {
       "purpose": "コンクリート構造物の欠損部・増厚部や、接合部・間隙部の充填に用いるセメント系無収縮グラウトコンクリート。",
       "usageSummary": "カタログの下地処理、練混ぜ、打設・養生の流れを確認。現場の適用条件は承諾内容で確認してください。",
       "keyChecks": [
-        "11月25日付の材料承諾を確認済み。現場での使用実績は未確認。",
+        "材料承諾日　11月25日",
         "打設箇所の拘束条件・充填間隙を確認。",
         "使用水量・練混ぜ方法・練上り温度はカタログに従って確認。",
         "養生・保管・保護具と最新SDSを使用前に確認。"
@@ -602,7 +629,7 @@ window.PROGRESS_DATA = {
       "purpose": "コンクリート・モルタルの打継ぎ・塗り継ぎや、アンカー固定などに用いるエポキシ樹脂系接着剤。",
       "usageSummary": "カタログの下地処理、主剤・硬化剤の混合、塗布・充填、養生の流れを確認。採用工法と施工条件は承諾内容で確認してください。",
       "keyChecks": [
-        "11月25日付の材料承諾を確認済み。現場での使用実績は未確認。",
+        "材料承諾日　11月25日",
         "下地の汚れ・付着物を除去し、施工条件を確認。",
         "主剤・硬化剤の計量、可使時間・打継ぎ可能時間を確認。",
         "低温時の硬化、養生、換気・保護具と最新SDSを確認。"
@@ -617,11 +644,29 @@ window.PROGRESS_DATA = {
   "gallery": [
     {
       "siteId": "goryo",
+      "date": "2026-12-18",
+      "image": "gallery/2026-12-18-goryo-tower-top.jpg",
+      "phase": "解体作業",
+      "title": "御領港・灯台頂部の撤去",
+      "description": "手すりと灯器の台座を撤去した後の灯塔上部。",
+      "alt": "足場に囲まれた御領港の灯塔上部と、台座を取り外した跡"
+    },
+    {
+      "siteId": "goryo",
+      "date": "2026-12-16",
+      "image": "gallery/2026-12-16-goryo-scaffold-complete.jpg",
+      "phase": "足場仮設",
+      "title": "御領港・足場の組立完了",
+      "description": "灯塔を囲む足場を上部まで組み上げました。",
+      "alt": "御領港の赤い灯塔全体を囲む組立後の足場"
+    },
+    {
+      "siteId": "goryo",
       "date": "2026-12-14",
       "image": "gallery/2026-12-14-goryo-scaffold.jpg",
       "phase": "足場仮設",
       "title": "御領港・灯塔上部まで進んだ足場",
-      "description": "12月14日、灯塔上部まで組み上がった足場の状況です。",
+      "description": "灯塔の下部から上部まで足場が組まれた様子。",
       "alt": "御領港の赤い灯塔を囲む多段の足場と海側の防波堤"
     },
     {
@@ -630,23 +675,23 @@ window.PROGRESS_DATA = {
       "image": "gallery/2026-12-13-goryo-scaffold.jpg",
       "phase": "足場仮設",
       "title": "御領港・足場の組立開始",
-      "description": "12月13日、灯塔の下部に足場を組み始めたところです。",
+      "description": "灯塔の下部で足場の組立を開始。",
       "alt": "御領港の赤い灯塔の下部を囲む組立中の足場"
     },
     {
       "siteId": "goryo",
       "phase": "調査当日の外観",
       "title": "御領港・調査当日の外観",
-      "description": "12月3日の調査当日に記録した灯台の外観です。",
+      "description": "着工前の灯台と防波堤。",
       "alt": "御領港一号防波堤灯台の赤い灯塔と周辺の防波堤",
       "date": "2026-12-03",
-      "image": "gallery/2026-12-03-goryo-before-work.jpg"
+      "image": "gallery/2026-12-03-goryo-full-view.jpg"
     },
     {
       "siteId": "goryo",
       "phase": "アスベスト調査",
       "title": "御領港・外壁タイルの試料採取",
-      "description": "外壁タイルの採取箇所と試料を記録した写真です。調査対象材は石綿含有なしと報告されています。",
+      "description": "12月10日受理の調査報告書では、調査対象材に石綿含有なし。",
       "alt": "御領港一号防波堤灯台の外壁タイルの採取箇所と採取した試料",
       "date": "2026-12-03",
       "image": "gallery/2026-12-03-goryo-survey-tile.jpg"
@@ -655,7 +700,7 @@ window.PROGRESS_DATA = {
       "siteId": "oura",
       "phase": "調査当日の外観",
       "title": "大浦港・調査当日の外観",
-      "description": "12月3日の調査当日に記録した灯台の外観です。",
+      "description": "着工前の灯台と港内。",
       "alt": "大浦港防波堤灯台の赤い灯塔と周囲の港",
       "date": "2026-12-03",
       "image": "gallery/2026-12-03-oura-before-work.jpg"
@@ -664,7 +709,7 @@ window.PROGRESS_DATA = {
       "siteId": "oura",
       "phase": "アスベスト調査",
       "title": "大浦港・シーリング材の試料採取",
-      "description": "扉まわりのシーリング材の採取箇所と試料を記録した写真です。調査対象材は石綿含有なしと報告されています。",
+      "description": "12月10日受理の調査報告書では、調査対象材に石綿含有なし。",
       "alt": "大浦港防波堤灯台の扉まわりのシーリング材の採取箇所と試料",
       "date": "2026-12-03",
       "image": "gallery/2026-12-03-oura-survey-sealant.jpg"
@@ -672,16 +717,21 @@ window.PROGRESS_DATA = {
   ],
   "upcoming": [
     {
-      "date": "2026-12-16",
-      "siteId": "goryo",
-      "work": "解体作業",
-      "end": "2026-12-18"
+      "date": "2026-12-20",
+      "siteId": "common",
+      "work": "休工予定"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-21",
+      "end": "2026-12-27",
       "siteId": "common",
-      "work": "休工予定",
-      "end": "2026-12-20"
+      "overallOnly": true,
+      "work": "はつり作業・がれきの運搬（週間予定）"
+    },
+    {
+      "date": "2026-12-31",
+      "siteId": "goryo",
+      "work": "足場解体・片付け（仮）"
     },
     {
       "siteId": "oura",
@@ -697,7 +747,7 @@ window.PROGRESS_DATA = {
       "siteId": "common",
       "label": "準備工",
       "status": "planned",
-      "labelStatus": "修正計画・現地施工前"
+      "labelStatus": "着工前の計画"
     },
     {
       "start": "2027-02-06",
@@ -772,20 +822,12 @@ window.PROGRESS_DATA = {
       "labelStatus": "仮日程"
     },
     {
-      "start": "2026-12-16",
-      "end": "2026-12-18",
-      "label": "解体作業",
-      "siteId": "goryo",
-      "status": "planned",
-      "labelStatus": "週報の予定"
-    },
-    {
-      "start": "2026-12-19",
+      "start": "2026-12-20",
       "end": "2026-12-20",
       "label": "休工予定",
       "siteId": "common",
       "status": "planned",
-      "labelStatus": "週報の予定"
+      "labelStatus": "予定"
     }
   ],
   "translations": {
@@ -814,11 +856,8 @@ window.PROGRESS_DATA = {
       "移動": "Travel",
       "現場連絡による予定": "Tentative site schedule",
       "設置作業・足場仮設": "Installation and scaffolding",
-      "直近の作業予定を確認（立会い日程は調整中）": "Near-term work plan confirmed as shared (supervision visit being arranged)",
       "仮設足場・解体作業": "Scaffolding and dismantling",
       "準備工": "Preparatory work",
-      "修正計画・現地施工前": "Revised plan; before site work",
-      "11月18日付の修正工程表に記載された準備期間。現地施工の実績を示しません。": "Preparation period in the revised schedule dated November 18. This does not indicate completed site work.",
       "修正計画": "Revised plan",
       "日程・対象確認待ち": "Dates and scope to confirm",
       "太平洋プレユーロックスGC": "Taiheiyo PRE U-LOX GC",
@@ -842,20 +881,11 @@ window.PROGRESS_DATA = {
       "鍵の受け取り": "Key collection",
       "実施済み・準備": "Completed preparation",
       "アスベスト調査": "Asbestos survey",
-      "アスベスト調査を実施（分析結果待ち）": "Asbestos survey carried out (analysis pending)",
-      "週報の更新を確認（実施欄は未記入）": "Weekly report update confirmed (actual-work column blank)",
-      "準備工（石綿分析結果待ち）": "Preparation (awaiting asbestos analysis results)",
-      "鍵の受け取りを確認": "Key collection confirmed",
-      "熊本への移動を確認": "Travel to Kumamoto confirmed",
-      "11月25日付の材料承諾を確認済み。現場での使用実績は未確認。": "Material approval dated November 25 has been confirmed. Use on site is not yet verified.",
-      "12月1日の熊本への移動を確認。撤去・補修の着工記録とは別に扱います。": "Travel to Kumamoto on December 1 is confirmed. This is separate from the start of removal and repair work.",
-      "12月2日の鍵の受け取りを確認。撤去・補修の着工記録とは別に扱います。": "Key collection on December 2 is confirmed. This is separate from the start of removal and repair work.",
       "共通": "Common",
       "共": "C",
       "調査当日の外観": "Exterior on the survey day",
       "御領港・調査当日の外観": "Goryo: exterior on the survey day",
       "大浦港・調査当日の外観": "Oura: exterior on the survey day",
-      "12月3日の調査当日に記録した灯台の外観です。": "The lighthouse exterior recorded on the survey day, December 3.",
       "御領港一号防波堤灯台の赤い灯塔と周辺の防波堤": "The red tower of Goryo Port No. 1 Breakwater Lighthouse and the surrounding breakwater",
       "御領港・外壁タイルの試料採取": "Goryo: exterior tile sampling",
       "御領港一号防波堤灯台の外壁タイルの採取箇所と採取した試料": "The exterior tile sampling location and collected sample at Goryo Port No. 1 Breakwater Lighthouse",
@@ -863,36 +893,21 @@ window.PROGRESS_DATA = {
       "大浦港・シーリング材の試料採取": "Oura: sealant sampling",
       "大浦港防波堤灯台の扉まわりのシーリング材の採取箇所と試料": "The door-frame sealant sampling location and sample at Oura Port Breakwater Lighthouse",
       "現地調査実施済み": "Site survey carried out",
-      "12月3日に御領港の現地調査を実施。12月10日に調査対象材の石綿含有なしの結果を確認しました。": "The site survey at Goryo was carried out on December 3. Results reporting no asbestos in the surveyed materials were reviewed on December 10.",
-      "12月3日に大浦港の現地調査を実施。12月10日に調査対象材の石綿含有なしの結果を確認しました。": "The site survey at Oura was carried out on December 3. Results reporting no asbestos in the surveyed materials were reviewed on December 10.",
-      "11月18日付の修正工程表による目安です。直近の予定との整合を含め、具体的な施工日程は確認待ちです。": "An estimate from the revised schedule dated November 18. Specific construction dates, including alignment with the latest plans, are awaiting confirmation.",
-      "修正工程表による目安です。大浦港の機器撤去範囲と具体的な施工日程は確認待ちです。": "An estimate from the revised schedule. The equipment removal scope and specific construction dates at Oura are awaiting confirmation.",
       "修正工程表の予備期間。全体工程に応じて調整します。": "Reserve period in the revised schedule, subject to the overall work program.",
       "事前調査結果を確認（対象材は石綿含有なし）": "Survey results reviewed (no asbestos in the surveyed materials)",
       "事前調査結果の確認": "Review of pre-work survey results",
-      "外壁タイルの採取箇所と試料を記録した写真です。調査対象材は石綿含有なしと報告されています。": "The exterior tile sampling location and collected sample. The surveyed materials were reported to contain no asbestos.",
-      "扉まわりのシーリング材の採取箇所と試料を記録した写真です。調査対象材は石綿含有なしと報告されています。": "The door-frame sealant sampling location and collected sample. The surveyed materials were reported to contain no asbestos.",
       "施工中": "Work in progress",
-      "御領港で足場を仮設中": "Scaffolding underway at Goryo",
-      "12/16〜18　御領港の解体予定": "Dec 16–18 · Dismantling planned at Goryo",
-      "12月19・20日は休工予定です。": "No work is scheduled for Dec 19–20.",
       "御領港・足場仮設": "Goryo scaffolding",
       "着手日確認待ち": "Start date pending",
       "大浦港の事前調査報告書を受理": "Pre-work survey report accepted at Oura",
       "大浦港の仮設工事": "Temporary works at Oura",
-      "週報の予定": "Weekly plan",
       "解体作業": "Dismantling",
-      "休工予定": "Planned days off",
+      "休工予定": "Planned day off",
       "現場監督": "Site supervision",
       "足場仮設": "Scaffold erection",
       "足場材の搬入": "Scaffolding material delivery",
       "実施済み": "Completed",
       "移動・足場材の搬入": "Travel and scaffolding delivery",
-      "12月11日に熊本へ移動し、12日に御領港で足場材の搬入を確認しました。": "Travel to Kumamoto on Dec 11 and delivery of scaffolding materials to Goryo on Dec 12 were confirmed.",
-      "仮設中": "In progress",
-      "12月13・14日に組立状況を確認。15日も仮設作業中です。": "Assembly was documented on Dec 13–14. Work continues on Dec 15.",
-      "12月16〜18日に御領港で解体を予定しています。": "Dismantling at Goryo is planned for Dec 16–18.",
-      "12月14日の現場監督実施を週報で確認しました。": "The weekly report confirms a site supervision visit on Dec 14.",
       "発注者が事前調査報告書を受理（調査対象材は石綿含有なし）": "Client received the pre-work survey report. No asbestos was found in the materials surveyed.",
       "調査結果の報告": "Reporting survey results",
       "足場の仮設作業を継続": "Scaffold erection continues",
@@ -901,78 +916,83 @@ window.PROGRESS_DATA = {
       "灯塔の上部まで足場の組立が進む": "Scaffolding reached the upper part of the tower",
       "現場監督を実施": "Site supervision visit carried out",
       "曇りのち雨": "Cloudy, then rain",
-      "灯塔の下部に足場を組み始めたことを確認": "Scaffolding documented around the base of the tower",
       "足場材を搬入": "Scaffolding materials delivered",
       "熊本へ移動": "Travelled to Kumamoto",
       "御領港・灯塔上部まで進んだ足場": "Goryo · Scaffolding around the upper tower",
-      "12月14日、灯塔上部まで組み上がった足場の状況です。": "Scaffolding around the upper part of the tower on Dec 14.",
       "御領港の赤い灯塔を囲む多段の足場と海側の防波堤": "Multiple levels of scaffolding around the red tower at Goryo, viewed from the breakwater",
       "御領港・足場の組立開始": "Goryo · Scaffolding begins",
-      "12月13日、灯塔の下部に足場を組み始めたところです。": "Initial scaffolding around the lower tower on Dec 13.",
       "御領港の赤い灯塔の下部を囲む組立中の足場": "Scaffolding taking shape at the base of the red lighthouse at Goryo",
-      "御領港　解体の着手日と撤去品の返納日": "Goryo · Dismantling start and return dates",
       "大浦港　機器撤去の範囲": "Oura · Equipment removal scope",
-      "御領港は12月13日に足場の組立を確認し、14日に現場監督を実施。大浦港の着工日は確認待ちです。": "Scaffold assembly was confirmed at Goryo on Dec 13. Site supervision took place Dec 14. Oura’s start date is pending.",
-      "12月12日に足場材を搬入し、13日から組立を確認しています。": "Scaffold materials arrived Dec 12. Assembly was confirmed Dec 13.",
       "12月10日に発注者が調査報告書を受理。調査対象材は石綿含有なしとの報告です。": "Report accepted Dec 10. No asbestos was found in the materials tested.",
       "1月1〜2日（仮）": "Jan 1–2 (tentative)",
       "仮設工事（日程未確定）": "Temporary works (tentative)",
-      "仮日程": "Tentative"
+      "仮日程": "Tentative",
+      "11月18日付の修正工程表に基づく準備期間。": "Preparation under the revised schedule of Nov 18.",
+      "現地調査に向けて熊本へ移動。": "Travel to Kumamoto for the site survey.",
+      "現地調査に向けて鍵を受領。": "Keys collected for the site survey.",
+      "現場監督を実施。": "Site supervision carried out.",
+      "12月3日に御領港で調査。12月10日、調査対象材に石綿含有なしと確認。": "Goryo was surveyed on Dec 3. The report accepted on Dec 10 confirmed no asbestos in the materials tested.",
+      "11日に熊本へ移動、12日に御領港へ足場材を搬入。": "Travel to Kumamoto on Dec 11 and delivery of scaffolding to Goryo on Dec 12.",
+      "11月18日付の修正工程表に基づく仮日程。": "Tentative dates from the revised schedule of Nov 18.",
+      "12月3日に大浦港で調査。12月10日、調査対象材に石綿含有なしと確認。": "Oura was surveyed on Dec 3. The report accepted on Dec 10 confirmed no asbestos in the materials tested.",
+      "大浦港の撤去範囲と日程は確認待ち。": "Dates and scope of equipment removal at Oura are pending.",
+      "着工前の計画": "Pre-construction plan",
+      "予定": "Planned",
+      "灯塔下部で足場の組立を開始": "Scaffold assembly began at the base of the tower",
+      "足場仮設と解体の予定を確認（立会い日は調整中）": "Scaffolding and dismantling plans reviewed. The site visit date was under discussion.",
+      "アスベスト調査を実施": "Asbestos survey carried out",
+      "鍵を受領": "Keys collected",
+      "材料承諾日　11月25日": "Material approved on Nov 25",
+      "灯塔の下部から上部まで足場が組まれた様子。": "Scaffolding extends from the base to the upper part of the tower.",
+      "灯塔の下部で足場の組立を開始。": "Scaffold assembly began at the base of the tower.",
+      "着工前の灯台と防波堤。": "The lighthouse and breakwater before construction.",
+      "12月10日受理の調査報告書では、調査対象材に石綿含有なし。": "The survey report accepted on Dec 10 found no asbestos in the materials tested.",
+      "着工前の灯台と港内。": "The lighthouse and harbor before construction.",
+      "御領港で灯塔を解体中": "Tower dismantling at Goryo",
+      "12月17日に機器4点を撤去・返納し、18日に灯台頂部を撤去しました。": "Four items of equipment were removed and returned on Dec 17. The top of the tower was removed on Dec 18.",
+      "はつり作業・がれきの運搬": "Concrete chipping and debris transport",
+      "12月21〜27日の週間予定。作業日は未定です。": "Planned for the week of Dec 21–27. Exact days are pending.",
+      "曇り": "Cloudy",
+      "8時7分に作業開始の連絡": "Work start reported at 8:07 am",
+      "灯台頂部を撤去": "Removed the top of the tower",
+      "機器4点を撤去し、返納": "Removed and returned four items of equipment",
+      "足場の組立を完了": "Completed scaffold assembly",
+      "組立完了": "Assembled",
+      "12月13日に組立を開始し、16日に完了。": "Scaffolding was assembled from Dec 13 to Dec 16.",
+      "機器撤去・返納": "Equipment removal and return",
+      "灯器、太陽電池モジュール、配電盤、蓄電池の4点を返納。": "Returned the lantern, solar panel, distribution board and battery.",
+      "灯台頂部の撤去": "Tower top removal",
+      "12月18日に灯台頂部を撤去。": "The top of the tower was removed on Dec 18.",
+      "はつり作業・がれきの運搬（週間予定）": "Concrete chipping and debris transport (weekly plan)",
+      "足場解体・片付け（仮）": "Scaffold removal and cleanup (tentative)",
+      "御領港・灯台頂部の撤去": "Goryo · Tower top removal",
+      "手すりと灯器の台座を撤去した後の灯塔上部。": "Top of the tower after removal of the railing and lantern base.",
+      "足場に囲まれた御領港の灯塔上部と、台座を取り外した跡": "Top of the Goryo tower surrounded by scaffolding, with the lantern base removed",
+      "御領港・足場の組立完了": "Goryo · Scaffolding complete",
+      "灯塔を囲む足場を上部まで組み上げました。": "Scaffolding now extends to the top of the tower.",
+      "御領港の赤い灯塔全体を囲む組立後の足場": "Completed scaffolding around the red tower at Goryo"
     }
   },
   "calendarMemos": [],
   "calendarForecasts": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-19",
       "area": "430030",
       "region": "天草・芦北地方",
       "regionEn": "Amakusa and Ashikita",
-      "issuedAt": "2026-12-15T11:00:00+09:00",
+      "issuedAt": "2026-12-19T11:00:00+09:00",
       "weekly": false,
-      "short": "晴",
-      "description": "晴れ",
-      "descriptionEn": "Clear",
+      "short": "曇",
+      "description": "くもり 所により 雨",
+      "descriptionEn": "Cloudy with rain in places",
       "periods": [
         [
           12,
-          0
-        ],
-        [
-          18,
-          0
-        ]
-      ],
-      "siteIds": [
-        "goryo",
-        "oura"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "area": "430030",
-      "region": "天草・芦北地方",
-      "regionEn": "Amakusa and Ashikita",
-      "issuedAt": "2026-12-15T11:00:00+09:00",
-      "weekly": false,
-      "short": "曇後一時雨",
-      "description": "くもり 夜 雨",
-      "descriptionEn": "Cloudy, occasional scattered showers later",
-      "periods": [
-        [
-          0,
-          10
-        ],
-        [
-          6,
           20
         ],
         [
-          12,
-          40
-        ],
-        [
           18,
-          80
+          30
         ]
       ],
       "siteIds": [
@@ -981,26 +1001,91 @@ window.PROGRESS_DATA = {
       ]
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-20",
       "area": "430030",
       "region": "天草・芦北地方",
       "regionEn": "Amakusa and Ashikita",
-      "issuedAt": "2026-12-15T11:00:00+09:00",
+      "issuedAt": "2026-12-19T11:00:00+09:00",
       "weekly": false,
       "short": "雨後曇",
-      "description": "雨 後 くもり",
-      "descriptionEn": "Rain, cloudy later",
+      "description": "雨 夕方 から くもり",
+      "descriptionEn": "Rain, turning cloudy in the evening",
+      "periods": [
+        [
+          0,
+          70
+        ],
+        [
+          6,
+          70
+        ],
+        [
+          12,
+          60
+        ],
+        [
+          18,
+          30
+        ]
+      ],
       "siteIds": [
         "goryo",
         "oura"
       ]
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
+      "area": "430030",
+      "region": "天草・芦北地方",
+      "regionEn": "Amakusa and Ashikita",
+      "issuedAt": "2026-12-19T11:00:00+09:00",
+      "weekly": false,
+      "short": "曇",
+      "description": "くもり",
+      "descriptionEn": "Cloudy",
+      "siteIds": [
+        "goryo",
+        "oura"
+      ]
+    },
+    {
+      "date": "2026-12-22",
       "area": "430000",
       "region": "熊本県",
       "regionEn": "Kumamoto Prefecture",
-      "issuedAt": "2026-12-15T11:00:00+09:00",
+      "issuedAt": "2026-12-19T11:00:00+09:00",
+      "weekly": true,
+      "short": "晴時々曇",
+      "description": "晴時々曇",
+      "descriptionEn": "Partly cloudy",
+      "pop": 20,
+      "siteIds": [
+        "goryo",
+        "oura"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "area": "430000",
+      "region": "熊本県",
+      "regionEn": "Kumamoto Prefecture",
+      "issuedAt": "2026-12-19T11:00:00+09:00",
+      "weekly": true,
+      "short": "晴時々曇",
+      "description": "晴時々曇",
+      "descriptionEn": "Partly cloudy",
+      "pop": 20,
+      "siteIds": [
+        "goryo",
+        "oura"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "area": "430000",
+      "region": "熊本県",
+      "regionEn": "Kumamoto Prefecture",
+      "issuedAt": "2026-12-19T11:00:00+09:00",
       "weekly": true,
       "short": "曇",
       "description": "曇",
@@ -1012,48 +1097,16 @@ window.PROGRESS_DATA = {
       ]
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-25",
       "area": "430000",
       "region": "熊本県",
       "regionEn": "Kumamoto Prefecture",
-      "issuedAt": "2026-12-15T11:00:00+09:00",
+      "issuedAt": "2026-12-19T11:00:00+09:00",
       "weekly": true,
       "short": "曇一時雨",
       "description": "曇一時雨",
       "descriptionEn": "Cloudy, occasional scattered showers",
-      "pop": 70,
-      "siteIds": [
-        "goryo",
-        "oura"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "area": "430000",
-      "region": "熊本県",
-      "regionEn": "Kumamoto Prefecture",
-      "issuedAt": "2026-12-15T11:00:00+09:00",
-      "weekly": true,
-      "short": "曇時々雨",
-      "description": "曇時々雨",
-      "descriptionEn": "Cloudy, frequent scattered showers",
-      "pop": 60,
-      "siteIds": [
-        "goryo",
-        "oura"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "area": "430000",
-      "region": "熊本県",
-      "regionEn": "Kumamoto Prefecture",
-      "issuedAt": "2026-12-15T11:00:00+09:00",
-      "weekly": true,
-      "short": "曇時々晴",
-      "description": "曇時々晴",
-      "descriptionEn": "Mostly cloudy",
-      "pop": 30,
+      "pop": 50,
       "siteIds": [
         "goryo",
         "oura"
