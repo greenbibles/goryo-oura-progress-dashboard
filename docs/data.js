@@ -8,7 +8,7 @@ window.PROGRESS_DATA = {
     "recordStart": "2026-12-13",
     "asOf": "2026-12-19",
     "lastActivity": "2026-12-19",
-    "updatedAt": "2026-12-19T16:30:57+09:00",
+    "updatedAt": "2026-12-19T16:39:53+09:00",
     "status": "施工中",
     "currentPhase": "御領港で灯塔を解体中",
     "currentMilestone": "はつり作業・がれきの運搬",
@@ -16,7 +16,7 @@ window.PROGRESS_DATA = {
     "overallProgress": null,
     "publicationReady": true,
     "weatherUrl": "https://www.jma.go.jp/bosai/nowc/#zoom:10/lat:32.520976/lon:130.284647/colordepth:normal/elements:hrpns",
-    "statusCopy": "12月17日に機器4点を撤去・返納し、18日に灯台頂部を撤去しました。",
+    "statusCopy": "12月18日に灯台頂部を撤去し、19日は灯塔上部ではつり作業を進めました。",
     "timelineStart": "2026-11-01",
     "timelineEnd": "2027-02-26",
     "milestoneNote": "12月21〜27日の週間予定。作業日は未定です。"
@@ -33,7 +33,7 @@ window.PROGRESS_DATA = {
       "weatherUrl": "https://www.jma.go.jp/bosai/nowc/#zoom:13/lat:32.5178802/lon:130.1954703/colordepth:normal/elements:hrpns",
       "workStart": "2026-12-13",
       "startNote": "御領港・足場仮設",
-      "statusCopy": "12月17日に機器4点を撤去・返納し、18日に灯台頂部を撤去しました。"
+      "statusCopy": "12月18日に灯台頂部を撤去し、19日は灯塔上部ではつり作業を進めました。"
     },
     {
       "id": "oura",
@@ -337,6 +337,16 @@ window.PROGRESS_DATA = {
       "summary": "12月18日に灯台頂部を撤去。"
     },
     {
+      "id": "goryo-chipping",
+      "siteId": "goryo",
+      "name": "灯塔上部のはつり",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "status": "in-progress",
+      "label": "作業中",
+      "summary": "12月19日、灯塔上部ではつり作業を実施。"
+    },
+    {
       "id": "goryo-cleanup",
       "siteId": "goryo",
       "name": "足場解体・片付け",
@@ -484,9 +494,8 @@ window.PROGRESS_DATA = {
   "recent": [
     {
       "date": "2026-12-19",
-      "siteId": "common",
-      "overallOnly": true,
-      "actual": "8時7分に作業開始の連絡",
+      "siteId": "goryo",
+      "actual": "灯塔上部ではつり作業を実施",
       "status": "in-progress"
     },
     {
@@ -949,11 +958,9 @@ window.PROGRESS_DATA = {
       "12月10日受理の調査報告書では、調査対象材に石綿含有なし。": "The survey report accepted on Dec 10 found no asbestos in the materials tested.",
       "着工前の灯台と港内。": "The lighthouse and harbor before construction.",
       "御領港で灯塔を解体中": "Tower dismantling at Goryo",
-      "12月17日に機器4点を撤去・返納し、18日に灯台頂部を撤去しました。": "Four items of equipment were removed and returned on Dec 17. The top of the tower was removed on Dec 18.",
       "はつり作業・がれきの運搬": "Concrete chipping and debris transport",
       "12月21〜27日の週間予定。作業日は未定です。": "Planned for the week of Dec 21–27. Exact days are pending.",
       "曇り": "Cloudy",
-      "8時7分に作業開始の連絡": "Work start reported at 8:07 am",
       "灯台頂部を撤去": "Removed the top of the tower",
       "機器4点を撤去し、返納": "Removed and returned four items of equipment",
       "足場の組立を完了": "Completed scaffold assembly",
@@ -970,7 +977,12 @@ window.PROGRESS_DATA = {
       "足場に囲まれた御領港の灯塔上部と、台座を取り外した跡": "Top of the Goryo tower surrounded by scaffolding, with the lantern base removed",
       "御領港・足場の組立完了": "Goryo · Scaffolding complete",
       "灯塔を囲む足場を上部まで組み上げました。": "Scaffolding now extends to the top of the tower.",
-      "御領港の赤い灯塔全体を囲む組立後の足場": "Completed scaffolding around the red tower at Goryo"
+      "御領港の赤い灯塔全体を囲む組立後の足場": "Completed scaffolding around the red tower at Goryo",
+      "12月18日に灯台頂部を撤去し、19日は灯塔上部ではつり作業を進めました。": "The top of the tower was removed on Dec 18. Crews chipped concrete on the upper section on Dec 19.",
+      "灯塔上部ではつり作業を実施": "Concrete chipping on the upper tower",
+      "灯塔上部のはつり": "Concrete chipping",
+      "作業中": "In progress",
+      "12月19日、灯塔上部ではつり作業を実施。": "Concrete on the upper tower was chipped on Dec 19."
     }
   },
   "calendarMemos": [],
