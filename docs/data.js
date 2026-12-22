@@ -8,7 +8,7 @@ window.PROGRESS_DATA = {
     "recordStart": "2026-12-13",
     "asOf": "2026-12-22",
     "lastActivity": "2026-12-22",
-    "updatedAt": "2026-12-22T22:48:44+09:00",
+    "updatedAt": "2026-12-22T22:57:27+09:00",
     "status": "施工中",
     "currentPhase": "御領港で外壁タイルを撤去中",
     "currentMilestone": "12月25日までタイル撤去の予定",
@@ -695,6 +695,42 @@ window.PROGRESS_DATA = {
   "gallery": [
     {
       "siteId": "goryo",
+      "date": "2026-12-22",
+      "image": "gallery/2026-12-22-goryo-wall-tile-removal.jpg",
+      "phase": "外壁タイル撤去",
+      "title": "御領港・隣の壁でも下地が露出",
+      "description": "15時44分。13時21分に赤いタイルで覆われていた右の壁も、広い範囲で下地が見えます。下部にはタイルが残っています。",
+      "alt": "左の灯塔と右の壁で灰色の下地が見え、下部に赤いタイルが残っている様子"
+    },
+    {
+      "siteId": "goryo",
+      "date": "2026-12-22",
+      "image": "gallery/2026-12-22-goryo-tower-tile-removal.jpg",
+      "phase": "外壁タイル撤去",
+      "title": "御領港・タイルが残る隣の壁",
+      "description": "13時21分。左の灯塔は下地が見え、右の壁にはまだ赤いタイルが広く残っています。",
+      "alt": "タイルを剥がした円柱形の灯塔と、赤いタイルに覆われた右側の壁"
+    },
+    {
+      "siteId": "goryo",
+      "date": "2026-12-21",
+      "image": "gallery/2026-12-21-goryo-tower-base-tiles.jpg",
+      "phase": "外壁タイル撤去",
+      "title": "御領港・灯塔の足元でタイルを撤去",
+      "description": "16時12分。灯塔の足元では、赤いタイルを剥がした部分に灰色の下地が見えます。",
+      "alt": "灯塔下部に残る赤いタイルと、タイルを剥がして露出した下地の境目"
+    },
+    {
+      "siteId": "goryo",
+      "date": "2026-12-21",
+      "image": "gallery/2026-12-21-goryo-tower-red-tiles.jpg",
+      "phase": "外壁タイル撤去",
+      "title": "御領港・赤いタイルに覆われた灯塔",
+      "description": "14時24分。足場から見た灯塔です。この高さでは、曲面に沿って赤いタイルが残っています。",
+      "alt": "足場の内側から見た灯塔の丸い外壁に並ぶ赤いタイル"
+    },
+    {
+      "siteId": "goryo",
       "date": "2026-12-18",
       "image": "gallery/2026-12-18-goryo-tower-top.jpg",
       "phase": "解体作業",
@@ -1041,7 +1077,19 @@ window.PROGRESS_DATA = {
       "12月22日も御領港で外壁タイルを剥がし、灯塔から隣の壁まで撤去範囲が広がりました。": "On Dec 22, crews continued stripping exterior tiles at Goryo, working from the tower onto the adjoining wall.",
       "灯塔と隣接する壁で外壁タイルの撤去を継続": "Continued removing tiles from the tower and adjoining wall",
       "12月21日に着手。22日は灯塔に隣接する壁でもタイルを剥がしました。": "Tile removal began on Dec 21 and extended to the adjoining wall on Dec 22.",
-      "12月23〜25日も外壁タイルの撤去を予定。": "Crews plan to continue removing exterior tiles from Dec 23 to 25."
+      "12月23〜25日も外壁タイルの撤去を予定。": "Crews plan to continue removing exterior tiles from Dec 23 to 25.",
+      "御領港・隣の壁でも下地が露出": "Goryo: Tiles stripped from the adjoining wall",
+      "15時44分。13時21分に赤いタイルで覆われていた右の壁も、広い範囲で下地が見えます。下部にはタイルが残っています。": "3:44 p.m. Much of the wall on the right has been stripped since 1:21 p.m. Red tiles remain along the bottom.",
+      "左の灯塔と右の壁で灰色の下地が見え、下部に赤いタイルが残っている様子": "Exposed grey surfaces on the tower and adjoining wall, with red tiles still visible at the bottom",
+      "御領港・タイルが残る隣の壁": "Goryo: Tiles remaining on the adjoining wall",
+      "13時21分。左の灯塔は下地が見え、右の壁にはまだ赤いタイルが広く残っています。": "1:21 p.m. The surface beneath the tiles is visible on the tower to the left. Red tiles still cover most of the wall to the right.",
+      "タイルを剥がした円柱形の灯塔と、赤いタイルに覆われた右側の壁": "Bare surface of the cylindrical tower beside a wall still covered in red tiles",
+      "御領港・灯塔の足元でタイルを撤去": "Goryo: Tile removal at the foot of the tower",
+      "16時12分。灯塔の足元では、赤いタイルを剥がした部分に灰色の下地が見えます。": "4:12 p.m. Removing tiles at the foot of the tower has exposed the grey surface underneath.",
+      "灯塔下部に残る赤いタイルと、タイルを剥がして露出した下地の境目": "A clear boundary between the red tiles and the exposed surface at the base of the tower",
+      "御領港・赤いタイルに覆われた灯塔": "Goryo: Red tiles on the tower",
+      "14時24分。足場から見た灯塔です。この高さでは、曲面に沿って赤いタイルが残っています。": "2:24 p.m. From the scaffolding, the curved wall of the tower is still covered in red tiles at this height.",
+      "足場の内側から見た灯塔の丸い外壁に並ぶ赤いタイル": "Red tiles following the curve of the tower, seen from the scaffolding"
     }
   },
   "calendarMemos": [],
