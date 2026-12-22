@@ -6,20 +6,20 @@ window.PROGRESS_DATA = {
     "contractEnd": "2027-02-26",
     "plannedStart": null,
     "recordStart": "2026-12-13",
-    "asOf": "2026-12-19",
-    "lastActivity": "2026-12-19",
-    "updatedAt": "2026-12-19T16:39:53+09:00",
+    "asOf": "2026-12-22",
+    "lastActivity": "2026-12-22",
+    "updatedAt": "2026-12-22T10:36:03+09:00",
     "status": "施工中",
-    "currentPhase": "御領港で灯塔を解体中",
-    "currentMilestone": "はつり作業・がれきの運搬",
+    "currentPhase": "御領港で外壁タイルを撤去中",
+    "currentMilestone": "12月25日までタイル撤去の予定",
     "sourceFiles": 3,
     "overallProgress": null,
     "publicationReady": true,
     "weatherUrl": "https://www.jma.go.jp/bosai/nowc/#zoom:10/lat:32.520976/lon:130.284647/colordepth:normal/elements:hrpns",
-    "statusCopy": "12月18日に灯台頂部を撤去し、19日は灯塔上部ではつり作業を進めました。",
+    "statusCopy": "12月19日に灯塔上部の解体が完了し、21日に外壁タイルの撤去を始めました。",
     "timelineStart": "2026-11-01",
     "timelineEnd": "2027-02-26",
-    "milestoneNote": "12月21〜27日の週間予定。作業日は未定です。"
+    "milestoneNote": "12月26日・27日は休工予定です。"
   },
   "sites": [
     {
@@ -33,7 +33,7 @@ window.PROGRESS_DATA = {
       "weatherUrl": "https://www.jma.go.jp/bosai/nowc/#zoom:13/lat:32.5178802/lon:130.1954703/colordepth:normal/elements:hrpns",
       "workStart": "2026-12-13",
       "startNote": "御領港・足場仮設",
-      "statusCopy": "12月18日に灯台頂部を撤去し、19日は灯塔上部ではつり作業を進めました。"
+      "statusCopy": "12月19日に灯塔上部の解体が完了し、21日に外壁タイルの撤去を始めました。"
     },
     {
       "id": "oura",
@@ -342,9 +342,29 @@ window.PROGRESS_DATA = {
       "name": "灯塔上部のはつり",
       "start": "2026-12-19",
       "end": "2026-12-19",
+      "status": "completed",
+      "label": "完了",
+      "summary": "12月19日にはつり作業を行い、灯塔上部の解体が完了。"
+    },
+    {
+      "id": "goryo-tiles",
+      "siteId": "goryo",
+      "name": "外壁タイル撤去",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
       "status": "in-progress",
-      "label": "作業中",
-      "summary": "12月19日、灯塔上部ではつり作業を実施。"
+      "label": "着手",
+      "summary": "12月21日に灯塔の外壁タイルを剥がす作業を開始。"
+    },
+    {
+      "id": "goryo-tiles-plan",
+      "siteId": "goryo",
+      "name": "タイル撤去の続き",
+      "start": "2026-12-22",
+      "end": "2026-12-25",
+      "status": "planned",
+      "label": "予定",
+      "summary": "12月22〜25日は外壁タイルの撤去を予定。"
     },
     {
       "id": "goryo-cleanup",
@@ -493,10 +513,32 @@ window.PROGRESS_DATA = {
   ],
   "recent": [
     {
+      "date": "2026-12-22",
+      "siteId": "common",
+      "overallOnly": true,
+      "actual": "8時19分に作業開始の連絡",
+      "status": "in-progress"
+    },
+    {
+      "date": "2026-12-21",
+      "siteId": "goryo",
+      "actual": "外壁タイルの剥がし作業を開始",
+      "status": "in-progress",
+      "weather": "晴れ"
+    },
+    {
+      "date": "2026-12-20",
+      "siteId": "common",
+      "actual": "休工",
+      "status": "paused",
+      "labelStatus": "確定"
+    },
+    {
       "date": "2026-12-19",
       "siteId": "goryo",
-      "actual": "灯塔上部ではつり作業を実施",
-      "status": "in-progress"
+      "actual": "灯塔上部の解体が完了",
+      "status": "completed",
+      "weather": "曇り"
     },
     {
       "date": "2026-12-18",
@@ -726,16 +768,16 @@ window.PROGRESS_DATA = {
   ],
   "upcoming": [
     {
-      "date": "2026-12-20",
-      "siteId": "common",
-      "work": "休工予定"
+      "date": "2026-12-23",
+      "end": "2026-12-25",
+      "siteId": "goryo",
+      "work": "はつり（外壁タイル剥がし）"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-26",
       "end": "2026-12-27",
       "siteId": "common",
-      "overallOnly": true,
-      "work": "はつり作業・がれきの運搬（週間予定）"
+      "work": "休工予定"
     },
     {
       "date": "2026-12-31",
@@ -831,9 +873,17 @@ window.PROGRESS_DATA = {
       "labelStatus": "仮日程"
     },
     {
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "label": "休工予定",
+      "start": "2026-12-22",
+      "end": "2026-12-25",
+      "label": "はつり（外壁タイル剥がし）",
+      "siteId": "goryo",
+      "status": "planned",
+      "labelStatus": "予定"
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "label": "休工",
       "siteId": "common",
       "status": "planned",
       "labelStatus": "予定"
@@ -911,7 +961,7 @@ window.PROGRESS_DATA = {
       "大浦港の事前調査報告書を受理": "Pre-work survey report accepted at Oura",
       "大浦港の仮設工事": "Temporary works at Oura",
       "解体作業": "Dismantling",
-      "休工予定": "Planned day off",
+      "休工予定": "Planned days off",
       "現場監督": "Site supervision",
       "足場仮設": "Scaffold erection",
       "足場材の搬入": "Scaffolding material delivery",
@@ -957,9 +1007,6 @@ window.PROGRESS_DATA = {
       "着工前の灯台と防波堤。": "The lighthouse and breakwater before construction.",
       "12月10日受理の調査報告書では、調査対象材に石綿含有なし。": "The survey report accepted on Dec 10 found no asbestos in the materials tested.",
       "着工前の灯台と港内。": "The lighthouse and harbor before construction.",
-      "御領港で灯塔を解体中": "Tower dismantling at Goryo",
-      "はつり作業・がれきの運搬": "Concrete chipping and debris transport",
-      "12月21〜27日の週間予定。作業日は未定です。": "Planned for the week of Dec 21–27. Exact days are pending.",
       "曇り": "Cloudy",
       "灯台頂部を撤去": "Removed the top of the tower",
       "機器4点を撤去し、返納": "Removed and returned four items of equipment",
@@ -970,7 +1017,6 @@ window.PROGRESS_DATA = {
       "灯器、太陽電池モジュール、配電盤、蓄電池の4点を返納。": "Returned the lantern, solar panel, distribution board and battery.",
       "灯台頂部の撤去": "Tower top removal",
       "12月18日に灯台頂部を撤去。": "The top of the tower was removed on Dec 18.",
-      "はつり作業・がれきの運搬（週間予定）": "Concrete chipping and debris transport (weekly plan)",
       "足場解体・片付け（仮）": "Scaffold removal and cleanup (tentative)",
       "御領港・灯台頂部の撤去": "Goryo · Tower top removal",
       "手すりと灯器の台座を撤去した後の灯塔上部。": "Top of the tower after removal of the railing and lantern base.",
@@ -978,99 +1024,52 @@ window.PROGRESS_DATA = {
       "御領港・足場の組立完了": "Goryo · Scaffolding complete",
       "灯塔を囲む足場を上部まで組み上げました。": "Scaffolding now extends to the top of the tower.",
       "御領港の赤い灯塔全体を囲む組立後の足場": "Completed scaffolding around the red tower at Goryo",
-      "12月18日に灯台頂部を撤去し、19日は灯塔上部ではつり作業を進めました。": "The top of the tower was removed on Dec 18. Crews chipped concrete on the upper section on Dec 19.",
-      "灯塔上部ではつり作業を実施": "Concrete chipping on the upper tower",
-      "灯塔上部のはつり": "Concrete chipping",
-      "作業中": "In progress",
-      "12月19日、灯塔上部ではつり作業を実施。": "Concrete on the upper tower was chipped on Dec 19."
+      "灯塔上部のはつり": "Upper tower chipping",
+      "12月19日に灯塔上部の解体が完了し、21日に外壁タイルの撤去を始めました。": "Crews finished dismantling the upper section of the tower on Dec 19 and began stripping the exterior tiles on Dec 21.",
+      "御領港で外壁タイルを撤去中": "Exterior tile removal at Goryo",
+      "12月25日までタイル撤去の予定": "Tile removal planned through Dec 25",
+      "12月26日・27日は休工予定です。": "No work is scheduled for Dec 26–27.",
+      "8時19分に作業開始の連絡": "Start of work reported at 8:19 a.m.",
+      "外壁タイルの剥がし作業を開始": "Began stripping exterior wall tiles",
+      "休工": "No work",
+      "確定": "Confirmed",
+      "灯塔上部の解体が完了": "Finished dismantling the upper section of the tower",
+      "完了": "Completed",
+      "12月19日にはつり作業を行い、灯塔上部の解体が完了。": "Chipping work on Dec 19 completed the removal of the upper section of the tower.",
+      "外壁タイル撤去": "Exterior tile removal",
+      "着手": "Started",
+      "12月21日に灯塔の外壁タイルを剥がす作業を開始。": "Crews began stripping the exterior wall tiles on Dec 21.",
+      "タイル撤去の続き": "Further tile removal",
+      "12月22〜25日は外壁タイルの撤去を予定。": "Further removal of exterior tiles is scheduled for Dec 22–25.",
+      "はつり（外壁タイル剥がし）": "Chipping off exterior tiles"
     }
   },
   "calendarMemos": [],
   "calendarForecasts": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-22",
       "area": "430030",
       "region": "天草・芦北地方",
       "regionEn": "Amakusa and Ashikita",
-      "issuedAt": "2026-12-19T11:00:00+09:00",
+      "issuedAt": "2026-12-22T05:00:00+09:00",
       "weekly": false,
-      "short": "曇",
-      "description": "くもり 所により 雨",
-      "descriptionEn": "Cloudy with rain in places",
+      "short": "晴",
+      "description": "晴れ 芦北地方 では 昼前 まで 霧",
+      "descriptionEn": "Clear",
       "periods": [
-        [
-          12,
-          20
-        ],
-        [
-          18,
-          30
-        ]
-      ],
-      "siteIds": [
-        "goryo",
-        "oura"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "area": "430030",
-      "region": "天草・芦北地方",
-      "regionEn": "Amakusa and Ashikita",
-      "issuedAt": "2026-12-19T11:00:00+09:00",
-      "weekly": false,
-      "short": "雨後曇",
-      "description": "雨 夕方 から くもり",
-      "descriptionEn": "Rain, turning cloudy in the evening",
-      "periods": [
-        [
-          0,
-          70
-        ],
         [
           6,
-          70
+          0
         ],
         [
           12,
-          60
+          0
         ],
         [
           18,
-          30
+          0
         ]
       ],
-      "siteIds": [
-        "goryo",
-        "oura"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "area": "430030",
-      "region": "天草・芦北地方",
-      "regionEn": "Amakusa and Ashikita",
-      "issuedAt": "2026-12-19T11:00:00+09:00",
-      "weekly": false,
-      "short": "曇",
-      "description": "くもり",
-      "descriptionEn": "Cloudy",
-      "siteIds": [
-        "goryo",
-        "oura"
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "area": "430000",
-      "region": "熊本県",
-      "regionEn": "Kumamoto Prefecture",
-      "issuedAt": "2026-12-19T11:00:00+09:00",
-      "weekly": true,
-      "short": "晴時々曇",
-      "description": "晴時々曇",
-      "descriptionEn": "Partly cloudy",
-      "pop": 20,
       "siteIds": [
         "goryo",
         "oura"
@@ -1078,15 +1077,32 @@ window.PROGRESS_DATA = {
     },
     {
       "date": "2026-12-23",
-      "area": "430000",
-      "region": "熊本県",
-      "regionEn": "Kumamoto Prefecture",
-      "issuedAt": "2026-12-19T11:00:00+09:00",
-      "weekly": true,
-      "short": "晴時々曇",
-      "description": "晴時々曇",
-      "descriptionEn": "Partly cloudy",
-      "pop": 20,
+      "area": "430030",
+      "region": "天草・芦北地方",
+      "regionEn": "Amakusa and Ashikita",
+      "issuedAt": "2026-12-22T05:00:00+09:00",
+      "weekly": false,
+      "short": "曇時々晴",
+      "description": "くもり 時々 晴れ",
+      "descriptionEn": "Mostly cloudy",
+      "periods": [
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          10
+        ]
+      ],
       "siteIds": [
         "goryo",
         "oura"
@@ -1097,7 +1113,7 @@ window.PROGRESS_DATA = {
       "area": "430000",
       "region": "熊本県",
       "regionEn": "Kumamoto Prefecture",
-      "issuedAt": "2026-12-19T11:00:00+09:00",
+      "issuedAt": "2026-12-21T17:00:00+09:00",
       "weekly": true,
       "short": "曇",
       "description": "曇",
@@ -1113,12 +1129,60 @@ window.PROGRESS_DATA = {
       "area": "430000",
       "region": "熊本県",
       "regionEn": "Kumamoto Prefecture",
-      "issuedAt": "2026-12-19T11:00:00+09:00",
+      "issuedAt": "2026-12-21T17:00:00+09:00",
       "weekly": true,
       "short": "曇一時雨",
       "description": "曇一時雨",
       "descriptionEn": "Cloudy, occasional scattered showers",
-      "pop": 50,
+      "pop": 60,
+      "siteIds": [
+        "goryo",
+        "oura"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "area": "430000",
+      "region": "熊本県",
+      "regionEn": "Kumamoto Prefecture",
+      "issuedAt": "2026-12-21T17:00:00+09:00",
+      "weekly": true,
+      "short": "曇",
+      "description": "曇",
+      "descriptionEn": "Cloudy",
+      "pop": 40,
+      "siteIds": [
+        "goryo",
+        "oura"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "area": "430000",
+      "region": "熊本県",
+      "regionEn": "Kumamoto Prefecture",
+      "issuedAt": "2026-12-21T17:00:00+09:00",
+      "weekly": true,
+      "short": "曇",
+      "description": "曇",
+      "descriptionEn": "Cloudy",
+      "pop": 40,
+      "siteIds": [
+        "goryo",
+        "oura"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "area": "430000",
+      "region": "熊本県",
+      "regionEn": "Kumamoto Prefecture",
+      "issuedAt": "2026-12-21T17:00:00+09:00",
+      "weekly": true,
+      "short": "曇",
+      "description": "曇",
+      "descriptionEn": "Cloudy",
+      "pop": 40,
       "siteIds": [
         "goryo",
         "oura"
