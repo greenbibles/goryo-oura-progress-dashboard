@@ -23,7 +23,7 @@
       fieldMaterials: "Material references",
       materialsCaption: "Check the current catalog, SDS and approved conditions before use.", nearbyFacilities: "Nearby stores and supplies", homeCenter: "Home centers", convenienceStore: "Convenience stores", googleDirections: "Directions", storeInfo: "Store details", directionsToFacility: "Open Google Maps driving directions from {site} to {facility}", photoJournal: "Site photos",
       noGalleryPhotos: "No construction photos have been added yet.", noSiteGalleryPhotos: "No construction photos have been added for {site} yet.",
-      galleryLabel: "Construction photo gallery", openSelectedPhoto: "Open selected photo", zoom: "Zoom",
+      galleryScope: "Switch site from photos", galleryLabel: "Construction photo gallery", openSelectedPhoto: "Open selected photo", zoom: "Zoom",
       previousPhoto: "Previous photo", nextPhoto: "Next photo", choosePhoto: "Choose a construction photo", closePhoto: "Close enlarged photo",
       dashboardName: "Construction Progress Dashboard", previewOnly: "Preview", lastUpdated: "Last updated:",
       pageTitleSuffix: "Construction Progress", waitingForConfirmation: "Awaiting confirmation", verifiedProgress: "Verified progress",
@@ -50,7 +50,7 @@
       fieldMaterials: "材料の参考資料",
       materialsCaption: "使用前に最新のカタログ・SDS・承諾条件をご確認ください。", nearbyFacilities: "周辺のお店・資材調達", homeCenter: "ホームセンター", convenienceStore: "コンビニ", googleDirections: "車での経路", storeInfo: "店舗情報", directionsToFacility: "{site}から{facility}までの運転経路をGoogleマップで開く", photoJournal: "工事写真",
       noGalleryPhotos: "掲載写真はまだありません。", noSiteGalleryPhotos: "{site}の掲載写真はまだありません。",
-      galleryLabel: "工事写真ギャラリー", openSelectedPhoto: "選択中の写真を拡大表示", zoom: "拡大",
+      galleryScope: "工事写真から現場を切り替え", galleryLabel: "工事写真ギャラリー", openSelectedPhoto: "選択中の写真を拡大表示", zoom: "拡大",
       previousPhoto: "前の写真", nextPhoto: "次の写真", choosePhoto: "表示する工事写真を選択", closePhoto: "拡大写真を閉じる",
       dashboardName: "工事進捗ダッシュボード", previewOnly: "確認版", lastUpdated: "最終更新：",
       pageTitleSuffix: "工事進捗", waitingForConfirmation: "確認待ち", verifiedProgress: "確認済み進捗",
@@ -81,9 +81,8 @@
   const facilityItems = list("nearbyFacilities");
   const materialItems = list("materials");
   const calendarRanges = list("calendarRanges");
-  const galleryItems = Array.isArray(data.gallery)
-    ? data.gallery.filter(item => scope === "all" || item.siteId === scope)
-    : [];
+  const photos = Array.isArray(data.gallery) ? data.gallery : [];
+  const galleryItems = scope === "all" ? photos : photos.filter(item => item.siteId === scope);
   const translations = data.translations?.[language] || {};
 
   const element = id => document.getElementById(id);
@@ -205,6 +204,9 @@
     planned: "planned", "not-started": "waitingForConfirmation",
   }[status] || "waitingForConfirmation");
   const scopeBar = element("site-filters");
+  const galleryFilters = element("gallery-filters");
+  const showPhotoFilters = galleryFilters && sites.length > 1 && photos.length > 0;
+  if (showPhotoFilters) galleryFilters.hidden = false;
   for (const item of [{id:"all", shortName:ui("allSites")}, ...sites]) {
     const link = appendText(scopeBar, "a", item.shortName, "scope-link");
     const url = new URL(pageUrl);
@@ -213,6 +215,15 @@
     url.hash = "site-scope";
     link.href = url.href;
     if (scope === item.id) link.setAttribute("aria-current", "page");
+    if (showPhotoFilters) {
+      const count = item.id === "all" ? photos.length : photos.filter(p => p.siteId === item.id).length;
+      const photoLink = link.cloneNode(true);
+      photoLink.hash = "gallery-section";
+      appendText(photoLink, "span", String(count), "gallery-count");
+      const unit = language === "ja" ? count + "枚" : count + (count === 1 ? " photo" : " photos");
+      photoLink.setAttribute("aria-label", localize(item.shortName) + " · " + unit);
+      galleryFilters.appendChild(photoLink);
+    }
   }
   const focusSite = sites.find(site=>site.id===scope);
   setText("planned-start", summaryDate(focusSite ? focusSite.workStart : project.recordStart));
@@ -650,7 +661,7 @@
       pageUrl.hash = location.hash;
       pageUrl.searchParams.set("day", selectedDate);
       history.replaceState(null,"",pageUrl);
-      for(const link of scopeBar.querySelectorAll("a")) {
+      for(const link of document.querySelectorAll("#site-filters a, #gallery-filters a")) {
         const target = new URL(link.href);
         target.searchParams.set("day",selectedDate);
         link.href=target.href;
@@ -840,7 +851,23 @@
     dialog.showModal();
     dialog.scrollTop = 0;
   };
-  const selectPhoto = index => {
+  // Move only the thumbnail viewport, never the document or its calendar.
+  const revealPhoto = () => {
+    const button = galleryTabs.children[selectedPhoto];
+    if (!button) return;
+    const viewport = galleryTabs.getBoundingClientRect();
+    const tile = button.getBoundingClientRect();
+    const shift = (start, end, length) => start < 0 ? Math.floor(start) : Math.max(0, Math.ceil(end - length));
+    galleryTabs.scrollBy({
+      left: shift(tile.left - viewport.left, tile.right - viewport.left, galleryTabs.clientWidth),
+      top: shift(tile.top - viewport.top, tile.bottom - viewport.top, galleryTabs.clientHeight),
+      behavior: "instant"
+    });
+  };
+  const selectPhoto = (index, reveal = true) => {
+    const previous = galleryTabs.children[selectedPhoto];
+    previous.setAttribute("aria-pressed", "false");
+    previous.tabIndex = -1;
     selectedPhoto = (index + galleryItems.length) % galleryItems.length;
     const item = galleryItems[selectedPhoto];
     mainImage.src = item.image;
@@ -848,23 +875,39 @@
     setText("gallery-counter", `${String(selectedPhoto + 1).padStart(2, "0")} / ${String(galleryItems.length).padStart(2, "0")}`);
     fillPhotoText("gallery");
     galleryMain.setAttribute("aria-label", ui("openPhotoNamed", { title: localize(item.title) }));
-    galleryTabs.querySelectorAll("button").forEach((button, buttonIndex) => {
-      const active = buttonIndex === selectedPhoto;
-      button.setAttribute("aria-pressed", String(active));
-      button.tabIndex = active ? 0 : -1;
-    });
+    const current = galleryTabs.children[selectedPhoto];
+    current.setAttribute("aria-pressed", "true");
+    current.tabIndex = 0;
+    if (reveal) revealPhoto();
   };
+
+  // Fetch only thumbnails near the visible rows, even on long projects.
+  const thumbnails = "IntersectionObserver" in window ? new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      const image = entry.target;
+      image.src = image.dataset.src;
+      thumbnails.unobserve(image);
+    }
+  }, {root:galleryTabs, rootMargin:"160px"}) : null;
 
   galleryItems.forEach((item, index) => {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "photo-tab";
+    button.tabIndex = -1;
+    button.setAttribute("aria-pressed", "false");
     button.setAttribute("aria-controls", "photo-stage");
     button.setAttribute("aria-label", ui("photoTabLabel", { date: formatDate(item.date), title: localize(item.title) }));
     const image = document.createElement("img");
-    image.src = item.image;
     image.alt = "";
     image.loading = "lazy";
+    if (thumbnails) {
+      image.dataset.src = item.image;
+      thumbnails.observe(image);
+    } else {
+      image.src = item.image;
+    }
     image.decoding = "async";
     const copy = document.createElement("span");
     appendText(copy, "time", item.date.slice(5).replace("-", "/"));
@@ -872,14 +915,29 @@
     button.append(image, copy);
     button.addEventListener("click", () => selectPhoto(index));
     if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-      button.addEventListener("pointerenter", () => {
-        if (!galleryTabs.contains(document.activeElement)) selectPhoto(index);
+      button.addEventListener("pointermove", event => {
+        if (event.pointerType === "mouse" && (event.movementX || event.movementY) &&
+            index !== selectedPhoto && !galleryTabs.contains(document.activeElement)) selectPhoto(index, false);
       });
     }
     galleryTabs.appendChild(button);
   });
 
   selectPhoto(0);
+  const syncPhotoStrip = () => {
+    const hint = element("gallery-hint");
+    if (hint) {
+      const horizontal = galleryTabs.scrollWidth > galleryTabs.clientWidth + 1;
+      hint.hidden = !horizontal && galleryTabs.scrollHeight <= galleryTabs.clientHeight + 1;
+      hint.textContent = horizontal ? say("左右にスクロール ↔", "Scroll sideways ↔")
+                                    : say("上下にスクロール ↕", "Scroll vertically ↕");
+    }
+    revealPhoto();
+  };
+  syncPhotoStrip();
+  if ("ResizeObserver" in window) new ResizeObserver(syncPhotoStrip).observe(galleryTabs);
+  else window.addEventListener("resize", syncPhotoStrip);
+  for (const id of ["gallery-prev", "gallery-next"]) element(id).disabled = galleryItems.length === 1;
   galleryMain.addEventListener("click", openPhoto);
   element("photo-zoom").addEventListener("click", openPhoto);
   element("gallery-prev").addEventListener("click", () => selectPhoto(selectedPhoto - 1));
@@ -888,7 +946,7 @@
     if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
     event.preventDefault();
     selectPhoto(selectedPhoto + (event.key === "ArrowLeft" ? -1 : 1));
-    if (galleryTabs.contains(event.target)) galleryTabs.children[selectedPhoto].focus();
+    if (galleryTabs.contains(event.target)) galleryTabs.children[selectedPhoto].focus({preventScroll:true});
   });
   element("dialog-close").addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", event => { if (event.target === dialog) dialog.close(); });

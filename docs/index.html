@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex,nofollow">
   <link rel="icon" href="data:,">
   <title>工事進捗ダッシュボード</title>
-  <link rel="stylesheet" href="style.css?v=3c40df02d0b69e">
+  <link rel="stylesheet" href="style.css?v=862eef3ed01120">
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipToContent">本文へ移動</a>
@@ -141,7 +141,8 @@
 
     <section id="gallery-section">
       <div class="section-head gallery-head">
-        <div><h2 data-i18n="photoJournal">Construction photo journal</h2></div>
+        <h2 data-i18n="photoJournal">Construction photo journal</h2>
+        <nav id="gallery-filters" class="scope-controls" aria-label="工事写真から現場を切り替え" data-i18n-aria-label="galleryScope" hidden></nav>
       </div>
       <p id="gallery-empty" class="empty-state" hidden></p>
       <div id="gallery" class="photo-carousel" hidden aria-label="Construction photo gallery" data-i18n-aria-label="galleryLabel">
@@ -150,7 +151,7 @@
             <img id="gallery-main-image" src="" alt="">
           </button>
           <div class="photo-detail">
-            <div class="photo-progress"><span id="gallery-counter"></span><span class="photo-line"></span></div>
+            <div class="photo-progress"><span id="gallery-counter"></span><span class="photo-line"></span><span id="gallery-hint" hidden></span></div>
             <div id="gallery-caption" class="photo-caption">
               <div class="gallery-meta"><time id="gallery-date"></time><span id="gallery-site" hidden></span><span id="gallery-phase"></span></div>
               <h3 id="gallery-title" aria-live="polite"></h3>
@@ -180,7 +181,7 @@
   </dialog>
 
   <footer><span id="draft-flag" hidden></span><span><span data-i18n="lastUpdated">Last updated:</span> <time id="updated-at"></time></span></footer>
-  <script src="data.js?v=3c40df02d0b69e"></script>
-  <script src="app.js?v=3c40df02d0b69e"></script>
+  <script src="data.js?v=862eef3ed01120"></script>
+  <script src="app.js?v=862eef3ed01120"></script>
 </body>
 </html>
