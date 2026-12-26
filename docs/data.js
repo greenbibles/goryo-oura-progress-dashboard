@@ -8,7 +8,7 @@ window.PROGRESS_DATA = {
     "recordStart": "2026-12-13",
     "asOf": "2026-12-26",
     "lastActivity": "2026-12-25",
-    "updatedAt": "2026-12-26T10:48:54+09:00",
+    "updatedAt": "2026-12-26T10:53:45+09:00",
     "status": "施工中",
     "currentPhase": "御領港で灯塔の解体が進行中",
     "currentMilestone": "12月26日・27日は休工予定",
@@ -716,6 +716,33 @@ window.PROGRESS_DATA = {
   "gallery": [
     {
       "siteId": "goryo",
+      "date": "2026-12-25",
+      "image": "gallery/2026-12-25-goryo-exposed-rebar.jpg",
+      "phase": "灯塔のはつり",
+      "title": "御領港・灯塔の先端に露出した鉄筋",
+      "description": "15時29分。足場から灯塔を見下ろしたところです。コンクリートをはつった面から、はつり機を囲むように鉄筋が突き出ています。",
+      "alt": "足場の中央にある灯塔の断面と、はつり機の周りに露出した鉄筋"
+    },
+    {
+      "siteId": "goryo",
+      "date": "2026-12-24",
+      "image": "gallery/2026-12-24-goryo-entrance-exposed-wall.jpg",
+      "phase": "外壁タイル撤去",
+      "title": "御領港・扉の上まで下地が露出",
+      "description": "15時58分。前日とほぼ同じ位置から撮影。白い扉の上と右側に残っていた赤いタイルが剥がれ、灰色の下地が見えます。",
+      "alt": "足場の下にある白い扉と、その上や右側に広がる灰色の下地"
+    },
+    {
+      "siteId": "goryo",
+      "date": "2026-12-23",
+      "image": "gallery/2026-12-23-goryo-entrance-red-tiles.jpg",
+      "phase": "外壁タイル撤去",
+      "title": "御領港・扉の上に残る赤いタイル",
+      "description": "16時14分。正面の白い扉の下は灰色の下地が見え、扉の上から右側にかけて赤いタイルが残っています。",
+      "alt": "灯塔正面の白い扉の上と右側に残る赤いタイル"
+    },
+    {
+      "siteId": "goryo",
       "date": "2026-12-22",
       "image": "gallery/2026-12-22-goryo-wall-tile-removal.jpg",
       "phase": "外壁タイル撤去",
@@ -1116,7 +1143,16 @@ window.PROGRESS_DATA = {
       "1月1〜2日は仮日程。2日は休工予定のため、施工日は確認待ちです。": "Jan 1–2 is tentative. Jan 2 is listed as a day off. Work dates are unconfirmed.",
       "1月3日は休工予定と重なります。撤去範囲と日程は確認待ちです。": "Jan 3 is also listed as a day off. Removal scope and dates are unconfirmed.",
       "灯塔のコンクリートをはつり、鉄筋が露出": "Chipped away tower concrete, exposing reinforcing bars",
-      "仮設工事（2日は休工予定のため日程確認中）": "Temporary works (dates pending as Jan 2 is a planned day off)"
+      "仮設工事（2日は休工予定のため日程確認中）": "Temporary works (dates pending as Jan 2 is a planned day off)",
+      "御領港・灯塔の先端に露出した鉄筋": "Goryo: Exposed reinforcing bars at the top of the tower",
+      "15時29分。足場から灯塔を見下ろしたところです。コンクリートをはつった面から、はつり機を囲むように鉄筋が突き出ています。": "3:29 p.m. Looking down from the scaffolding, reinforcing bars protrude from the chipped concrete around the demolition hammer.",
+      "足場の中央にある灯塔の断面と、はつり機の周りに露出した鉄筋": "Top of the tower seen from the scaffolding, with exposed reinforcing bars around a demolition hammer",
+      "御領港・扉の上まで下地が露出": "Goryo: Exposed wall above the entrance",
+      "15時58分。前日とほぼ同じ位置から撮影。白い扉の上と右側に残っていた赤いタイルが剥がれ、灰色の下地が見えます。": "3:58 p.m. From nearly the same viewpoint as the day before, the grey surface is now visible where red tiles remained above and to the right of the white door.",
+      "足場の下にある白い扉と、その上や右側に広がる灰色の下地": "White door beneath the scaffolding with exposed grey wall above and to the right",
+      "御領港・扉の上に残る赤いタイル": "Goryo: Red tiles above the entrance",
+      "16時14分。正面の白い扉の下は灰色の下地が見え、扉の上から右側にかけて赤いタイルが残っています。": "4:14 p.m. The grey wall is visible below the white door. Red tiles remain above the door and to its right.",
+      "灯塔正面の白い扉の上と右側に残る赤いタイル": "Red tiles remaining above and to the right of the white door on the front of the tower"
     }
   },
   "calendarMemos": [],
