@@ -1,0 +1,42 @@
+name: Checked dashboard
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: dashboard-pages
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Compare with the live gallery
+        run: |
+          curl --fail --silent --show-error --retry 3 --max-time 30 \
+            "https://greenbibles.github.io/goryo-oura-progress-dashboard/data.js?check=$GITHUB_SHA" -o "$RUNNER_TEMP/live.js"
+          node --check docs/app.js
+          node scripts/check-gallery.mjs docs "$RUNNER_TEMP/live.js"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+  deploy:
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Refuse stale runs
+        run: |
+          test "$(git ls-remote https://github.com/${{ github.repository }}.git refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+      - id: publish
+        uses: actions/deploy-pages@v4

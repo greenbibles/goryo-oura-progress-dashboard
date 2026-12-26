@@ -1,0 +1,73 @@
+{
+  "layout": {
+    "app": "6e929e53e0d3d16043973e79a0c8734cccfaba25f4afd64eae4d8ebcfa4c58cc",
+    "css": "c6d24499ec126c124f8b2d3a77339a8d195983a36543b95062360a1e45363c64",
+    "html": "4a5d4f718ecbbb4df659392bbea48ce7cd58496783ee2952c633883707809de1"
+  },
+  "sites": [
+    "goryo",
+    "oura"
+  ],
+  "photos": {
+    "gallery/2026-12-25-goryo-exposed-rebar.jpg": [
+      "goryo",
+      "2026-12-25"
+    ],
+    "gallery/2026-12-24-goryo-entrance-exposed-wall.jpg": [
+      "goryo",
+      "2026-12-24"
+    ],
+    "gallery/2026-12-23-goryo-entrance-red-tiles.jpg": [
+      "goryo",
+      "2026-12-23"
+    ],
+    "gallery/2026-12-22-goryo-wall-tile-removal.jpg": [
+      "goryo",
+      "2026-12-22"
+    ],
+    "gallery/2026-12-22-goryo-tower-tile-removal.jpg": [
+      "goryo",
+      "2026-12-22"
+    ],
+    "gallery/2026-12-21-goryo-tower-base-tiles.jpg": [
+      "goryo",
+      "2026-12-21"
+    ],
+    "gallery/2026-12-21-goryo-tower-red-tiles.jpg": [
+      "goryo",
+      "2026-12-21"
+    ],
+    "gallery/2026-12-18-goryo-tower-top.jpg": [
+      "goryo",
+      "2026-12-18"
+    ],
+    "gallery/2026-12-16-goryo-scaffold-complete.jpg": [
+      "goryo",
+      "2026-12-16"
+    ],
+    "gallery/2026-12-14-goryo-scaffold.jpg": [
+      "goryo",
+      "2026-12-14"
+    ],
+    "gallery/2026-12-13-goryo-scaffold.jpg": [
+      "goryo",
+      "2026-12-13"
+    ],
+    "gallery/2026-12-03-goryo-full-view.jpg": [
+      "goryo",
+      "2026-12-03"
+    ],
+    "gallery/2026-12-03-goryo-survey-tile.jpg": [
+      "goryo",
+      "2026-12-03"
+    ],
+    "gallery/2026-12-03-oura-before-work.jpg": [
+      "oura",
+      "2026-12-03"
+    ],
+    "gallery/2026-12-03-oura-survey-sealant.jpg": [
+      "oura",
+      "2026-12-03"
+    ]
+  }
+}
